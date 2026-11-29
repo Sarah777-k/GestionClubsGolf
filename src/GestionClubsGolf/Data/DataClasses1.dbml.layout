@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 12.125" name="DataClasses1">
+  <DataContextMoniker Name="/DataClasses1DataContext" />
+  <nestedChildShapes>
+    <classShape Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" absoluteBounds="5, 2.5, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/DataClasses1DataContext/Abonnements" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2bee2823-602f-4be0-ac40-33ca362dd062" absoluteBounds="5.0150000000000006, 2.96, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="1cff7825-9ae5-42dd-bcd2-5bd677784011" absoluteBounds="2.25, 3.375, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataClasses1DataContext/Dependants" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2956675e-3c9e-41d7-b9f2-d0d23661acc2" absoluteBounds="2.2650000000000006, 3.8350000000000009, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f73914cd-b177-47cc-aace-6ee9f2249e57" absoluteBounds="7.75, 4.75, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/DataClasses1DataContext/Depenses" />
+      <nestedChildShapes>
+        <elementListCompartment Id="32b0a86d-4b1c-4f8d-aca7-256793f0e3c5" absoluteBounds="7.7650000000000006, 5.2100000000000009, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ce38b122-4bad-4479-8967-cf5314e82c90" absoluteBounds="2.125, 7.75, 2, 4.0785139973958335">
+      <DataClassMoniker Name="/DataClasses1DataContext/Employes" />
+      <nestedChildShapes>
+        <elementListCompartment Id="938baeaa-5e2b-4af6-ad93-160ea8b430b2" absoluteBounds="2.1400000000000006, 8.21, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ff59b0c1-8360-4c9b-a31f-63e50a262ab7" absoluteBounds="7.75, 2.625, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/DataClasses1DataContext/PartieJouees" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3787eeb4-8163-4e89-b9d2-205b747e7daf" absoluteBounds="7.7650000000000006, 3.085, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="23eb33b4-944c-4b65-ac4a-baa149ec4d28" absoluteBounds="5, 0.5, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/DataClasses1DataContext/PrixDepensesAbonnements" />
+      <nestedChildShapes>
+        <elementListCompartment Id="422610f6-0eeb-485c-8ff8-eceb3438d172" absoluteBounds="5.0150000000000006, 0.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7a8da6d4-bcab-4bfc-a7b8-382371122c47" absoluteBounds="5, 6.75, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/DataClasses1DataContext/Provinces" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1f4ea1f6-fb20-452b-b5a8-787d3b60c96d" absoluteBounds="5.0150000000000006, 7.2100000000000009, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0efd27d5-09a2-4fdc-9f33-3d35315a21d4" absoluteBounds="2.25, 5.875, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses1DataContext/Reabonnements" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fe8ff880-8d39-4625-90bd-ebb6f4c90c8a" absoluteBounds="2.2650000000000006, 6.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="22be238e-2557-402e-90b1-35dc46f04e2b" absoluteBounds="7.75, 7.125, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataClasses1DataContext/Services" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6cb99277-42fe-4637-af55-f06352d48d4f" absoluteBounds="7.7650000000000006, 7.5850000000000009, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="98b1d9db-ba8c-48ec-83e0-5a20f7bf21b6" absoluteBounds="2.25, 1.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/DataClasses1DataContext/TypesAbonnement" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a9b3e1c2-7d4d-4425-9e4b-7ad09c19e6ca" absoluteBounds="2.265, 2.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="65d057e8-af3a-425a-aaae-96c7ca84b26a" absoluteBounds="7.75, 0.5, 2, 1.7708968098958329">
+      <DataClassMoniker Name="/DataClasses1DataContext/Terrains" />
+      <nestedChildShapes>
+        <elementListCompartment Id="77555018-d2eb-4951-9082-69a7d98e5dbe" absoluteBounds="7.7650000000000006, 0.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="17a53e2a-b106-480e-9ca3-30f22ea0a3e2" absoluteBounds="5, 8.875, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/DataClasses1DataContext/TypesEmploye" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c55ae487-5858-426a-b467-0a5b857f19f2" absoluteBounds="5.0150000000000006, 9.335, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5 : 4.45274983723958); (4.25 : 4.45274983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Abonnements/Abonnements_Dependants" />
+      <nodes>
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+        <classShapeMoniker Id="1cff7825-9ae5-42dd-bcd2-5bd677784011" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(7 : 5.56810628255208); (7.75 : 5.56810628255208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Abonnements/Abonnements_Depenses" />
+      <nodes>
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+        <classShapeMoniker Id="f73914cd-b177-47cc-aace-6ee9f2249e57" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(7 : 3.51044840494792); (7.75 : 3.51044840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Abonnements/Abonnements_PartieJouees" />
+      <nodes>
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+        <classShapeMoniker Id="ff59b0c1-8360-4c9b-a31f-63e50a262ab7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(6 : 6.75); (6 : 6.38621256510417)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Provinces/Provinces_Abonnements" />
+      <nodes>
+        <classShapeMoniker Id="7a8da6d4-bcab-4bfc-a7b8-382371122c47" />
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5 : 7.94314697265625); (4.125 : 7.94314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Provinces/Provinces_Employes" />
+      <nodes>
+        <classShapeMoniker Id="7a8da6d4-bcab-4bfc-a7b8-382371122c47" />
+        <classShapeMoniker Id="ce38b122-4bad-4479-8967-cf5314e82c90" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5 : 6.13060628255208); (4.25 : 6.13060628255208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Abonnements/Abonnements_Reabonnements" />
+      <nodes>
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+        <classShapeMoniker Id="0efd27d5-09a2-4fdc-9f33-3d35315a21d4" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.59059969107725 : 7.125); (8.59059969107725 : 6.7131982421875)]" fixedFrom="Caller" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Services/Services_Depenses" />
+      <nodes>
+        <classShapeMoniker Id="22be238e-2557-402e-90b1-35dc46f04e2b" />
+        <classShapeMoniker Id="f73914cd-b177-47cc-aace-6ee9f2249e57" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.125 : 8.45119466145833); (7.75 : 8.45119466145833)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Employes/Employes_Services" />
+      <nodes>
+        <classShapeMoniker Id="ce38b122-4bad-4479-8967-cf5314e82c90" />
+        <classShapeMoniker Id="22be238e-2557-402e-90b1-35dc46f04e2b" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.25 : 2.81814697265625); (5 : 2.81814697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/TypesAbonnement/TypesAbonnement_Abonnements" />
+      <nodes>
+        <classShapeMoniker Id="98b1d9db-ba8c-48ec-83e0-5a20f7bf21b6" />
+        <classShapeMoniker Id="4b16d2b1-bc12-441e-86c9-4297ce9b6495" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.25 : 2.01044840494792); (5 : 2.01044840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/TypesAbonnement/TypesAbonnement_PrixDepensesAbonnements" />
+      <nodes>
+        <classShapeMoniker Id="98b1d9db-ba8c-48ec-83e0-5a20f7bf21b6" />
+        <classShapeMoniker Id="23eb33b4-944c-4b65-ac4a-baa149ec4d28" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.75 : 2.27089680989583); (8.75 : 2.625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/Terrains/Terrains_PartieJouees" />
+      <nodes>
+        <classShapeMoniker Id="65d057e8-af3a-425a-aaae-96c7ca84b26a" />
+        <classShapeMoniker Id="ff59b0c1-8360-4c9b-a31f-63e50a262ab7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5 : 9.56814697265625); (4.125 : 9.56814697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/TypesEmploye/TypesEmploye_Employes" />
+      <nodes>
+        <classShapeMoniker Id="17a53e2a-b106-480e-9ca3-30f22ea0a3e2" />
+        <classShapeMoniker Id="ce38b122-4bad-4479-8967-cf5314e82c90" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
