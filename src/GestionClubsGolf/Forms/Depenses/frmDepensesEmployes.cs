@@ -32,6 +32,8 @@ namespace GestionClubsGolf.Forms.Depenses
              from d in monDataContext.Depenses
              join s in monDataContext.Services on d.NoService equals s.No
              join emp in monDataContext.Employes on s.NoEmploye equals emp.No
+             join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id
+             orderby emp.Nom, emp.Prenom, d.DateDepense
              select new
              {
                  No = d.No,
@@ -43,5 +45,6 @@ namespace GestionClubsGolf.Forms.Depenses
                  Remarque = d.Remarque
              };
         }
+
     }
 }

@@ -22,16 +22,19 @@ namespace GestionClubsGolf.Forms.Depenses
         private void frmDepensesAbonnement_Load(object sender, EventArgs e)
         {
             depensesBindingSource.DataSource =
-             from d in monDataContext.Depenses
-             join s in monDataContext.Services on d.NoService equals s.No
-             join emp in monDataContext.Employes on s.NoEmploye equals emp.No
-             select new
-             {
-                 No = emp.Prenom + " " + emp.Nom,
-                 DateDepense = d.DateDepense,
-                 Services = s.TypeService,
-                 Montant = d.Montant,
-             };
+                from d in monDataContext.Depenses
+                join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id
+                join s in monDataContext.Services on d.NoService equals s.No
+                join emp in monDataContext.Employes on s.NoEmploye equals emp.No
+                orderby ab.Nom, ab.Prenom, d.DateDepense
+                select new
+                {
+                    AbonnePrincipal = ab.Prenom + " " + ab.Nom,
+                    Montant = d.Montant,
+                    DateDepense = d.DateDepense,
+                    Services = s.TypeService,
+                    no = emp.Prenom + " " + emp.Nom
+                };
         }
     }
 }

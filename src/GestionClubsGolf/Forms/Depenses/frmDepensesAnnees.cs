@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GestionClubsGolf.Data;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,29 @@ namespace GestionClubsGolf.Forms.Depenses
 {
     public partial class frmDepensesAnnees : Form
     {
+        DataClasses1DataContext monDataContext = new DataClasses1DataContext();
         public frmDepensesAnnees()
         {
             InitializeComponent();
+        }
+
+        private void frmDepensesAnnees_Load(object sender, EventArgs e)
+        {
+            depensesBindingSource.DataSource =
+                from d in monDataContext.Depenses
+                join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id
+                join s in monDataContext.Services on d.NoService equals s.No
+                join emp in monDataContext.Employes on s.NoEmploye equals emp.No
+                orderby d.DateDepense.Year, d.DateDepense
+                select new
+                {
+                    Annee = d.DateDepense.Year,
+                    Remarque = ab.Prenom + " " + ab.Nom,
+                    Montant = d.Montant,
+                    DateDepense = d.DateDepense,
+                    Services = s.TypeService,
+                    no = emp.Prenom + " " + emp.Nom
+                };
         }
     }
 }
