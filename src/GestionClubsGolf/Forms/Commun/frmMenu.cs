@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GestionClubsGolf.Forms.Employes;
 
 namespace GestionClubsGolf.Forms.Commun
 {
@@ -51,6 +52,14 @@ namespace GestionClubsGolf.Forms.Commun
             //// Consultation
             //btnRapports.Enabled = (type == 1 || type == 2 || type == 3);
             //btnStatistiques.Enabled = (type == 1 || type == 2 || type == 3);
+        }
+
+        private void btnGestionEmployes_Click(object sender, EventArgs e)
+        {
+            frmGestionEmployes leGestionEmployes = new frmGestionEmployes();
+            this.Hide();
+            leGestionEmployes.ShowDialog();
+            this.Show();
         }
     }
 }

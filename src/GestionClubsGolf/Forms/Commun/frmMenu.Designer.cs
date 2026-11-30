@@ -155,6 +155,7 @@
             this.btnGestionEmployes.TabIndex = 2;
             this.btnGestionEmployes.Text = "Gestion des employés";
             this.btnGestionEmployes.UseVisualStyleBackColor = true;
+            this.btnGestionEmployes.Click += new System.EventHandler(this.btnGestionEmployes_Click);
             // 
             // gbConsultation
             // 
