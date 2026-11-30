@@ -30,18 +30,18 @@
         {
             this.lblConnecteEnTantQue = new System.Windows.Forms.Label();
             this.gbAbonnes = new System.Windows.Forms.GroupBox();
+            this.btnMajAbonnes = new System.Windows.Forms.Button();
+            this.btnReabonnement = new System.Windows.Forms.Button();
             this.btnAbonnement = new System.Windows.Forms.Button();
             this.gbActivites = new System.Windows.Forms.GroupBox();
-            this.gbAdmin = new System.Windows.Forms.GroupBox();
-            this.gbConsultation = new System.Windows.Forms.GroupBox();
-            this.btnReabonnement = new System.Windows.Forms.Button();
-            this.btnMajAbonnes = new System.Windows.Forms.Button();
-            this.btnPartiesJouees = new System.Windows.Forms.Button();
             this.btnInscriptionDepense = new System.Windows.Forms.Button();
-            this.btnGestionEmployes = new System.Windows.Forms.Button();
+            this.btnPartiesJouees = new System.Windows.Forms.Button();
+            this.gbAdmin = new System.Windows.Forms.GroupBox();
             this.btnPrixDepensesObligatoires = new System.Windows.Forms.Button();
-            this.btnRapports = new System.Windows.Forms.Button();
+            this.btnGestionEmployes = new System.Windows.Forms.Button();
+            this.gbConsultation = new System.Windows.Forms.GroupBox();
             this.btnStatistiques = new System.Windows.Forms.Button();
+            this.btnRapports = new System.Windows.Forms.Button();
             this.btnQuitter = new System.Windows.Forms.Button();
             this.btnDeconnexion = new System.Windows.Forms.Button();
             this.gbAbonnes.SuspendLayout();
@@ -71,6 +71,24 @@
             this.gbAbonnes.TabStop = false;
             this.gbAbonnes.Text = "Abonnés";
             // 
+            // btnMajAbonnes
+            // 
+            this.btnMajAbonnes.Location = new System.Drawing.Point(82, 84);
+            this.btnMajAbonnes.Name = "btnMajAbonnes";
+            this.btnMajAbonnes.Size = new System.Drawing.Size(137, 23);
+            this.btnMajAbonnes.TabIndex = 2;
+            this.btnMajAbonnes.Text = "Mise à jour des abonnés";
+            this.btnMajAbonnes.UseVisualStyleBackColor = true;
+            // 
+            // btnReabonnement
+            // 
+            this.btnReabonnement.Location = new System.Drawing.Point(82, 55);
+            this.btnReabonnement.Name = "btnReabonnement";
+            this.btnReabonnement.Size = new System.Drawing.Size(137, 23);
+            this.btnReabonnement.TabIndex = 1;
+            this.btnReabonnement.Text = "Réabonnement";
+            this.btnReabonnement.UseVisualStyleBackColor = true;
+            // 
             // btnAbonnement
             // 
             this.btnAbonnement.Location = new System.Drawing.Point(82, 26);
@@ -91,6 +109,24 @@
             this.gbActivites.TabStop = false;
             this.gbActivites.Text = "Activités";
             // 
+            // btnInscriptionDepense
+            // 
+            this.btnInscriptionDepense.Location = new System.Drawing.Point(80, 67);
+            this.btnInscriptionDepense.Name = "btnInscriptionDepense";
+            this.btnInscriptionDepense.Size = new System.Drawing.Size(137, 23);
+            this.btnInscriptionDepense.TabIndex = 2;
+            this.btnInscriptionDepense.Text = "Inscription dépense";
+            this.btnInscriptionDepense.UseVisualStyleBackColor = true;
+            // 
+            // btnPartiesJouees
+            // 
+            this.btnPartiesJouees.Location = new System.Drawing.Point(80, 38);
+            this.btnPartiesJouees.Name = "btnPartiesJouees";
+            this.btnPartiesJouees.Size = new System.Drawing.Size(137, 23);
+            this.btnPartiesJouees.TabIndex = 1;
+            this.btnPartiesJouees.Text = "Parties jouées";
+            this.btnPartiesJouees.UseVisualStyleBackColor = true;
+            // 
             // gbAdmin
             // 
             this.gbAdmin.Controls.Add(this.btnPrixDepensesObligatoires);
@@ -101,6 +137,24 @@
             this.gbAdmin.TabIndex = 3;
             this.gbAdmin.TabStop = false;
             this.gbAdmin.Text = "Administration";
+            // 
+            // btnPrixDepensesObligatoires
+            // 
+            this.btnPrixDepensesObligatoires.Location = new System.Drawing.Point(82, 63);
+            this.btnPrixDepensesObligatoires.Name = "btnPrixDepensesObligatoires";
+            this.btnPrixDepensesObligatoires.Size = new System.Drawing.Size(137, 23);
+            this.btnPrixDepensesObligatoires.TabIndex = 3;
+            this.btnPrixDepensesObligatoires.Text = "Prix et dépenses obligatoires";
+            this.btnPrixDepensesObligatoires.UseVisualStyleBackColor = true;
+            // 
+            // btnGestionEmployes
+            // 
+            this.btnGestionEmployes.Location = new System.Drawing.Point(82, 34);
+            this.btnGestionEmployes.Name = "btnGestionEmployes";
+            this.btnGestionEmployes.Size = new System.Drawing.Size(137, 23);
+            this.btnGestionEmployes.TabIndex = 2;
+            this.btnGestionEmployes.Text = "Gestion des employés";
+            this.btnGestionEmployes.UseVisualStyleBackColor = true;
             // 
             // gbConsultation
             // 
@@ -113,59 +167,14 @@
             this.gbConsultation.TabStop = false;
             this.gbConsultation.Text = "Consultation";
             // 
-            // btnReabonnement
+            // btnStatistiques
             // 
-            this.btnReabonnement.Location = new System.Drawing.Point(82, 55);
-            this.btnReabonnement.Name = "btnReabonnement";
-            this.btnReabonnement.Size = new System.Drawing.Size(137, 23);
-            this.btnReabonnement.TabIndex = 1;
-            this.btnReabonnement.Text = "Réabonnement";
-            this.btnReabonnement.UseVisualStyleBackColor = true;
-            // 
-            // btnMajAbonnes
-            // 
-            this.btnMajAbonnes.Location = new System.Drawing.Point(82, 84);
-            this.btnMajAbonnes.Name = "btnMajAbonnes";
-            this.btnMajAbonnes.Size = new System.Drawing.Size(137, 23);
-            this.btnMajAbonnes.TabIndex = 2;
-            this.btnMajAbonnes.Text = "Mise à jour des abonnés";
-            this.btnMajAbonnes.UseVisualStyleBackColor = true;
-            // 
-            // btnPartiesJouees
-            // 
-            this.btnPartiesJouees.Location = new System.Drawing.Point(80, 38);
-            this.btnPartiesJouees.Name = "btnPartiesJouees";
-            this.btnPartiesJouees.Size = new System.Drawing.Size(137, 23);
-            this.btnPartiesJouees.TabIndex = 1;
-            this.btnPartiesJouees.Text = "Parties jouées";
-            this.btnPartiesJouees.UseVisualStyleBackColor = true;
-            // 
-            // btnInscriptionDepense
-            // 
-            this.btnInscriptionDepense.Location = new System.Drawing.Point(80, 67);
-            this.btnInscriptionDepense.Name = "btnInscriptionDepense";
-            this.btnInscriptionDepense.Size = new System.Drawing.Size(137, 23);
-            this.btnInscriptionDepense.TabIndex = 2;
-            this.btnInscriptionDepense.Text = "Inscription dépense";
-            this.btnInscriptionDepense.UseVisualStyleBackColor = true;
-            // 
-            // btnGestionEmployes
-            // 
-            this.btnGestionEmployes.Location = new System.Drawing.Point(82, 34);
-            this.btnGestionEmployes.Name = "btnGestionEmployes";
-            this.btnGestionEmployes.Size = new System.Drawing.Size(137, 23);
-            this.btnGestionEmployes.TabIndex = 2;
-            this.btnGestionEmployes.Text = "Gestion des employés";
-            this.btnGestionEmployes.UseVisualStyleBackColor = true;
-            // 
-            // btnPrixDepensesObligatoires
-            // 
-            this.btnPrixDepensesObligatoires.Location = new System.Drawing.Point(82, 63);
-            this.btnPrixDepensesObligatoires.Name = "btnPrixDepensesObligatoires";
-            this.btnPrixDepensesObligatoires.Size = new System.Drawing.Size(137, 23);
-            this.btnPrixDepensesObligatoires.TabIndex = 3;
-            this.btnPrixDepensesObligatoires.Text = "Prix et dépenses obligatoires";
-            this.btnPrixDepensesObligatoires.UseVisualStyleBackColor = true;
+            this.btnStatistiques.Location = new System.Drawing.Point(80, 63);
+            this.btnStatistiques.Name = "btnStatistiques";
+            this.btnStatistiques.Size = new System.Drawing.Size(137, 23);
+            this.btnStatistiques.TabIndex = 4;
+            this.btnStatistiques.Text = "Statistiques";
+            this.btnStatistiques.UseVisualStyleBackColor = true;
             // 
             // btnRapports
             // 
@@ -175,15 +184,6 @@
             this.btnRapports.TabIndex = 3;
             this.btnRapports.Text = "Rapports";
             this.btnRapports.UseVisualStyleBackColor = true;
-            // 
-            // btnStatistiques
-            // 
-            this.btnStatistiques.Location = new System.Drawing.Point(80, 63);
-            this.btnStatistiques.Name = "btnStatistiques";
-            this.btnStatistiques.Size = new System.Drawing.Size(137, 23);
-            this.btnStatistiques.TabIndex = 4;
-            this.btnStatistiques.Text = "Statistiques";
-            this.btnStatistiques.UseVisualStyleBackColor = true;
             // 
             // btnQuitter
             // 
@@ -219,6 +219,7 @@
             this.Controls.Add(this.lblConnecteEnTantQue);
             this.Name = "frmMenu";
             this.Text = "Menu";
+            this.Load += new System.EventHandler(this.frmMenu_Load);
             this.gbAbonnes.ResumeLayout(false);
             this.gbActivites.ResumeLayout(false);
             this.gbAdmin.ResumeLayout(false);

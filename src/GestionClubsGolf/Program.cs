@@ -1,5 +1,7 @@
 using System;
 using System.Windows.Forms;
+using GestionClubsGolf.Forms.Authentification;
+using GestionClubsGolf.Forms.Commun;
 
 namespace GestionClubsGolf
 {
@@ -10,7 +12,8 @@ namespace GestionClubsGolf
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-           // Application.Run(new Menu()); 
+            //Application.Run(new frmConnexion());
+            Application.Run(new frmMenu()); 
         }
     }
 }

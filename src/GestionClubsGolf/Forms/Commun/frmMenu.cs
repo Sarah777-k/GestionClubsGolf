@@ -26,5 +26,31 @@ namespace GestionClubsGolf.Forms.Commun
         {
             this.Close();
         }
+
+        private void frmMenu_Load(object sender, EventArgs e)
+        {
+            // griser les boutons du menu selon le type d'utilisateur
+
+            //lblConnecteEnTantQue.Text = "Connecté en tant que " + Session.employeConnecte.Prenom + " " + Session.employeConnecte.Nom;
+
+            //int type = Session.employeConnecte.NoTypeEmploye;
+
+            //// Administration
+            //btnGestionEmployes.Enabled = (type == 1 || type == 2);
+            //btnPrixDepensesObligatoires.Enabled = (type == 1 || type == 2 || type == 3);
+
+            //// Abonnés
+            //btnAbonnement.Enabled = (type == 1 || type == 3 || type == 4);
+            //btnReabonnement.Enabled = (type == 1 || type == 3 || type == 4);
+            //btnMajAbonnes.Enabled = (type == 1 || type == 3 || type == 4);
+
+            //// Activités
+            //btnPartiesJouees.Enabled = (type == 1 || type == 3 || type == 4);
+            //btnInscriptionDepense.Enabled = (type != 4);
+
+            //// Consultation
+            //btnRapports.Enabled = (type == 1 || type == 2 || type == 3);
+            //btnStatistiques.Enabled = (type == 1 || type == 2 || type == 3);
+        }
     }
 }
