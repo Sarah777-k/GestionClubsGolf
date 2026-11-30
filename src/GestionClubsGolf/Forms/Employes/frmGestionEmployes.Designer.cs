@@ -32,19 +32,16 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmGestionEmployes));
             this.employesBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.employesBindingNavigator = new System.Windows.Forms.BindingNavigator(this.components);
+            this.bindingNavigatorCountItem = new System.Windows.Forms.ToolStripLabel();
             this.bindingNavigatorMoveFirstItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorMovePreviousItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorSeparator = new System.Windows.Forms.ToolStripSeparator();
             this.bindingNavigatorPositionItem = new System.Windows.Forms.ToolStripTextBox();
-            this.bindingNavigatorCountItem = new System.Windows.Forms.ToolStripLabel();
             this.bindingNavigatorSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.bindingNavigatorMoveNextItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorMoveLastItem = new System.Windows.Forms.ToolStripButton();
             this.bindingNavigatorSeparator2 = new System.Windows.Forms.ToolStripSeparator();
-            this.bindingNavigatorAddNewItem = new System.Windows.Forms.ToolStripButton();
-            this.bindingNavigatorDeleteItem = new System.Windows.Forms.ToolStripButton();
-            this.employesBindingNavigatorSaveItem = new System.Windows.Forms.ToolStripButton();
-            this.employesDataGridView = new System.Windows.Forms.DataGridView();
+            this.dgvEmployes1 = new System.Windows.Forms.DataGridView();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -64,10 +61,15 @@
             this.dataGridViewTextBoxColumn17 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn18 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn19 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.btnModifier = new System.Windows.Forms.Button();
+            this.btnAjouter = new System.Windows.Forms.Button();
+            this.btnSupprimer = new System.Windows.Forms.Button();
+            this.btnRetour = new System.Windows.Forms.Button();
+            this.button1 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.employesBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.employesBindingNavigator)).BeginInit();
             this.employesBindingNavigator.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.employesDataGridView)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvEmployes1)).BeginInit();
             this.SuspendLayout();
             // 
             // employesBindingSource
@@ -76,10 +78,10 @@
             // 
             // employesBindingNavigator
             // 
-            this.employesBindingNavigator.AddNewItem = this.bindingNavigatorAddNewItem;
+            this.employesBindingNavigator.AddNewItem = null;
             this.employesBindingNavigator.BindingSource = this.employesBindingSource;
             this.employesBindingNavigator.CountItem = this.bindingNavigatorCountItem;
-            this.employesBindingNavigator.DeleteItem = this.bindingNavigatorDeleteItem;
+            this.employesBindingNavigator.DeleteItem = null;
             this.employesBindingNavigator.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.bindingNavigatorMoveFirstItem,
             this.bindingNavigatorMovePreviousItem,
@@ -89,10 +91,7 @@
             this.bindingNavigatorSeparator1,
             this.bindingNavigatorMoveNextItem,
             this.bindingNavigatorMoveLastItem,
-            this.bindingNavigatorSeparator2,
-            this.bindingNavigatorAddNewItem,
-            this.bindingNavigatorDeleteItem,
-            this.employesBindingNavigatorSaveItem});
+            this.bindingNavigatorSeparator2});
             this.employesBindingNavigator.Location = new System.Drawing.Point(0, 0);
             this.employesBindingNavigator.MoveFirstItem = this.bindingNavigatorMoveFirstItem;
             this.employesBindingNavigator.MoveLastItem = this.bindingNavigatorMoveLastItem;
@@ -100,9 +99,16 @@
             this.employesBindingNavigator.MovePreviousItem = this.bindingNavigatorMovePreviousItem;
             this.employesBindingNavigator.Name = "employesBindingNavigator";
             this.employesBindingNavigator.PositionItem = this.bindingNavigatorPositionItem;
-            this.employesBindingNavigator.Size = new System.Drawing.Size(800, 25);
+            this.employesBindingNavigator.Size = new System.Drawing.Size(1181, 25);
             this.employesBindingNavigator.TabIndex = 0;
             this.employesBindingNavigator.Text = "bindingNavigator1";
+            // 
+            // bindingNavigatorCountItem
+            // 
+            this.bindingNavigatorCountItem.Name = "bindingNavigatorCountItem";
+            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(37, 22);
+            this.bindingNavigatorCountItem.Text = "de {0}";
+            this.bindingNavigatorCountItem.ToolTipText = "Nombre total d\'éléments";
             // 
             // bindingNavigatorMoveFirstItem
             // 
@@ -137,16 +143,9 @@
             this.bindingNavigatorPositionItem.Text = "0";
             this.bindingNavigatorPositionItem.ToolTipText = "Position actuelle";
             // 
-            // bindingNavigatorCountItem
-            // 
-            this.bindingNavigatorCountItem.Name = "bindingNavigatorCountItem";
-            this.bindingNavigatorCountItem.Size = new System.Drawing.Size(37, 22);
-            this.bindingNavigatorCountItem.Text = "de {0}";
-            this.bindingNavigatorCountItem.ToolTipText = "Nombre total d\'éléments";
-            // 
             // bindingNavigatorSeparator1
             // 
-            this.bindingNavigatorSeparator1.Name = "bindingNavigatorSeparator";
+            this.bindingNavigatorSeparator1.Name = "bindingNavigatorSeparator1";
             this.bindingNavigatorSeparator1.Size = new System.Drawing.Size(6, 25);
             // 
             // bindingNavigatorMoveNextItem
@@ -169,41 +168,15 @@
             // 
             // bindingNavigatorSeparator2
             // 
-            this.bindingNavigatorSeparator2.Name = "bindingNavigatorSeparator";
+            this.bindingNavigatorSeparator2.Name = "bindingNavigatorSeparator2";
             this.bindingNavigatorSeparator2.Size = new System.Drawing.Size(6, 25);
             // 
-            // bindingNavigatorAddNewItem
+            // dgvEmployes1
             // 
-            this.bindingNavigatorAddNewItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorAddNewItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorAddNewItem.Image")));
-            this.bindingNavigatorAddNewItem.Name = "bindingNavigatorAddNewItem";
-            this.bindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorAddNewItem.Size = new System.Drawing.Size(23, 22);
-            this.bindingNavigatorAddNewItem.Text = "Ajouter nouveau";
-            // 
-            // bindingNavigatorDeleteItem
-            // 
-            this.bindingNavigatorDeleteItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.bindingNavigatorDeleteItem.Image = ((System.Drawing.Image)(resources.GetObject("bindingNavigatorDeleteItem.Image")));
-            this.bindingNavigatorDeleteItem.Name = "bindingNavigatorDeleteItem";
-            this.bindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = true;
-            this.bindingNavigatorDeleteItem.Size = new System.Drawing.Size(23, 22);
-            this.bindingNavigatorDeleteItem.Text = "Supprimer";
-            // 
-            // employesBindingNavigatorSaveItem
-            // 
-            this.employesBindingNavigatorSaveItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.employesBindingNavigatorSaveItem.Enabled = false;
-            this.employesBindingNavigatorSaveItem.Image = ((System.Drawing.Image)(resources.GetObject("employesBindingNavigatorSaveItem.Image")));
-            this.employesBindingNavigatorSaveItem.Name = "employesBindingNavigatorSaveItem";
-            this.employesBindingNavigatorSaveItem.Size = new System.Drawing.Size(23, 22);
-            this.employesBindingNavigatorSaveItem.Text = "Enregistrer les données";
-            // 
-            // employesDataGridView
-            // 
-            this.employesDataGridView.AutoGenerateColumns = false;
-            this.employesDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.employesDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dgvEmployes1.AutoGenerateColumns = false;
+            this.dgvEmployes1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvEmployes1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvEmployes1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn1,
             this.dataGridViewTextBoxColumn2,
             this.dataGridViewTextBoxColumn3,
@@ -223,11 +196,11 @@
             this.dataGridViewTextBoxColumn17,
             this.dataGridViewTextBoxColumn18,
             this.dataGridViewTextBoxColumn19});
-            this.employesDataGridView.DataSource = this.employesBindingSource;
-            this.employesDataGridView.Location = new System.Drawing.Point(90, 101);
-            this.employesDataGridView.Name = "employesDataGridView";
-            this.employesDataGridView.Size = new System.Drawing.Size(620, 220);
-            this.employesDataGridView.TabIndex = 1;
+            this.dgvEmployes1.DataSource = this.employesBindingSource;
+            this.dgvEmployes1.Location = new System.Drawing.Point(32, 166);
+            this.dgvEmployes1.Name = "dgvEmployes1";
+            this.dgvEmployes1.Size = new System.Drawing.Size(715, 268);
+            this.dgvEmployes1.TabIndex = 1;
             // 
             // dataGridViewTextBoxColumn1
             // 
@@ -343,12 +316,64 @@
             this.dataGridViewTextBoxColumn19.HeaderText = "TypesEmploye";
             this.dataGridViewTextBoxColumn19.Name = "dataGridViewTextBoxColumn19";
             // 
+            // btnModifier
+            // 
+            this.btnModifier.Location = new System.Drawing.Point(64, 79);
+            this.btnModifier.Name = "btnModifier";
+            this.btnModifier.Size = new System.Drawing.Size(101, 38);
+            this.btnModifier.TabIndex = 2;
+            this.btnModifier.Text = "Modifier";
+            this.btnModifier.UseVisualStyleBackColor = true;
+            this.btnModifier.Click += new System.EventHandler(this.btnModifier_Click);
+            // 
+            // btnAjouter
+            // 
+            this.btnAjouter.Location = new System.Drawing.Point(197, 79);
+            this.btnAjouter.Name = "btnAjouter";
+            this.btnAjouter.Size = new System.Drawing.Size(101, 38);
+            this.btnAjouter.TabIndex = 3;
+            this.btnAjouter.Text = "Ajouter";
+            this.btnAjouter.UseVisualStyleBackColor = true;
+            this.btnAjouter.Click += new System.EventHandler(this.btnAjouter_Click);
+            // 
+            // btnSupprimer
+            // 
+            this.btnSupprimer.Location = new System.Drawing.Point(323, 79);
+            this.btnSupprimer.Name = "btnSupprimer";
+            this.btnSupprimer.Size = new System.Drawing.Size(101, 38);
+            this.btnSupprimer.TabIndex = 4;
+            this.btnSupprimer.Text = "Supprimer";
+            this.btnSupprimer.UseVisualStyleBackColor = true;
+            // 
+            // btnRetour
+            // 
+            this.btnRetour.Location = new System.Drawing.Point(323, 503);
+            this.btnRetour.Name = "btnRetour";
+            this.btnRetour.Size = new System.Drawing.Size(101, 38);
+            this.btnRetour.TabIndex = 5;
+            this.btnRetour.Text = "Retourner au menu";
+            this.btnRetour.UseVisualStyleBackColor = true;
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(197, 503);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(101, 38);
+            this.button1.TabIndex = 6;
+            this.button1.Text = "Enregistrer";
+            this.button1.UseVisualStyleBackColor = true;
+            // 
             // frmGestionEmployes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.employesDataGridView);
+            this.ClientSize = new System.Drawing.Size(1181, 553);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.btnRetour);
+            this.Controls.Add(this.btnSupprimer);
+            this.Controls.Add(this.btnAjouter);
+            this.Controls.Add(this.btnModifier);
+            this.Controls.Add(this.dgvEmployes1);
             this.Controls.Add(this.employesBindingNavigator);
             this.Name = "frmGestionEmployes";
             this.Text = "Gestion des employés";
@@ -357,7 +382,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.employesBindingNavigator)).EndInit();
             this.employesBindingNavigator.ResumeLayout(false);
             this.employesBindingNavigator.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.employesDataGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvEmployes1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -367,9 +392,7 @@
 
         private System.Windows.Forms.BindingSource employesBindingSource;
         private System.Windows.Forms.BindingNavigator employesBindingNavigator;
-        private System.Windows.Forms.ToolStripButton bindingNavigatorAddNewItem;
         private System.Windows.Forms.ToolStripLabel bindingNavigatorCountItem;
-        private System.Windows.Forms.ToolStripButton bindingNavigatorDeleteItem;
         private System.Windows.Forms.ToolStripButton bindingNavigatorMoveFirstItem;
         private System.Windows.Forms.ToolStripButton bindingNavigatorMovePreviousItem;
         private System.Windows.Forms.ToolStripSeparator bindingNavigatorSeparator;
@@ -378,8 +401,7 @@
         private System.Windows.Forms.ToolStripButton bindingNavigatorMoveNextItem;
         private System.Windows.Forms.ToolStripButton bindingNavigatorMoveLastItem;
         private System.Windows.Forms.ToolStripSeparator bindingNavigatorSeparator2;
-        private System.Windows.Forms.ToolStripButton employesBindingNavigatorSaveItem;
-        private System.Windows.Forms.DataGridView employesDataGridView;
+        private System.Windows.Forms.DataGridView dgvEmployes1;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn3;
@@ -399,5 +421,10 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn17;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn18;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn19;
+        private System.Windows.Forms.Button btnModifier;
+        private System.Windows.Forms.Button btnAjouter;
+        private System.Windows.Forms.Button btnSupprimer;
+        private System.Windows.Forms.Button btnRetour;
+        private System.Windows.Forms.Button button1;
     }
 }

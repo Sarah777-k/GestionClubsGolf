@@ -60,6 +60,12 @@
       <DependentUpon>frmMenu.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Commun\Session.cs" />
+    <Compile Include="Forms\Employes\frmAjoutEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Employes\frmAjoutEmploye.Designer.cs">
+      <DependentUpon>frmAjoutEmploye.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Employes\frmGestionEmployes.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -118,6 +124,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Commun\frmMenu.resx">
       <DependentUpon>frmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Employes\frmAjoutEmploye.resx">
+      <DependentUpon>frmAjoutEmploye.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmGestionEmployes.resx">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>

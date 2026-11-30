@@ -26,5 +26,25 @@ namespace GestionClubsGolf.Forms.Employes
                                                orderby unEmploye.No
                                                select unEmploye;
         }
+        private void btnAjouter_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnModifier_Click(object sender, EventArgs e)
+        {
+            GestionClubsGolf.Data.Employes employeChoisi = (GestionClubsGolf.Data.Employes)employesBindingSource.Current;
+
+            if (employeChoisi == null)
+            {
+                MessageBox.Show("Veuillez selectionner un employé.", "Modification");
+                return;
+            }
+
+            //frmModifierEmploye laModification = new frmModifierEmploye();
+            //laModification.noEmploye = employeChoisi.No;
+            //laModification.ShowDialog();
+            //chargerEmployes();
+        }
     }
 }
