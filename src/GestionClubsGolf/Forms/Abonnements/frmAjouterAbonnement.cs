@@ -1,4 +1,5 @@
 ﻿using GestionClubsGolf.Data;
+using GestionClubsGolf.Forms.Commun;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -38,6 +39,8 @@ namespace GestionClubsGolf.Forms.Abonnements
                 pnlEnfants.BringToFront();
 
             btnPrecedent.Enabled = (etapeActuelle > 1);
+            btnPrecedent.Visible = (etapeActuelle > 1);
+            btnMenu.Visible =(etapeActuelle == 1);
 
             btnSuivant.Visible = (etapeActuelle < derniereEtape);
             btnEnregistrer.Visible = (etapeActuelle == derniereEtape);
@@ -533,7 +536,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 return;
 
             }
-            //EnregistrerAbonnement();
+            EnregistrerAbonnement();
         }
         private void EnregistrerAbonnement()
         {
@@ -625,13 +628,11 @@ namespace GestionClubsGolf.Forms.Abonnements
                         "L'abonnement a été enregistré avec succès."
                     );
 
-                    Close();
                 }
                 catch (Exception ex)
                 {
                     // annuler les changements
                     transaction.Rollback();
-
                     MessageBox.Show(
                         "Erreur lors de l'enregistrement : " +
                         ex.Message
@@ -641,6 +642,13 @@ namespace GestionClubsGolf.Forms.Abonnements
 
         }
 
-       
+        private void btnMenu_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            frmMenu menu = new frmMenu();
+            menu.StartPosition = FormStartPosition.Manual;
+            menu.Location = new Point(this.Location.X, this.Location.Y);
+            menu.Show();
+        }
     }
 }
