@@ -32,26 +32,26 @@ namespace GestionClubsGolf.Forms.Commun
         {
             // griser les boutons du menu selon le type d'utilisateur
 
-            //lblConnecteEnTantQue.Text = "Connecté en tant que " + Session.employeConnecte.Prenom + " " + Session.employeConnecte.Nom;
+            lblConnecteEnTantQue.Text = "Connecté en tant que " + Session.employeConnecte.Prenom + " " + Session.employeConnecte.Nom;
 
-            //int type = Session.employeConnecte.NoTypeEmploye;
+            int type = Session.employeConnecte.NoTypeEmploye;
 
-            //// Administration
-            //btnGestionEmployes.Enabled = (type == 1 || type == 2);
-            //btnPrixDepensesObligatoires.Enabled = (type == 1 || type == 2 || type == 3);
+            // Administration
+            btnGestionEmployes.Enabled = (type == 1 || type == 2);
+            btnPrixDepensesObligatoires.Enabled = (type == 1 || type == 2 || type == 3);
 
-            //// Abonnés
-            //btnAbonnement.Enabled = (type == 1 || type == 3 || type == 4);
-            //btnReabonnement.Enabled = (type == 1 || type == 3 || type == 4);
-            //btnMajAbonnes.Enabled = (type == 1 || type == 3 || type == 4);
+            // Abonnés
+            btnAbonnement.Enabled = (type == 1 || type == 3 || type == 4);
+            btnReabonnement.Enabled = (type == 1 || type == 3 || type == 4);
+            btnMajAbonnes.Enabled = (type == 1 || type == 3 || type == 4);
 
-            //// Activités
-            //btnPartiesJouees.Enabled = (type == 1 || type == 3 || type == 4);
-            //btnInscriptionDepense.Enabled = (type != 4);
+            // Activités
+            btnPartiesJouees.Enabled = (type == 1 || type == 3 || type == 4);
+            btnInscriptionDepense.Enabled = (type != 4);
 
-            //// Consultation
-            //btnRapports.Enabled = (type == 1 || type == 2 || type == 3);
-            //btnStatistiques.Enabled = (type == 1 || type == 2 || type == 3);
+            // Consultation
+            btnRapports.Enabled = (type == 1 || type == 2 || type == 3);
+            btnStatistiques.Enabled = (type == 1 || type == 2 || type == 3);
         }
 
         private void btnGestionEmployes_Click(object sender, EventArgs e)

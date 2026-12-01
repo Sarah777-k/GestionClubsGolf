@@ -27,6 +27,7 @@ namespace GestionClubsGolf.Forms.Authentification
 
         private void btnConnexion_Click(object sender, EventArgs e)
         {
+            DataClasses1DataContext monDataContext = new DataClasses1DataContext();
 
             int noEmploye = Convert.ToInt32(nudNo.Value);
             string message = "L'utilisateur ou le mot de passe est incorrect.";

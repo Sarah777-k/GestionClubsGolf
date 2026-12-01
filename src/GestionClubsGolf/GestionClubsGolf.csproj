@@ -72,6 +72,12 @@
     <Compile Include="Forms\Employes\frmGestionEmployes.Designer.cs">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Employes\frmModifierEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Employes\frmModifierEmploye.Designer.cs">
+      <DependentUpon>frmModifierEmploye.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Settings.Designer.cs">
@@ -130,6 +136,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmGestionEmployes.resx">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Employes\frmModifierEmploye.resx">
+      <DependentUpon>frmModifierEmploye.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
