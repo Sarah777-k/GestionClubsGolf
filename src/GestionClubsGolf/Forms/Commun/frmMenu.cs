@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
 
 namespace GestionClubsGolf.Forms.Commun
@@ -49,9 +50,13 @@ namespace GestionClubsGolf.Forms.Commun
             btnPartiesJouees.Enabled = (type == 1 || type == 3 || type == 4);
             btnInscriptionDepense.Enabled = (type != 4);
 
-            // Consultation
-            btnRapports.Enabled = (type == 1 || type == 2 || type == 3);
-            btnStatistiques.Enabled = (type == 1 || type == 2 || type == 3);
+            // Rapports
+            btnRapportDepensesEmploye.Enabled = (type == 1 || type == 2 || type == 3);
+            btnRapportDepensesAbonnement.Enabled = (type == 1 || type == 2 || type == 3);
+            btnRapportDepensesAnnee.Enabled = (type == 1 || type == 2 || type == 3);
+
+            // Statistiques
+            btnStats.Enabled = (type == 1 || type == 2 || type == 3);
         }
 
         private void btnGestionEmployes_Click(object sender, EventArgs e)
@@ -59,6 +64,30 @@ namespace GestionClubsGolf.Forms.Commun
             frmGestionEmployes leGestionEmployes = new frmGestionEmployes();
             this.Hide();
             leGestionEmployes.ShowDialog();
+            this.Show();
+        }
+
+        private void btnRapportDepensesEmploye_Click(object sender, EventArgs e)
+        {
+            frmDepensesEmployes leRapport = new frmDepensesEmployes();
+            this.Hide();
+            leRapport.ShowDialog();
+            this.Show();
+        }
+
+        private void btnRapportDepensesAnnee_Click(object sender, EventArgs e)
+        {
+            frmDepensesAnnees leRapport = new frmDepensesAnnees();
+            this.Hide();
+            leRapport.ShowDialog();
+            this.Show();
+        }
+
+        private void btnRapportDepensesAbonnement_Click(object sender, EventArgs e)
+        {
+            frmDepensesAbonnement leRapport = new frmDepensesAbonnement();
+            this.Hide();
+            leRapport.ShowDialog();
             this.Show();
         }
     }

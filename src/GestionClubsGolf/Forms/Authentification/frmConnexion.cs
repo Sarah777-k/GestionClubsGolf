@@ -18,7 +18,6 @@ namespace GestionClubsGolf.Forms.Authentification
         {
             InitializeComponent();
         }
-        DataClasses1DataContext monDataContext = new DataClasses1DataContext();
 
         private void frmConnexion_Load(object sender, EventArgs e)
         {
