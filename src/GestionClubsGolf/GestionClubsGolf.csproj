@@ -77,6 +77,24 @@
     </Compile>
     <Compile Include="Forms\Employes\frmModifierEmploye.Designer.cs">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
+	</Compile>
+    <Compile Include="Forms\Depenses\frmDepensesAbonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmDepensesAbonnement.Designer.cs">
+      <DependentUpon>frmDepensesAbonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmDepensesAnnees.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmDepensesAnnees.Designer.cs">
+      <DependentUpon>frmDepensesAnnees.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmDepensesEmployes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmDepensesEmployes.Designer.cs">
+      <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -116,6 +134,7 @@
   <ItemGroup>
     <Folder Include="Forms\Abonnements\" />
     <Folder Include="Forms\Depenses\" />
+    <Folder Include="Forms\Employes\" />
     <Folder Include="Forms\Parties\" />
     <Folder Include="Forms\Rapports\" />
     <Folder Include="Forms\Statistiques\" />
@@ -139,6 +158,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmModifierEmploye.resx">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
+	</EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmDepensesAbonnement.resx">
+      <DependentUpon>frmDepensesAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmDepensesAnnees.resx">
+      <DependentUpon>frmDepensesAnnees.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmDepensesEmployes.resx">
+      <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
