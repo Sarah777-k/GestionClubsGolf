@@ -9,6 +9,6 @@ namespace GestionClubsGolf.Forms.Commun
 {
     public static class Session
     {
-        public static Employes employeConnecte;
+        public static Data.Employes employeConnecte;
     }
 }
