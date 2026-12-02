@@ -40,13 +40,13 @@
             this.btnPrixDepensesObligatoires = new System.Windows.Forms.Button();
             this.btnGestionEmployes = new System.Windows.Forms.Button();
             this.gbRapports = new System.Windows.Forms.GroupBox();
+            this.btnRapportDepensesAnnee = new System.Windows.Forms.Button();
             this.btnRapportDepensesAbonnement = new System.Windows.Forms.Button();
             this.btnRapportDepensesEmploye = new System.Windows.Forms.Button();
             this.btnQuitter = new System.Windows.Forms.Button();
             this.btnDeconnexion = new System.Windows.Forms.Button();
             this.gpStats = new System.Windows.Forms.GroupBox();
             this.btnStats = new System.Windows.Forms.Button();
-            this.btnRapportDepensesAnnee = new System.Windows.Forms.Button();
             this.gbAbonnes.SuspendLayout();
             this.gbActivites.SuspendLayout();
             this.gbAdmin.SuspendLayout();
@@ -106,6 +106,7 @@
             this.btnAbonnement.TabIndex = 0;
             this.btnAbonnement.Text = "Abonnement";
             this.btnAbonnement.UseVisualStyleBackColor = true;
+            this.btnAbonnement.Click += new System.EventHandler(this.btnAbonnement_Click);
             // 
             // gbActivites
             // 
@@ -185,6 +186,17 @@
             this.gbRapports.TabStop = false;
             this.gbRapports.Text = "Rapports";
             // 
+            // btnRapportDepensesAnnee
+            // 
+            this.btnRapportDepensesAnnee.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRapportDepensesAnnee.Location = new System.Drawing.Point(197, 21);
+            this.btnRapportDepensesAnnee.Name = "btnRapportDepensesAnnee";
+            this.btnRapportDepensesAnnee.Size = new System.Drawing.Size(137, 23);
+            this.btnRapportDepensesAnnee.TabIndex = 5;
+            this.btnRapportDepensesAnnee.Text = "Dépenses année";
+            this.btnRapportDepensesAnnee.UseVisualStyleBackColor = true;
+            this.btnRapportDepensesAnnee.Click += new System.EventHandler(this.btnRapportDepensesAnnee_Click);
+            // 
             // btnRapportDepensesAbonnement
             // 
             this.btnRapportDepensesAbonnement.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -249,17 +261,6 @@
             this.btnStats.TabIndex = 4;
             this.btnStats.Text = "Statistiques";
             this.btnStats.UseVisualStyleBackColor = true;
-            // 
-            // btnRapportDepensesAnnee
-            // 
-            this.btnRapportDepensesAnnee.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRapportDepensesAnnee.Location = new System.Drawing.Point(197, 21);
-            this.btnRapportDepensesAnnee.Name = "btnRapportDepensesAnnee";
-            this.btnRapportDepensesAnnee.Size = new System.Drawing.Size(137, 23);
-            this.btnRapportDepensesAnnee.TabIndex = 5;
-            this.btnRapportDepensesAnnee.Text = "Dépenses année";
-            this.btnRapportDepensesAnnee.UseVisualStyleBackColor = true;
-            this.btnRapportDepensesAnnee.Click += new System.EventHandler(this.btnRapportDepensesAnnee_Click);
             // 
             // frmMenu
             // 
