@@ -57,9 +57,9 @@
             this.dataGridViewTextBoxColumn2,
             this.dataGridViewTextBoxColumn3});
             this.depensesDataGridView.DataSource = this.depensesBindingSource;
-            this.depensesDataGridView.Location = new System.Drawing.Point(12, 32);
+            this.depensesDataGridView.Location = new System.Drawing.Point(12, 79);
             this.depensesDataGridView.Name = "depensesDataGridView";
-            this.depensesDataGridView.Size = new System.Drawing.Size(776, 394);
+            this.depensesDataGridView.Size = new System.Drawing.Size(776, 347);
             this.depensesDataGridView.TabIndex = 0;
             // 
             // dataGridViewTextBoxColumn5
@@ -99,10 +99,10 @@
             // lblTitre
             // 
             this.lblTitre.AutoSize = true;
-            this.lblTitre.Font = new System.Drawing.Font("MS Reference Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(12, 9);
+            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitre.Location = new System.Drawing.Point(8, 31);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(334, 20);
+            this.lblTitre.Size = new System.Drawing.Size(277, 21);
             this.lblTitre.TabIndex = 5;
             this.lblTitre.Text = "Rapport des dépense des employés";
             // 

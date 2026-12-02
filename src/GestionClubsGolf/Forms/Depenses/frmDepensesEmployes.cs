@@ -49,9 +49,9 @@ namespace GestionClubsGolf.Forms.Depenses
 
         private void btnRetour_Click(object sender, EventArgs e)
         {
-            frmMenu menuPrincipal = new frmMenu();
-            menuPrincipal.Show();
             this.Close();
         }
+
+
     }
 }

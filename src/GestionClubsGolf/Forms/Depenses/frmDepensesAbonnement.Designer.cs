@@ -31,11 +31,11 @@
             this.components = new System.ComponentModel.Container();
             this.depensesBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.depensesDataGridView = new System.Windows.Forms.DataGridView();
-            this.button1 = new System.Windows.Forms.Button();
             this.dataGridViewTextBoxColumn4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn8 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.button1 = new System.Windows.Forms.Button();
             this.lblTitre = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.depensesBindingSource)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.depensesDataGridView)).BeginInit();
@@ -56,20 +56,10 @@
             this.dataGridViewTextBoxColumn8,
             this.dataGridViewTextBoxColumn1});
             this.depensesDataGridView.DataSource = this.depensesBindingSource;
-            this.depensesDataGridView.Location = new System.Drawing.Point(12, 32);
+            this.depensesDataGridView.Location = new System.Drawing.Point(12, 63);
             this.depensesDataGridView.Name = "depensesDataGridView";
-            this.depensesDataGridView.Size = new System.Drawing.Size(776, 394);
+            this.depensesDataGridView.Size = new System.Drawing.Size(776, 363);
             this.depensesDataGridView.TabIndex = 1;
-            // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(625, 443);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(163, 28);
-            this.button1.TabIndex = 2;
-            this.button1.Text = "Retour";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // dataGridViewTextBoxColumn4
             // 
@@ -95,13 +85,23 @@
             this.dataGridViewTextBoxColumn1.HeaderText = "Nom de l\'employe";
             this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
             // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(625, 443);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(163, 28);
+            this.button1.TabIndex = 2;
+            this.button1.Text = "Retour";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // lblTitre
             // 
             this.lblTitre.AutoSize = true;
-            this.lblTitre.Font = new System.Drawing.Font("MS Reference Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(12, 9);
+            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitre.Location = new System.Drawing.Point(12, 21);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(370, 20);
+            this.lblTitre.Size = new System.Drawing.Size(308, 21);
             this.lblTitre.TabIndex = 3;
             this.lblTitre.Text = "Rapport des dépense des abonnements";
             // 
