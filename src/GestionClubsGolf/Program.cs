@@ -1,5 +1,9 @@
+using GestionClubsGolf.Forms.Depenses;
 using System;
 using System.Windows.Forms;
+using GestionClubsGolf.Forms.Authentification;
+using GestionClubsGolf.Forms.Commun;
+using GestionClubsGolf.Forms.Employes;
 
 namespace GestionClubsGolf
 {
@@ -10,7 +14,7 @@ namespace GestionClubsGolf
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-           // Application.Run(new Menu()); 
+            Application.Run(new frmConnexion());
         }
     }
 }
