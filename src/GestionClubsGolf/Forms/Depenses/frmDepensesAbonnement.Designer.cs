@@ -113,6 +113,7 @@
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.depensesDataGridView);
+            this.MaximizeBox = false;
             this.Name = "frmDepensesAbonnement";
             this.Text = "frmDepensesAbonnement";
             this.Load += new System.EventHandler(this.frmDepensesAbonnement_Load);

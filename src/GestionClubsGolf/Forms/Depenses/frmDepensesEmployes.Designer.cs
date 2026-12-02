@@ -114,6 +114,7 @@
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.btnRetour);
             this.Controls.Add(this.depensesDataGridView);
+            this.MaximizeBox = false;
             this.Name = "frmDepensesEmployes";
             this.Text = "frmDepensesEmployes";
             this.Load += new System.EventHandler(this.frmDepensesEmployes_Load_1);
