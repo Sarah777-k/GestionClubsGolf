@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GestionClubsGolf.Forms.Commun;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,13 @@ namespace GestionClubsGolf.Forms.Depenses
         public frmDepensesAnnees()
         {
             InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            frmMenu menuPrincipal = new frmMenu();
+            menuPrincipal.Show();
+            this.Close();
         }
     }
 }

@@ -1,4 +1,5 @@
 ﻿using GestionClubsGolf.Data;
+using GestionClubsGolf.Forms.Commun;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -42,6 +43,13 @@ namespace GestionClubsGolf.Forms.Depenses
                  Abonnements = d.IdAbonnement,
                  Remarque = d.Remarque
              };
+        }
+
+        private void btnRetour_Click(object sender, EventArgs e)
+        {
+            frmMenu menuPrincipal = new frmMenu();
+            menuPrincipal.Show();
+            this.Close();
         }
     }
 }

@@ -1,4 +1,5 @@
 ﻿using GestionClubsGolf.Data;
+using GestionClubsGolf.Forms.Commun;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -32,6 +33,13 @@ namespace GestionClubsGolf.Forms.Depenses
                  Services = s.TypeService,
                  Montant = d.Montant,
              };
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            frmMenu menuPrincipal = new frmMenu();
+            menuPrincipal.Show();
+            this.Close();
         }
     }
 }
