@@ -18,8 +18,6 @@ namespace GestionClubsGolf.Forms.Depenses
         public frmChoixEmploye()
         {
             InitializeComponent();
-            this.Load += frmChoixEmploye_Load;
-            btnAfficher.Click += btnAfficher_Click;
         }
 
         private void frmChoixEmploye_Load(object sender, EventArgs e)
@@ -32,11 +30,17 @@ namespace GestionClubsGolf.Forms.Depenses
                     emp.No,
                     NomComplet = emp.Prenom + " " + emp.Nom
                 })
+                .Distinct()
                 .ToList();
 
             cmbEmploye.DisplayMember = "NomComplet";
             cmbEmploye.ValueMember = "No";
             cmbEmploye.DataSource = employes;
+
+            if (cmbEmploye.Items.Count > 0)
+            {
+                cmbEmploye.SelectedIndex = 0;
+            }
         }
 
         private void cmbEmploye_SelectedIndexChanged(object sender, EventArgs e)
@@ -58,7 +62,11 @@ namespace GestionClubsGolf.Forms.Depenses
             {
                 frmRapport.ShowDialog();
             }
-            this.Close();
+
+            if (!this.IsDisposed)
+            {
+                this.Show();
+            }
         }
 
         private void btnRetour_Click(object sender, EventArgs e)

@@ -25,10 +25,16 @@ namespace GestionClubsGolf.Forms.Depenses
         public frmDepensesAnnees(int annee) : this()
         {
             _annee = annee;
+            lblTitre.Text = $"Rapport des dépenses - {annee}";
         }
 
         private void frmDepensesAnnees_Load(object sender, EventArgs e)
         {
+            if (_annee.HasValue)
+            {
+                lblTitre.Text = $"Rapport des dépenses - {_annee.Value}";
+            }
+
             var requete =
                 from d in monDataContext.Depenses
                 join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id

@@ -25,10 +25,31 @@ namespace GestionClubsGolf.Forms.Depenses
         public frmDepensesAbonnement(string idAbonnement) : this()
         {
             _idAbonnement = idAbonnement;
+            MettreAJourTitreAbonnement();
+        }
+
+        private void MettreAJourTitreAbonnement()
+        {
+            if (string.IsNullOrWhiteSpace(_idAbonnement))
+            {
+                return;
+            }
+
+            var abonnement = monDataContext.Abonnements
+                .Where(ab => ab.Id == _idAbonnement)
+                .Select(ab => new { ab.Id, ab.Prenom, ab.Nom })
+                .FirstOrDefault();
+
+            if (abonnement != null)
+            {
+                lblTitre.Text = $"Rapport des dépenses - {abonnement.Prenom} {abonnement.Nom} ({abonnement.Id})";
+            }
         }
 
         private void frmDepensesAbonnement_Load(object sender, EventArgs e)
         {
+            MettreAJourTitreAbonnement();
+
             var requete =
                 from d in monDataContext.Depenses
                 join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id

@@ -25,6 +25,25 @@ namespace GestionClubsGolf.Forms.Depenses
         public frmDepensesEmployes(int noEmploye) : this()
         {
             _noEmploye = noEmploye;
+            MettreAJourTitreEmploye();
+        }
+
+        private void MettreAJourTitreEmploye()
+        {
+            if (!_noEmploye.HasValue)
+            {
+                return;
+            }
+
+            var employe = monDataContext.Employes
+                .Where(emp => emp.No == _noEmploye.Value)
+                .Select(emp => new { emp.Prenom, emp.Nom })
+                .FirstOrDefault();
+
+            if (employe != null)
+            {
+                lblTitre.Text = $"Rapport des dépenses - {employe.Prenom} {employe.Nom}";
+            }
         }
 
         private void depensesBindingSource_CurrentChanged(object sender, EventArgs e)
@@ -34,6 +53,8 @@ namespace GestionClubsGolf.Forms.Depenses
 
         private void frmDepensesEmployes_Load_1(object sender, EventArgs e)
         {
+            MettreAJourTitreEmploye();
+
             var requete =
                 from d in monDataContext.Depenses
                 join s in monDataContext.Services on d.NoService equals s.No
@@ -49,16 +70,11 @@ namespace GestionClubsGolf.Forms.Depenses
                     Montant = d.Montant,
                 };
 
-            depensesBindingSource.DataSource = requete.ToList();
+            depensesBindingSource.DataSource = requete.Distinct().ToList();
         }
 
         private void btnRetour_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            using (frmChoixEmploye frmChoix = new frmChoixEmploye())
-            {
-                frmChoix.ShowDialog();
-            }
             this.Close();
         }
     }
