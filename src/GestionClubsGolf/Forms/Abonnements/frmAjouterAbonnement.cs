@@ -627,6 +627,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                     MessageBox.Show(
                         "L'abonnement a été enregistré avec succès."
                     );
+                    this.Close();
 
                 }
                 catch (Exception ex)
@@ -644,11 +645,7 @@ namespace GestionClubsGolf.Forms.Abonnements
 
         private void btnMenu_Click(object sender, EventArgs e)
         {
-            this.Hide();
-            frmMenu menu = new frmMenu();
-            menu.StartPosition = FormStartPosition.Manual;
-            menu.Location = new Point(this.Location.X, this.Location.Y);
-            menu.Show();
+            this.Close();
         }
     }
 }
