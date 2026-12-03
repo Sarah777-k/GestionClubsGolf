@@ -551,7 +551,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 IsolationLevel.Serializable))
             {
                 monDataContext.Transaction = transaction;
-
+                // add transac portee commme labo9
                 try
                 {
                     // generer le prochain identifiant avec linq
