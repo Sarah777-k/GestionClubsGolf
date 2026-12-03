@@ -28,6 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.components = new System.ComponentModel.Container();
             this.depensesBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.depensesDataGridView = new System.Windows.Forms.DataGridView();
@@ -48,18 +51,49 @@
             // 
             // depensesDataGridView
             // 
+            this.depensesDataGridView.AllowUserToAddRows = false;
+            this.depensesDataGridView.AllowUserToDeleteRows = false;
+            this.depensesDataGridView.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.depensesDataGridView.AutoGenerateColumns = false;
             this.depensesDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.depensesDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.depensesDataGridView.BackgroundColor = System.Drawing.Color.White;
+            this.depensesDataGridView.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.depensesDataGridView.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.White;
+            this.depensesDataGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.depensesDataGridView.ColumnHeadersHeight = 34;
+            this.depensesDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.depensesDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn5,
             this.dataGridViewTextBoxColumn4,
             this.dataGridViewTextBoxColumn2,
             this.dataGridViewTextBoxColumn3});
             this.depensesDataGridView.DataSource = this.depensesBindingSource;
-            this.depensesDataGridView.Location = new System.Drawing.Point(12, 79);
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(235)))), ((int)(((byte)(222)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            this.depensesDataGridView.DefaultCellStyle = dataGridViewCellStyle2;
+            this.depensesDataGridView.EnableHeadersVisualStyles = false;
+            this.depensesDataGridView.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(238)))));
+            this.depensesDataGridView.Location = new System.Drawing.Point(20, 62);
             this.depensesDataGridView.Name = "depensesDataGridView";
-            this.depensesDataGridView.Size = new System.Drawing.Size(776, 347);
+            this.depensesDataGridView.ReadOnly = true;
+            this.depensesDataGridView.RowHeadersVisible = false;
+            this.depensesDataGridView.RowTemplate.Height = 28;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.depensesDataGridView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
+            this.depensesDataGridView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.depensesDataGridView.Size = new System.Drawing.Size(780, 366);
             this.depensesDataGridView.TabIndex = 0;
             // 
             // dataGridViewTextBoxColumn5
@@ -83,40 +117,50 @@
             // dataGridViewTextBoxColumn3
             // 
             this.dataGridViewTextBoxColumn3.DataPropertyName = "DateDepense";
-            this.dataGridViewTextBoxColumn3.HeaderText = "Nom de l\'employe";
+            this.dataGridViewTextBoxColumn3.HeaderText = "Nom de l\'employé";
             this.dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
             // 
             // btnRetour
             // 
-            this.btnRetour.Location = new System.Drawing.Point(625, 443);
+            this.btnRetour.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnRetour.BackColor = System.Drawing.Color.White;
+            this.btnRetour.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
+            this.btnRetour.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRetour.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRetour.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRetour.Location = new System.Drawing.Point(630, 444);
             this.btnRetour.Name = "btnRetour";
-            this.btnRetour.Size = new System.Drawing.Size(163, 28);
+            this.btnRetour.Size = new System.Drawing.Size(170, 36);
             this.btnRetour.TabIndex = 4;
             this.btnRetour.Text = "Retour";
-            this.btnRetour.UseVisualStyleBackColor = true;
+            this.btnRetour.UseVisualStyleBackColor = false;
             this.btnRetour.Click += new System.EventHandler(this.btnRetour_Click);
             // 
             // lblTitre
             // 
             this.lblTitre.AutoSize = true;
-            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(8, 31);
+            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 13.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            this.lblTitre.Location = new System.Drawing.Point(20, 18);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(277, 21);
+            this.lblTitre.Size = new System.Drawing.Size(314, 25);
             this.lblTitre.TabIndex = 5;
-            this.lblTitre.Text = "Rapport des dépense des employés";
+            this.lblTitre.Text = "Rapport des dépenses des employés";
             // 
             // frmDepensesEmployes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 483);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.CancelButton = this.btnRetour;
+            this.ClientSize = new System.Drawing.Size(820, 496);
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.btnRetour);
             this.Controls.Add(this.depensesDataGridView);
             this.MaximizeBox = false;
             this.Name = "frmDepensesEmployes";
-            this.Text = "frmDepensesEmployes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Rapport des dépenses des employés";
             this.Load += new System.EventHandler(this.frmDepensesEmployes_Load_1);
             ((System.ComponentModel.ISupportInitialize)(this.depensesBindingSource)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.depensesDataGridView)).EndInit();

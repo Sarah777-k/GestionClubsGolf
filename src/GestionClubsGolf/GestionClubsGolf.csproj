@@ -66,6 +66,24 @@
       <DependentUpon>frmMenu.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Commun\Session.cs" />
+    <Compile Include="Forms\Depenses\frmChoixAbonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmChoixAbonnement.Designer.cs">
+      <DependentUpon>frmChoixAbonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmChoixAnnee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmChoixAnnee.Designer.cs">
+      <DependentUpon>frmChoixAnnee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmChoixEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmChoixEmploye.Designer.cs">
+      <DependentUpon>frmChoixEmploye.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Employes\frmAjoutEmploye.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -83,7 +101,7 @@
     </Compile>
     <Compile Include="Forms\Employes\frmModifierEmploye.Designer.cs">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
-	</Compile>
+    </Compile>
     <Compile Include="Forms\Depenses\frmDepensesAbonnement.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -138,10 +156,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Forms\Abonnements\" />
-    <Folder Include="Forms\Commun\" />
-    <Folder Include="Forms\Depenses\" />
-    <Folder Include="Forms\Employes\" />
     <Folder Include="Forms\Parties\" />
     <Folder Include="Forms\Rapports\" />
     <Folder Include="Forms\Statistiques\" />
@@ -160,6 +174,15 @@
     <EmbeddedResource Include="Forms\Commun\frmMenu.resx">
       <DependentUpon>frmMenu.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmChoixAbonnement.resx">
+      <DependentUpon>frmChoixAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmChoixAnnee.resx">
+      <DependentUpon>frmChoixAnnee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmChoixEmploye.resx">
+      <DependentUpon>frmChoixEmploye.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmAjoutEmploye.resx">
       <DependentUpon>frmAjoutEmploye.cs</DependentUpon>
     </EmbeddedResource>
@@ -168,7 +191,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmModifierEmploye.resx">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
-	</EmbeddedResource>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Depenses\frmDepensesAbonnement.resx">
       <DependentUpon>frmDepensesAbonnement.cs</DependentUpon>
     </EmbeddedResource>

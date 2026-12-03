@@ -14,19 +14,27 @@ namespace GestionClubsGolf.Forms.Depenses
 {
     public partial class frmDepensesAbonnement : Form
     {
-        DataClasses1DataContext monDataContext = new DataClasses1DataContext();
+        private readonly DataClasses1DataContext monDataContext = new DataClasses1DataContext();
+        private readonly string _idAbonnement;
+
         public frmDepensesAbonnement()
         {
             InitializeComponent();
         }
 
+        public frmDepensesAbonnement(string idAbonnement) : this()
+        {
+            _idAbonnement = idAbonnement;
+        }
+
         private void frmDepensesAbonnement_Load(object sender, EventArgs e)
         {
-            depensesBindingSource.DataSource =
+            var requete =
                 from d in monDataContext.Depenses
                 join ab in monDataContext.Abonnements on d.IdAbonnement equals ab.Id
                 join s in monDataContext.Services on d.NoService equals s.No
                 join emp in monDataContext.Employes on s.NoEmploye equals emp.No
+                where string.IsNullOrEmpty(_idAbonnement) || ab.Id == _idAbonnement
                 orderby ab.Nom, ab.Prenom, d.DateDepense
                 select new
                 {
@@ -34,8 +42,10 @@ namespace GestionClubsGolf.Forms.Depenses
                     Montant = d.Montant,
                     DateDepense = d.DateDepense,
                     Services = s.TypeService,
-                    no = emp.Prenom + " " + emp.Nom
+                    No = emp.Prenom + " " + emp.Nom
                 };
+
+            depensesBindingSource.DataSource = requete.Distinct().ToList();
         }
 
         private void button1_Click(object sender, EventArgs e)
