@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GestionClubsGolf.Forms.Abonnements;
 using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
 
@@ -88,6 +89,14 @@ namespace GestionClubsGolf.Forms.Commun
             frmDepensesAbonnement leRapport = new frmDepensesAbonnement();
             this.Hide();
             leRapport.ShowDialog();
+            this.Show();
+        }
+
+        private void btnAbonnement_Click(object sender, EventArgs e)
+        {
+            frmAjouterAbonnement leAbonnement = new frmAjouterAbonnement();
+            this.Hide();
+            leAbonnement.ShowDialog();
             this.Show();
         }
     }
