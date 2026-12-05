@@ -120,11 +120,23 @@
     <Compile Include="Forms\Depenses\frmDepensesEmployes.Designer.cs">
       <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Parties\frmChoixAnneeParties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\frmChoixAnneeParties.Designer.cs">
+      <DependentUpon>frmChoixAnneeParties.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Parties\frmChoixTerrain.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\Parties\frmChoixTerrain.Designer.cs">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Parties\frmPartiesJoueesAnnee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\frmPartiesJoueesAnnee.Designer.cs">
+      <DependentUpon>frmPartiesJoueesAnnee.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Parties\frmPartiesJoueesTerrain.cs">
       <SubType>Form</SubType>
@@ -212,8 +224,14 @@
     <EmbeddedResource Include="Forms\Depenses\frmDepensesEmployes.resx">
       <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Parties\frmChoixAnneeParties.resx">
+      <DependentUpon>frmChoixAnneeParties.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmChoixTerrain.resx">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesAnnee.resx">
+      <DependentUpon>frmPartiesJoueesAnnee.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesTerrain.resx">
       <DependentUpon>frmPartiesJoueesTerrain.cs</DependentUpon>
