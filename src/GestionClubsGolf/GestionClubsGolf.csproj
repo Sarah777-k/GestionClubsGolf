@@ -54,6 +54,12 @@
     <Compile Include="Forms\Abonnements\frmAjouterAbonnement.Designer.cs">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Abonnements\frmGestionAbonnes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Abonnements\frmGestionAbonnes.Designer.cs">
+      <DependentUpon>frmGestionAbonnes.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Abonnements\frmReabonnement.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -156,6 +162,9 @@
   <ItemGroup>
     <EmbeddedResource Include="Forms\Abonnements\frmAjouterAbonnement.resx">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Abonnements\frmGestionAbonnes.resx">
+      <DependentUpon>frmGestionAbonnes.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Abonnements\frmReabonnement.resx">
       <DependentUpon>frmReabonnement.cs</DependentUpon>
