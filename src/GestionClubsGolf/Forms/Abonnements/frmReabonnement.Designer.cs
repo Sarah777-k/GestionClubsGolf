@@ -37,7 +37,6 @@
             this.label2 = new System.Windows.Forms.Label();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.btnMenu = new System.Windows.Forms.Button();
-            this.btnAnnuler = new System.Windows.Forms.Button();
             this.btnEnregistrer = new System.Windows.Forms.Button();
             this.label4 = new System.Windows.Forms.Label();
             this.errMessage = new System.Windows.Forms.ErrorProvider(this.components);
@@ -53,7 +52,7 @@
             this.cboAbonnement.FormattingEnabled = true;
             this.cboAbonnement.ItemHeight = 20;
             this.cboAbonnement.Location = new System.Drawing.Point(13, 74);
-            this.cboAbonnement.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cboAbonnement.Margin = new System.Windows.Forms.Padding(4);
             this.cboAbonnement.MaxDropDownItems = 10;
             this.cboAbonnement.Name = "cboAbonnement";
             this.cboAbonnement.Size = new System.Drawing.Size(611, 28);
@@ -77,9 +76,9 @@
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Controls.Add(this.cboAbonnement);
             this.groupBox1.Location = new System.Drawing.Point(21, 85);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(4);
             this.groupBox1.Size = new System.Drawing.Size(652, 274);
             this.groupBox1.TabIndex = 2;
             this.groupBox1.TabStop = false;
@@ -88,7 +87,7 @@
             // 
             this.txtRemarque.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtRemarque.Location = new System.Drawing.Point(13, 194);
-            this.txtRemarque.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtRemarque.Margin = new System.Windows.Forms.Padding(4);
             this.txtRemarque.MinimumSize = new System.Drawing.Size(2, 30);
             this.txtRemarque.Name = "txtRemarque";
             this.txtRemarque.Size = new System.Drawing.Size(611, 22);
@@ -119,12 +118,11 @@
             // groupBox2
             // 
             this.groupBox2.Controls.Add(this.btnMenu);
-            this.groupBox2.Controls.Add(this.btnAnnuler);
             this.groupBox2.Controls.Add(this.btnEnregistrer);
             this.groupBox2.Location = new System.Drawing.Point(21, 367);
-            this.groupBox2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox2.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox2.Padding = new System.Windows.Forms.Padding(4);
             this.groupBox2.Size = new System.Drawing.Size(652, 90);
             this.groupBox2.TabIndex = 3;
             this.groupBox2.TabStop = false;
@@ -142,17 +140,6 @@
             this.btnMenu.Text = "Retour au menu";
             this.btnMenu.UseVisualStyleBackColor = false;
             this.btnMenu.Click += new System.EventHandler(this.btnMenu_Click);
-            // 
-            // btnAnnuler
-            // 
-            this.btnAnnuler.Location = new System.Drawing.Point(340, 33);
-            this.btnAnnuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.btnAnnuler.Name = "btnAnnuler";
-            this.btnAnnuler.Size = new System.Drawing.Size(127, 31);
-            this.btnAnnuler.TabIndex = 45;
-            this.btnAnnuler.Text = "Annuler";
-            this.btnAnnuler.UseVisualStyleBackColor = true;
-            this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
             // 
             // btnEnregistrer
             // 
@@ -193,7 +180,7 @@
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.MinimizeBox = false;
             this.MinimumSize = new System.Drawing.Size(22, 51);
             this.Name = "frmReabonnement";
@@ -218,7 +205,6 @@
         private System.Windows.Forms.TextBox txtRemarque;
         private System.Windows.Forms.GroupBox groupBox2;
         private System.Windows.Forms.Button btnMenu;
-        private System.Windows.Forms.Button btnAnnuler;
         private System.Windows.Forms.Button btnEnregistrer;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.ErrorProvider errMessage;

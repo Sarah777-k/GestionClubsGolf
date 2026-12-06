@@ -3,11 +3,16 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
+using System.Net;
+using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Threading.Tasks;
+using System.Transactions;
 using System.Windows.Forms;
+
 
 namespace GestionClubsGolf.Forms.Abonnements
 {
@@ -89,6 +94,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 {
                     btnEnregistrer.Enabled = false;
                     MessageBox.Show("Aucun abonnement ne peut etre renouvele aujourd'hui.");
+                    this.Close();
                 }
                 else
                 {
@@ -99,17 +105,134 @@ namespace GestionClubsGolf.Forms.Abonnements
 
         private void btnEnregistrer_Click(object sender, EventArgs e)
         {
+            errMessage.Clear();
 
+            // verifier qu'un abonnement est selectionne
+            if (cboAbonnement.SelectedIndex == -1 ||
+                cboAbonnement.SelectedValue == null)
+            {
+                errMessage.SetError(cboAbonnement,
+                    "Selectionnez un abonnement a renouveler.");
+                return;
+            }
+            EnregistrerReabonnement();
         }
 
-        private void btnAnnuler_Click(object sender, EventArgs e)
+        private void EnregistrerReabonnement()
         {
+            if (cboAbonnement.SelectedValue == null)
+            {
+                MessageBox.Show("Sélectionnez un abonnement.");
+                return;
+            }
 
+            string idAbonnement = cboAbonnement.SelectedValue.ToString();
+            DateTime dateDuJour = DateTime.Today;
+
+            try
+            {
+                //Gestion de la transaction pour éviter les conflits d'accès simultanés:
+                //*employe A renouvelle un abonnement, employe B tente de renouveler le meme abonnement en meme temps*
+                //la transaction de B ne doit pas enregistrer un deuxieme renouvellement non admissible
+                //elle peut être refusee par la revérification ou échouer sur un conflit SQL
+                //dans les deux cas, on affiche un message et on actualise la liste
+                // commencer la transaction
+                using (var porteeTransaction = new TransactionScope(
+                    TransactionScopeOption.Required,
+                    new TransactionOptions
+                    {
+                        IsolationLevel = System.Transactions.IsolationLevel.Serializable //aide à protéger la vérification et l'insertion contre les opérations simultanée
+                    }))
+                {
+                    using (var contexte = new DataClasses1DataContext())
+                    {
+                        // verifier que l'abonnement existe
+                        var abonnement = contexte.Abonnements
+                            .SingleOrDefault(a => a.Id == idAbonnement);
+                        if (abonnement == null)
+                        {
+                            throw new InvalidOperationException(
+                                "Cet abonnement n'existe plus.");
+                        }
+                        // recuperer la derniere date de renouvellement
+                        DateTime? derniereDate = contexte.Reabonnements
+                            .Where(r => r.IdAbonnement == idAbonnement)
+                            .Select(r => (DateTime?)r.DateRenouvellement)
+                            .Max();
+
+                        // prendre la date d'abonnement si aucun renouvellement
+                        DateTime dateReference = derniereDate ??
+                            abonnement.DateAbonnement;
+
+                        // verifier si un an est ecoule
+                        if (dateDuJour < dateReference.Date.AddYears(1))
+                        {
+                            throw new InvalidOperationException(
+                                "Cet abonnement ne peut pas encore être renouvelé.");
+                        }
+
+                        // creer le reabonnement
+                        Reabonnements reabonnement = new Reabonnements
+                        {
+                            IdAbonnement = idAbonnement,
+                            DateRenouvellement = dateDuJour,
+                            Remarque = string.IsNullOrWhiteSpace(txtRemarque.Text)
+                                ? null
+                                : txtRemarque.Text.Trim()
+                        };
+
+                        // preparer l'insertion
+                        contexte.Reabonnements.InsertOnSubmit(reabonnement);
+
+                        // enregistrer avec linq to sql
+                        contexte.SubmitChanges();
+                    }
+                    // confirmer la transaction
+                    porteeTransaction.Complete();
+                }
+
+                MessageBox.Show(
+                    "Le réabonnement a été enregistré avec succès.",
+                    "Confirmation",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                Close();
+            }
+            catch (InvalidOperationException ex)
+            {
+                MessageBox.Show(ex.Message, "Réabonnement refusé");
+                chargerAbonnementsAdmissibles();
+            }
+            catch (SqlException ex)
+            {
+                if (ex.Number == 1205)
+                {
+                    MessageBox.Show(
+                        "Un conflit d'accès est survenu. Veuillez réessayer.");
+                }
+                else if (ex.Number == 2627 || ex.Number == 2601)
+                {
+                    MessageBox.Show(
+                        "Ce réabonnement existe déjà.");
+                }
+                else
+                {
+                    MessageBox.Show("Erreur SQL : " + ex.Message);
+                }
+
+                chargerAbonnementsAdmissibles();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    "Erreur lors de l'enregistrement : " + ex.Message);
+            }
         }
 
         private void btnMenu_Click(object sender, EventArgs e)
         {
-
+            this.Close();
         }
     }
 }
