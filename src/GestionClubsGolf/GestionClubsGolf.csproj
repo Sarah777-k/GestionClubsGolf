@@ -36,6 +36,7 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Data.Linq" />
     <Reference Include="System.Drawing" />
+    <Reference Include="System.Transactions" />
     <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Xml" />
@@ -52,6 +53,12 @@
     </Compile>
     <Compile Include="Forms\Abonnements\frmAjouterAbonnement.Designer.cs">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Abonnements\frmReabonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Abonnements\frmReabonnement.Designer.cs">
+      <DependentUpon>frmReabonnement.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Authentification\frmConnexion.cs">
       <SubType>Form</SubType>
@@ -83,7 +90,7 @@
     </Compile>
     <Compile Include="Forms\Employes\frmModifierEmploye.Designer.cs">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
-	</Compile>
+    </Compile>
     <Compile Include="Forms\Depenses\frmDepensesAbonnement.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -138,10 +145,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Forms\Abonnements\" />
-    <Folder Include="Forms\Commun\" />
-    <Folder Include="Forms\Depenses\" />
-    <Folder Include="Forms\Employes\" />
     <Folder Include="Forms\Parties\" />
     <Folder Include="Forms\Rapports\" />
     <Folder Include="Forms\Statistiques\" />
@@ -153,6 +156,9 @@
   <ItemGroup>
     <EmbeddedResource Include="Forms\Abonnements\frmAjouterAbonnement.resx">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Abonnements\frmReabonnement.resx">
+      <DependentUpon>frmReabonnement.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Authentification\frmConnexion.resx">
       <DependentUpon>frmConnexion.cs</DependentUpon>
@@ -168,7 +174,7 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmModifierEmploye.resx">
       <DependentUpon>frmModifierEmploye.cs</DependentUpon>
-	</EmbeddedResource>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Depenses\frmDepensesAbonnement.resx">
       <DependentUpon>frmDepensesAbonnement.cs</DependentUpon>
     </EmbeddedResource>
