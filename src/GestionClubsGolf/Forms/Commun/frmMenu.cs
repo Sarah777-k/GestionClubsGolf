@@ -108,5 +108,13 @@ namespace GestionClubsGolf.Forms.Commun
             this.Show();
 
         }
+
+        private void btnMajAbonnes_Click(object sender, EventArgs e)
+        {
+            frmGestionAbonnes leMajAbonnes = new frmGestionAbonnes();
+            this.Hide();
+            leMajAbonnes.ShowDialog();
+            this.Show();
+        }
     }
 }

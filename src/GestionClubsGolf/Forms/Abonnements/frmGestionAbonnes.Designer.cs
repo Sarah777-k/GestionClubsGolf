@@ -29,45 +29,72 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
             this.label1 = new System.Windows.Forms.Label();
             this.dgvAbonnes = new System.Windows.Forms.DataGridView();
+            this.typesAbonnementBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.txtRue = new System.Windows.Forms.TextBox();
-            this.txtVille = new System.Windows.Forms.TextBox();
-            this.lblVille = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.mtbCodePostal = new System.Windows.Forms.MaskedTextBox();
-            this.cboProvince = new System.Windows.Forms.ComboBox();
-            this.mtbTelephone = new System.Windows.Forms.MaskedTextBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.mtbCellulaire = new System.Windows.Forms.MaskedTextBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.txtCourriel = new System.Windows.Forms.TextBox();
-            this.label7 = new System.Windows.Forms.Label();
             this.txtRemarque = new System.Windows.Forms.TextBox();
             this.label8 = new System.Windows.Forms.Label();
+            this.txtCourriel = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.mtbCellulaire = new System.Windows.Forms.MaskedTextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.mtbTelephone = new System.Windows.Forms.MaskedTextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.cboProvince = new System.Windows.Forms.ComboBox();
+            this.mtbCodePostal = new System.Windows.Forms.MaskedTextBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.txtVille = new System.Windows.Forms.TextBox();
+            this.lblVille = new System.Windows.Forms.Label();
+            this.txtRue = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
-            this.dependantsBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.dgvDependants = new System.Windows.Forms.DataGridView();
-            this.dataGridViewTextBoxColumn1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridViewTextBoxColumn2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridViewTextBoxColumn3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridViewTextBoxColumn4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridViewTextBoxColumn5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dataGridViewTextBoxColumn7 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.abonnementsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.dependantsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.dependantsDataGridView = new System.Windows.Forms.DataGridView();
+            this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.btnMenu = new System.Windows.Forms.Button();
+            this.btnEnregistrer = new System.Windows.Forms.Button();
+            this.btnAnnuler = new System.Windows.Forms.Button();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.colId = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colNom = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colPrenom = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colNaissance = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colSexe = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colCivique = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colTypeAbonnement = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            this.dataGridViewTextBoxColumn6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn12 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn8 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn9 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn10 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn11 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dataGridViewTextBoxColumn13 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAbonnes)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.typesAbonnementBindingSource)).BeginInit();
             this.groupBox1.SuspendLayout();
-            this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             this.groupBox4.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvDependants)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dependantsDataGridView)).BeginInit();
+            this.groupBox5.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -82,16 +109,34 @@
             // 
             // dgvAbonnes
             // 
+            this.dgvAbonnes.AllowUserToAddRows = false;
+            this.dgvAbonnes.AllowUserToDeleteRows = false;
+            this.dgvAbonnes.AllowUserToOrderColumns = true;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dgvAbonnes.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvAbonnes.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
+            this.dgvAbonnes.BackgroundColor = System.Drawing.SystemColors.Menu;
             this.dgvAbonnes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvAbonnes.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.colId,
+            this.colNom,
+            this.colPrenom,
+            this.colNaissance,
+            this.colSexe,
+            this.colCivique,
+            this.colTypeAbonnement});
             this.dgvAbonnes.Location = new System.Drawing.Point(15, 37);
             this.dgvAbonnes.MultiSelect = false;
             this.dgvAbonnes.Name = "dgvAbonnes";
             this.dgvAbonnes.RowHeadersWidth = 51;
             this.dgvAbonnes.RowTemplate.Height = 24;
             this.dgvAbonnes.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvAbonnes.Size = new System.Drawing.Size(676, 195);
+            this.dgvAbonnes.Size = new System.Drawing.Size(912, 270);
             this.dgvAbonnes.TabIndex = 1;
+            // 
+            // typesAbonnementBindingSource
+            // 
+            this.typesAbonnementBindingSource.DataSource = typeof(GestionClubsGolf.Data.TypesAbonnement);
             // 
             // groupBox1
             // 
@@ -101,27 +146,10 @@
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox1.Location = new System.Drawing.Point(12, 54);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(706, 562);
+            this.groupBox1.Size = new System.Drawing.Size(943, 623);
             this.groupBox1.TabIndex = 2;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Informations principales";
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.cboProvince);
-            this.groupBox2.Controls.Add(this.mtbCodePostal);
-            this.groupBox2.Controls.Add(this.label5);
-            this.groupBox2.Controls.Add(this.label4);
-            this.groupBox2.Controls.Add(this.txtVille);
-            this.groupBox2.Controls.Add(this.lblVille);
-            this.groupBox2.Controls.Add(this.txtRue);
-            this.groupBox2.Controls.Add(this.label2);
-            this.groupBox2.Location = new System.Drawing.Point(15, 247);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(325, 294);
-            this.groupBox2.TabIndex = 2;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Adresse";
             // 
             // groupBox3
             // 
@@ -133,142 +161,16 @@
             this.groupBox3.Controls.Add(this.label6);
             this.groupBox3.Controls.Add(this.mtbTelephone);
             this.groupBox3.Controls.Add(this.label3);
-            this.groupBox3.Location = new System.Drawing.Point(360, 247);
+            this.groupBox3.Location = new System.Drawing.Point(490, 313);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(331, 294);
+            this.groupBox3.Size = new System.Drawing.Size(437, 294);
             this.groupBox3.TabIndex = 3;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "Contact";
             // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(19, 31);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(34, 20);
-            this.label2.TabIndex = 3;
-            this.label2.Text = "Rue";
-            // 
-            // txtRue
-            // 
-            this.txtRue.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtRue.Location = new System.Drawing.Point(23, 55);
-            this.txtRue.Name = "txtRue";
-            this.txtRue.Size = new System.Drawing.Size(278, 27);
-            this.txtRue.TabIndex = 4;
-            // 
-            // txtVille
-            // 
-            this.txtVille.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtVille.Location = new System.Drawing.Point(23, 117);
-            this.txtVille.Name = "txtVille";
-            this.txtVille.Size = new System.Drawing.Size(278, 27);
-            this.txtVille.TabIndex = 6;
-            // 
-            // lblVille
-            // 
-            this.lblVille.AutoSize = true;
-            this.lblVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVille.Location = new System.Drawing.Point(19, 94);
-            this.lblVille.Name = "lblVille";
-            this.lblVille.Size = new System.Drawing.Size(38, 20);
-            this.lblVille.TabIndex = 5;
-            this.lblVille.Text = "Ville";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(19, 222);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(87, 20);
-            this.label4.TabIndex = 7;
-            this.label4.Text = "Code Postal";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(19, 156);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(65, 20);
-            this.label5.TabIndex = 9;
-            this.label5.Text = "Province";
-            // 
-            // mtbCodePostal
-            // 
-            this.mtbCodePostal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.mtbCodePostal.Location = new System.Drawing.Point(23, 245);
-            this.mtbCodePostal.Name = "mtbCodePostal";
-            this.mtbCodePostal.Size = new System.Drawing.Size(278, 27);
-            this.mtbCodePostal.TabIndex = 10;
-            // 
-            // cboProvince
-            // 
-            this.cboProvince.FormattingEnabled = true;
-            this.cboProvince.Location = new System.Drawing.Point(23, 181);
-            this.cboProvince.Name = "cboProvince";
-            this.cboProvince.Size = new System.Drawing.Size(278, 28);
-            this.cboProvince.TabIndex = 11;
-            // 
-            // mtbTelephone
-            // 
-            this.mtbTelephone.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.mtbTelephone.Location = new System.Drawing.Point(25, 55);
-            this.mtbTelephone.Name = "mtbTelephone";
-            this.mtbTelephone.Size = new System.Drawing.Size(278, 27);
-            this.mtbTelephone.TabIndex = 13;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(21, 32);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(78, 20);
-            this.label3.TabIndex = 12;
-            this.label3.Text = "Téléphone";
-            // 
-            // mtbCellulaire
-            // 
-            this.mtbCellulaire.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.mtbCellulaire.Location = new System.Drawing.Point(25, 117);
-            this.mtbCellulaire.Name = "mtbCellulaire";
-            this.mtbCellulaire.Size = new System.Drawing.Size(278, 27);
-            this.mtbCellulaire.TabIndex = 15;
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(21, 94);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(71, 20);
-            this.label6.TabIndex = 14;
-            this.label6.Text = "Cellulaire";
-            // 
-            // txtCourriel
-            // 
-            this.txtCourriel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtCourriel.Location = new System.Drawing.Point(25, 182);
-            this.txtCourriel.Name = "txtCourriel";
-            this.txtCourriel.Size = new System.Drawing.Size(278, 27);
-            this.txtCourriel.TabIndex = 13;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(21, 158);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(61, 20);
-            this.label7.TabIndex = 12;
-            this.label7.Text = "Courriel";
-            // 
             // txtRemarque
             // 
-            this.txtRemarque.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtRemarque.BackColor = System.Drawing.SystemColors.Menu;
             this.txtRemarque.Location = new System.Drawing.Point(25, 245);
             this.txtRemarque.Name = "txtRemarque";
             this.txtRemarque.Size = new System.Drawing.Size(278, 27);
@@ -284,121 +186,443 @@
             this.label8.TabIndex = 16;
             this.label8.Text = "Remarque   (facultative)";
             // 
+            // txtCourriel
+            // 
+            this.txtCourriel.BackColor = System.Drawing.SystemColors.Menu;
+            this.txtCourriel.Location = new System.Drawing.Point(25, 182);
+            this.txtCourriel.Name = "txtCourriel";
+            this.txtCourriel.Size = new System.Drawing.Size(278, 27);
+            this.txtCourriel.TabIndex = 13;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(21, 158);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(61, 20);
+            this.label7.TabIndex = 12;
+            this.label7.Text = "Courriel";
+            // 
+            // mtbCellulaire
+            // 
+            this.mtbCellulaire.BackColor = System.Drawing.SystemColors.Menu;
+            this.mtbCellulaire.Location = new System.Drawing.Point(25, 117);
+            this.mtbCellulaire.Mask = "(000) 000-0000";
+            this.mtbCellulaire.Name = "mtbCellulaire";
+            this.mtbCellulaire.Size = new System.Drawing.Size(278, 27);
+            this.mtbCellulaire.TabIndex = 15;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(21, 94);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(71, 20);
+            this.label6.TabIndex = 14;
+            this.label6.Text = "Cellulaire";
+            // 
+            // mtbTelephone
+            // 
+            this.mtbTelephone.BackColor = System.Drawing.SystemColors.Menu;
+            this.mtbTelephone.Location = new System.Drawing.Point(25, 55);
+            this.mtbTelephone.Mask = "(000) 000-0000";
+            this.mtbTelephone.Name = "mtbTelephone";
+            this.mtbTelephone.Size = new System.Drawing.Size(278, 27);
+            this.mtbTelephone.TabIndex = 13;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(21, 32);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(78, 20);
+            this.label3.TabIndex = 12;
+            this.label3.Text = "Téléphone";
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.cboProvince);
+            this.groupBox2.Controls.Add(this.mtbCodePostal);
+            this.groupBox2.Controls.Add(this.label5);
+            this.groupBox2.Controls.Add(this.label4);
+            this.groupBox2.Controls.Add(this.txtVille);
+            this.groupBox2.Controls.Add(this.lblVille);
+            this.groupBox2.Controls.Add(this.txtRue);
+            this.groupBox2.Controls.Add(this.label2);
+            this.groupBox2.Location = new System.Drawing.Point(15, 313);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(451, 294);
+            this.groupBox2.TabIndex = 2;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Adresse";
+            // 
+            // cboProvince
+            // 
+            this.cboProvince.BackColor = System.Drawing.SystemColors.Menu;
+            this.cboProvince.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboProvince.FormattingEnabled = true;
+            this.cboProvince.Location = new System.Drawing.Point(23, 181);
+            this.cboProvince.Name = "cboProvince";
+            this.cboProvince.Size = new System.Drawing.Size(278, 28);
+            this.cboProvince.TabIndex = 11;
+            // 
+            // mtbCodePostal
+            // 
+            this.mtbCodePostal.BackColor = System.Drawing.SystemColors.Menu;
+            this.mtbCodePostal.Location = new System.Drawing.Point(23, 245);
+            this.mtbCodePostal.Mask = ">L0L 0L0";
+            this.mtbCodePostal.Name = "mtbCodePostal";
+            this.mtbCodePostal.Size = new System.Drawing.Size(278, 27);
+            this.mtbCodePostal.TabIndex = 10;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(19, 156);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(65, 20);
+            this.label5.TabIndex = 9;
+            this.label5.Text = "Province";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Location = new System.Drawing.Point(19, 222);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(87, 20);
+            this.label4.TabIndex = 7;
+            this.label4.Text = "Code Postal";
+            // 
+            // txtVille
+            // 
+            this.txtVille.BackColor = System.Drawing.SystemColors.Menu;
+            this.txtVille.Location = new System.Drawing.Point(23, 117);
+            this.txtVille.Name = "txtVille";
+            this.txtVille.Size = new System.Drawing.Size(278, 27);
+            this.txtVille.TabIndex = 6;
+            // 
+            // lblVille
+            // 
+            this.lblVille.AutoSize = true;
+            this.lblVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblVille.Location = new System.Drawing.Point(19, 94);
+            this.lblVille.Name = "lblVille";
+            this.lblVille.Size = new System.Drawing.Size(38, 20);
+            this.lblVille.TabIndex = 5;
+            this.lblVille.Text = "Ville";
+            // 
+            // txtRue
+            // 
+            this.txtRue.BackColor = System.Drawing.SystemColors.Menu;
+            this.txtRue.Location = new System.Drawing.Point(23, 55);
+            this.txtRue.Name = "txtRue";
+            this.txtRue.Size = new System.Drawing.Size(278, 27);
+            this.txtRue.TabIndex = 4;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(19, 31);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(34, 20);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "Rue";
+            // 
             // groupBox4
             // 
-            this.groupBox4.Controls.Add(this.dgvDependants);
+            this.groupBox4.Controls.Add(this.dependantsDataGridView);
             this.groupBox4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox4.Location = new System.Drawing.Point(12, 622);
+            this.groupBox4.Location = new System.Drawing.Point(12, 683);
             this.groupBox4.Name = "groupBox4";
-            this.groupBox4.Size = new System.Drawing.Size(706, 300);
+            this.groupBox4.Size = new System.Drawing.Size(943, 234);
             this.groupBox4.TabIndex = 12;
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Informations des dépendants";
-            // 
-            // dependantsBindingSource
-            // 
-            this.dependantsBindingSource.DataSource = typeof(System.Data.Linq.EntitySet<GestionClubsGolf.Data.Dependants>);
-            // 
-            // dgvDependants
-            // 
-            this.dgvDependants.AllowUserToAddRows = false;
-            this.dgvDependants.AllowUserToDeleteRows = false;
-            this.dgvDependants.AutoGenerateColumns = false;
-            this.dgvDependants.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
-            this.dgvDependants.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.dgvDependants.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvDependants.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
-            this.dataGridViewTextBoxColumn1,
-            this.dataGridViewTextBoxColumn2,
-            this.dataGridViewTextBoxColumn3,
-            this.dataGridViewTextBoxColumn4,
-            this.dataGridViewTextBoxColumn5,
-            this.dataGridViewTextBoxColumn7});
-            this.dgvDependants.DataSource = this.dependantsBindingSource;
-            this.dgvDependants.Location = new System.Drawing.Point(6, 26);
-            this.dgvDependants.MultiSelect = false;
-            this.dgvDependants.Name = "dgvDependants";
-            this.dgvDependants.RowHeadersWidth = 18;
-            this.dgvDependants.RowTemplate.Height = 24;
-            this.dgvDependants.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvDependants.Size = new System.Drawing.Size(685, 248);
-            this.dgvDependants.TabIndex = 0;
-            // 
-            // dataGridViewTextBoxColumn1
-            // 
-            this.dataGridViewTextBoxColumn1.DataPropertyName = "Id";
-            this.dataGridViewTextBoxColumn1.HeaderText = "Id";
-            this.dataGridViewTextBoxColumn1.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn1.Name = "dataGridViewTextBoxColumn1";
-            this.dataGridViewTextBoxColumn1.ReadOnly = true;
-            this.dataGridViewTextBoxColumn1.Width = 52;
-            // 
-            // dataGridViewTextBoxColumn2
-            // 
-            this.dataGridViewTextBoxColumn2.DataPropertyName = "Nom";
-            this.dataGridViewTextBoxColumn2.HeaderText = "Nom";
-            this.dataGridViewTextBoxColumn2.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn2.Name = "dataGridViewTextBoxColumn2";
-            this.dataGridViewTextBoxColumn2.Width = 73;
-            // 
-            // dataGridViewTextBoxColumn3
-            // 
-            this.dataGridViewTextBoxColumn3.DataPropertyName = "Prenom";
-            this.dataGridViewTextBoxColumn3.HeaderText = "Prenom";
-            this.dataGridViewTextBoxColumn3.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn3.Name = "dataGridViewTextBoxColumn3";
-            this.dataGridViewTextBoxColumn3.Width = 93;
-            // 
-            // dataGridViewTextBoxColumn4
-            // 
-            this.dataGridViewTextBoxColumn4.DataPropertyName = "Sexe";
-            this.dataGridViewTextBoxColumn4.HeaderText = "Sexe";
-            this.dataGridViewTextBoxColumn4.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn4.Name = "dataGridViewTextBoxColumn4";
-            this.dataGridViewTextBoxColumn4.Width = 70;
-            // 
-            // dataGridViewTextBoxColumn5
-            // 
-            this.dataGridViewTextBoxColumn5.DataPropertyName = "DateNaissance";
-            this.dataGridViewTextBoxColumn5.HeaderText = "DateNaissance";
-            this.dataGridViewTextBoxColumn5.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn5.Name = "dataGridViewTextBoxColumn5";
-            this.dataGridViewTextBoxColumn5.ReadOnly = true;
-            this.dataGridViewTextBoxColumn5.Width = 141;
-            // 
-            // dataGridViewTextBoxColumn7
-            // 
-            this.dataGridViewTextBoxColumn7.DataPropertyName = "Remarque";
-            this.dataGridViewTextBoxColumn7.HeaderText = "Remarque";
-            this.dataGridViewTextBoxColumn7.MinimumWidth = 6;
-            this.dataGridViewTextBoxColumn7.Name = "dataGridViewTextBoxColumn7";
-            this.dataGridViewTextBoxColumn7.Width = 110;
             // 
             // abonnementsBindingSource
             // 
             this.abonnementsBindingSource.DataSource = typeof(GestionClubsGolf.Data.Abonnements);
             // 
+            // dependantsBindingSource
+            // 
+            this.dependantsBindingSource.DataMember = "Dependants";
+            this.dependantsBindingSource.DataSource = this.abonnementsBindingSource;
+            // 
+            // dependantsDataGridView
+            // 
+            this.dependantsDataGridView.AllowUserToAddRows = false;
+            this.dependantsDataGridView.AllowUserToDeleteRows = false;
+            dataGridViewCellStyle7.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dependantsDataGridView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            this.dependantsDataGridView.AutoGenerateColumns = false;
+            this.dependantsDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
+            this.dependantsDataGridView.BackgroundColor = System.Drawing.SystemColors.Menu;
+            this.dependantsDataGridView.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.dependantsDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dependantsDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dataGridViewTextBoxColumn6,
+            this.dataGridViewTextBoxColumn12,
+            this.dataGridViewTextBoxColumn8,
+            this.dataGridViewTextBoxColumn9,
+            this.dataGridViewTextBoxColumn10,
+            this.dataGridViewTextBoxColumn11,
+            this.dataGridViewTextBoxColumn13});
+            this.dependantsDataGridView.DataBindings.Add(new System.Windows.Forms.Binding("Tag", this.dependantsBindingSource, "IdAbonnement", true));
+            this.dependantsDataGridView.DataSource = this.dependantsBindingSource;
+            this.dependantsDataGridView.Location = new System.Drawing.Point(15, 28);
+            this.dependantsDataGridView.Name = "dependantsDataGridView";
+            this.dependantsDataGridView.RowHeadersWidth = 51;
+            this.dependantsDataGridView.RowTemplate.Height = 24;
+            this.dependantsDataGridView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dependantsDataGridView.Size = new System.Drawing.Size(912, 181);
+            this.dependantsDataGridView.TabIndex = 0;
+            // 
+            // groupBox5
+            // 
+            this.groupBox5.Controls.Add(this.btnAnnuler);
+            this.groupBox5.Controls.Add(this.btnMenu);
+            this.groupBox5.Controls.Add(this.btnEnregistrer);
+            this.groupBox5.Location = new System.Drawing.Point(12, 923);
+            this.groupBox5.Name = "groupBox5";
+            this.groupBox5.Size = new System.Drawing.Size(941, 50);
+            this.groupBox5.TabIndex = 13;
+            this.groupBox5.TabStop = false;
+            // 
+            // btnMenu
+            // 
+            this.btnMenu.BackColor = System.Drawing.SystemColors.ScrollBar;
+            this.btnMenu.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnMenu.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnMenu.Location = new System.Drawing.Point(28, 15);
+            this.btnMenu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnMenu.Name = "btnMenu";
+            this.btnMenu.Size = new System.Drawing.Size(128, 28);
+            this.btnMenu.TabIndex = 46;
+            this.btnMenu.Text = "Retour au menu";
+            this.btnMenu.UseVisualStyleBackColor = false;
+            this.btnMenu.Click += new System.EventHandler(this.btnMenu_Click);
+            // 
+            // btnEnregistrer
+            // 
+            this.btnEnregistrer.BackColor = System.Drawing.SystemColors.ActiveCaption;
+            this.btnEnregistrer.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEnregistrer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnEnregistrer.Location = new System.Drawing.Point(789, 15);
+            this.btnEnregistrer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnEnregistrer.Name = "btnEnregistrer";
+            this.btnEnregistrer.Size = new System.Drawing.Size(128, 28);
+            this.btnEnregistrer.TabIndex = 45;
+            this.btnEnregistrer.Text = "Enregistrer";
+            this.btnEnregistrer.UseVisualStyleBackColor = false;
+            this.btnEnregistrer.Click += new System.EventHandler(this.btnEnregistrer_Click);
+            // 
+            // btnAnnuler
+            // 
+            this.btnAnnuler.Location = new System.Drawing.Point(396, 16);
+            this.btnAnnuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAnnuler.Name = "btnAnnuler";
+            this.btnAnnuler.Size = new System.Drawing.Size(128, 28);
+            this.btnAnnuler.TabIndex = 47;
+            this.btnAnnuler.Text = "Annuler";
+            this.btnAnnuler.UseVisualStyleBackColor = true;
+            this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
+            // 
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
+            // 
+            // colId
+            // 
+            this.colId.DataPropertyName = "Id";
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.Black;
+            this.colId.DefaultCellStyle = dataGridViewCellStyle2;
+            this.colId.HeaderText = "Id";
+            this.colId.MinimumWidth = 6;
+            this.colId.Name = "colId";
+            this.colId.ReadOnly = true;
+            this.colId.Width = 52;
+            // 
+            // colNom
+            // 
+            this.colNom.DataPropertyName = "Nom";
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.Black;
+            this.colNom.DefaultCellStyle = dataGridViewCellStyle3;
+            this.colNom.HeaderText = "Nom";
+            this.colNom.MinimumWidth = 6;
+            this.colNom.Name = "colNom";
+            this.colNom.ReadOnly = true;
+            this.colNom.Width = 73;
+            // 
+            // colPrenom
+            // 
+            this.colPrenom.DataPropertyName = "Prenom";
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.Color.Black;
+            this.colPrenom.DefaultCellStyle = dataGridViewCellStyle4;
+            this.colPrenom.HeaderText = "Prénom";
+            this.colPrenom.MinimumWidth = 6;
+            this.colPrenom.Name = "colPrenom";
+            this.colPrenom.ReadOnly = true;
+            this.colPrenom.Width = 93;
+            // 
+            // colNaissance
+            // 
+            this.colNaissance.DataPropertyName = "DateNaissance";
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.Color.Black;
+            this.colNaissance.DefaultCellStyle = dataGridViewCellStyle5;
+            this.colNaissance.HeaderText = "Date de naissance";
+            this.colNaissance.MinimumWidth = 6;
+            this.colNaissance.Name = "colNaissance";
+            this.colNaissance.ReadOnly = true;
+            this.colNaissance.Width = 149;
+            // 
+            // colSexe
+            // 
+            this.colSexe.DataPropertyName = "Sexe";
+            this.colSexe.HeaderText = "Sexe";
+            this.colSexe.MaxInputLength = 1;
+            this.colSexe.MinimumWidth = 6;
+            this.colSexe.Name = "colSexe";
+            this.colSexe.Width = 70;
+            // 
+            // colCivique
+            // 
+            this.colCivique.DataPropertyName = "NoCivique";
+            this.colCivique.HeaderText = "No civique";
+            this.colCivique.MinimumWidth = 6;
+            this.colCivique.Name = "colCivique";
+            this.colCivique.Width = 103;
+            // 
+            // colTypeAbonnement
+            // 
+            this.colTypeAbonnement.DataPropertyName = "NoTypeAbonnement";
+            this.colTypeAbonnement.DataSource = this.typesAbonnementBindingSource;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.Black;
+            this.colTypeAbonnement.DefaultCellStyle = dataGridViewCellStyle6;
+            this.colTypeAbonnement.DisplayMember = "Description";
+            this.colTypeAbonnement.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.ComboBox;
+            this.colTypeAbonnement.HeaderText = "Type d\'abonnement";
+            this.colTypeAbonnement.MinimumWidth = 6;
+            this.colTypeAbonnement.Name = "colTypeAbonnement";
+            this.colTypeAbonnement.ReadOnly = true;
+            this.colTypeAbonnement.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            this.colTypeAbonnement.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
+            this.colTypeAbonnement.ValueMember = "No";
+            this.colTypeAbonnement.Width = 162;
+            // 
+            // dataGridViewTextBoxColumn6
+            // 
+            this.dataGridViewTextBoxColumn6.DataPropertyName = "Id";
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.Color.Black;
+            this.dataGridViewTextBoxColumn6.DefaultCellStyle = dataGridViewCellStyle8;
+            this.dataGridViewTextBoxColumn6.HeaderText = "Id";
+            this.dataGridViewTextBoxColumn6.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn6.Name = "dataGridViewTextBoxColumn6";
+            this.dataGridViewTextBoxColumn6.ReadOnly = true;
+            this.dataGridViewTextBoxColumn6.Width = 52;
+            // 
+            // dataGridViewTextBoxColumn12
+            // 
+            this.dataGridViewTextBoxColumn12.DataPropertyName = "IdAbonnement";
+            dataGridViewCellStyle9.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.Color.Black;
+            this.dataGridViewTextBoxColumn12.DefaultCellStyle = dataGridViewCellStyle9;
+            this.dataGridViewTextBoxColumn12.HeaderText = "Id Abonnement";
+            this.dataGridViewTextBoxColumn12.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn12.Name = "dataGridViewTextBoxColumn12";
+            this.dataGridViewTextBoxColumn12.ReadOnly = true;
+            this.dataGridViewTextBoxColumn12.Width = 136;
+            // 
+            // dataGridViewTextBoxColumn8
+            // 
+            this.dataGridViewTextBoxColumn8.DataPropertyName = "Nom";
+            this.dataGridViewTextBoxColumn8.HeaderText = "Nom";
+            this.dataGridViewTextBoxColumn8.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn8.Name = "dataGridViewTextBoxColumn8";
+            this.dataGridViewTextBoxColumn8.Width = 73;
+            // 
+            // dataGridViewTextBoxColumn9
+            // 
+            this.dataGridViewTextBoxColumn9.DataPropertyName = "Prenom";
+            this.dataGridViewTextBoxColumn9.HeaderText = "Prenom";
+            this.dataGridViewTextBoxColumn9.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn9.Name = "dataGridViewTextBoxColumn9";
+            this.dataGridViewTextBoxColumn9.Width = 93;
+            // 
+            // dataGridViewTextBoxColumn10
+            // 
+            this.dataGridViewTextBoxColumn10.DataPropertyName = "Sexe";
+            this.dataGridViewTextBoxColumn10.HeaderText = "Sexe";
+            this.dataGridViewTextBoxColumn10.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn10.Name = "dataGridViewTextBoxColumn10";
+            this.dataGridViewTextBoxColumn10.Width = 70;
+            // 
+            // dataGridViewTextBoxColumn11
+            // 
+            this.dataGridViewTextBoxColumn11.DataPropertyName = "DateNaissance";
+            dataGridViewCellStyle10.BackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle10.SelectionBackColor = System.Drawing.Color.LightBlue;
+            dataGridViewCellStyle10.SelectionForeColor = System.Drawing.Color.Black;
+            this.dataGridViewTextBoxColumn11.DefaultCellStyle = dataGridViewCellStyle10;
+            this.dataGridViewTextBoxColumn11.HeaderText = "Date de naissance";
+            this.dataGridViewTextBoxColumn11.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn11.Name = "dataGridViewTextBoxColumn11";
+            this.dataGridViewTextBoxColumn11.ReadOnly = true;
+            this.dataGridViewTextBoxColumn11.Width = 149;
+            // 
+            // dataGridViewTextBoxColumn13
+            // 
+            this.dataGridViewTextBoxColumn13.DataPropertyName = "Remarque";
+            this.dataGridViewTextBoxColumn13.HeaderText = "Remarque";
+            this.dataGridViewTextBoxColumn13.MinimumWidth = 6;
+            this.dataGridViewTextBoxColumn13.Name = "dataGridViewTextBoxColumn13";
+            this.dataGridViewTextBoxColumn13.Width = 110;
+            // 
             // frmGestionAbonnes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(738, 959);
+            this.AutoScroll = true;
+            this.ClientSize = new System.Drawing.Size(973, 996);
+            this.Controls.Add(this.groupBox5);
             this.Controls.Add(this.groupBox4);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Name = "frmGestionAbonnes";
             this.Text = "Gestion Abonnes";
+            this.Load += new System.EventHandler(this.frmGestionAbonnes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAbonnes)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.typesAbonnementBindingSource)).EndInit();
             this.groupBox1.ResumeLayout(false);
-            this.groupBox2.ResumeLayout(false);
-            this.groupBox2.PerformLayout();
             this.groupBox3.ResumeLayout(false);
             this.groupBox3.PerformLayout();
+            this.groupBox2.ResumeLayout(false);
+            this.groupBox2.PerformLayout();
             this.groupBox4.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvDependants)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dependantsDataGridView)).EndInit();
+            this.groupBox5.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -428,8 +652,6 @@
         private System.Windows.Forms.MaskedTextBox mtbTelephone;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.GroupBox groupBox4;
-        private System.Windows.Forms.DataGridView dgvDependants;
-        private System.Windows.Forms.BindingSource dependantsBindingSource;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn1;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn2;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn3;
@@ -437,5 +659,27 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn5;
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn7;
         private System.Windows.Forms.BindingSource abonnementsBindingSource;
+        private System.Windows.Forms.BindingSource typesAbonnementBindingSource;
+        private System.Windows.Forms.DataGridView dependantsDataGridView;
+        private System.Windows.Forms.BindingSource dependantsBindingSource;
+        private System.Windows.Forms.GroupBox groupBox5;
+        private System.Windows.Forms.Button btnMenu;
+        private System.Windows.Forms.Button btnEnregistrer;
+        private System.Windows.Forms.Button btnAnnuler;
+        private System.Windows.Forms.ErrorProvider errorProvider1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colId;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colNom;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colPrenom;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colNaissance;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colSexe;
+        private System.Windows.Forms.DataGridViewTextBoxColumn colCivique;
+        private System.Windows.Forms.DataGridViewComboBoxColumn colTypeAbonnement;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn6;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn12;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn8;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn9;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn10;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn11;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn13;
     }
 }
