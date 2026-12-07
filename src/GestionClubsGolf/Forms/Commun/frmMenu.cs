@@ -99,5 +99,14 @@ namespace GestionClubsGolf.Forms.Commun
             leAbonnement.ShowDialog();
             this.Show();
         }
+
+        private void btnReabonnement_Click(object sender, EventArgs e)
+        {
+            frmReabonnement leReabonnement = new frmReabonnement();
+            this.Hide();
+            leReabonnement.ShowDialog();
+            this.Show();
+
+        }
     }
 }
