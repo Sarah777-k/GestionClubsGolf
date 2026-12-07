@@ -1,9 +1,10 @@
-using GestionClubsGolf.Forms.Depenses;
-using System;
-using System.Windows.Forms;
 using GestionClubsGolf.Forms.Authentification;
 using GestionClubsGolf.Forms.Commun;
+using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
+using GestionClubsGolf.Forms.Parties;
+using System;
+using System.Windows.Forms;
 
 namespace GestionClubsGolf
 {
@@ -14,7 +15,7 @@ namespace GestionClubsGolf
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmConnexion());
+            Application.Run(new frmChoixAnneeParties());
         }
     }
 }
