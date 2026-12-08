@@ -15,7 +15,7 @@ namespace GestionClubsGolf
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new frmChoixAnneeParties());
+            Application.Run(new frmConnexion());
         }
     }
 }
