@@ -62,14 +62,13 @@
             this.txtRue = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.groupBox4 = new System.Windows.Forms.GroupBox();
-            this.abonnementsBindingSource = new System.Windows.Forms.BindingSource(this.components);
+            this.dgvDependants = new System.Windows.Forms.DataGridView();
             this.dependantsBindingSource = new System.Windows.Forms.BindingSource(this.components);
-            this.dependantsDataGridView = new System.Windows.Forms.DataGridView();
+            this.abonnementsBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.groupBox5 = new System.Windows.Forms.GroupBox();
+            this.btnAnnuler = new System.Windows.Forms.Button();
             this.btnMenu = new System.Windows.Forms.Button();
             this.btnEnregistrer = new System.Windows.Forms.Button();
-            this.btnAnnuler = new System.Windows.Forms.Button();
-            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.colId = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colNom = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colPrenom = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -90,11 +89,10 @@
             this.groupBox3.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox4.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvDependants)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dependantsDataGridView)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).BeginInit();
             this.groupBox5.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -111,7 +109,6 @@
             // 
             this.dgvAbonnes.AllowUserToAddRows = false;
             this.dgvAbonnes.AllowUserToDeleteRows = false;
-            this.dgvAbonnes.AllowUserToOrderColumns = true;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dgvAbonnes.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvAbonnes.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
@@ -336,7 +333,7 @@
             // 
             // groupBox4
             // 
-            this.groupBox4.Controls.Add(this.dependantsDataGridView);
+            this.groupBox4.Controls.Add(this.dgvDependants);
             this.groupBox4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.groupBox4.Location = new System.Drawing.Point(12, 683);
             this.groupBox4.Name = "groupBox4";
@@ -345,27 +342,18 @@
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Informations des dépendants";
             // 
-            // abonnementsBindingSource
+            // dgvDependants
             // 
-            this.abonnementsBindingSource.DataSource = typeof(GestionClubsGolf.Data.Abonnements);
-            // 
-            // dependantsBindingSource
-            // 
-            this.dependantsBindingSource.DataMember = "Dependants";
-            this.dependantsBindingSource.DataSource = this.abonnementsBindingSource;
-            // 
-            // dependantsDataGridView
-            // 
-            this.dependantsDataGridView.AllowUserToAddRows = false;
-            this.dependantsDataGridView.AllowUserToDeleteRows = false;
+            this.dgvDependants.AllowUserToAddRows = false;
+            this.dgvDependants.AllowUserToDeleteRows = false;
             dataGridViewCellStyle7.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dependantsDataGridView.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
-            this.dependantsDataGridView.AutoGenerateColumns = false;
-            this.dependantsDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
-            this.dependantsDataGridView.BackgroundColor = System.Drawing.SystemColors.Menu;
-            this.dependantsDataGridView.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.dependantsDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dependantsDataGridView.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dgvDependants.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            this.dgvDependants.AutoGenerateColumns = false;
+            this.dgvDependants.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
+            this.dgvDependants.BackgroundColor = System.Drawing.SystemColors.Menu;
+            this.dgvDependants.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.dgvDependants.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvDependants.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn6,
             this.dataGridViewTextBoxColumn12,
             this.dataGridViewTextBoxColumn8,
@@ -373,15 +361,24 @@
             this.dataGridViewTextBoxColumn10,
             this.dataGridViewTextBoxColumn11,
             this.dataGridViewTextBoxColumn13});
-            this.dependantsDataGridView.DataBindings.Add(new System.Windows.Forms.Binding("Tag", this.dependantsBindingSource, "IdAbonnement", true));
-            this.dependantsDataGridView.DataSource = this.dependantsBindingSource;
-            this.dependantsDataGridView.Location = new System.Drawing.Point(15, 28);
-            this.dependantsDataGridView.Name = "dependantsDataGridView";
-            this.dependantsDataGridView.RowHeadersWidth = 51;
-            this.dependantsDataGridView.RowTemplate.Height = 24;
-            this.dependantsDataGridView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dependantsDataGridView.Size = new System.Drawing.Size(912, 181);
-            this.dependantsDataGridView.TabIndex = 0;
+            this.dgvDependants.DataBindings.Add(new System.Windows.Forms.Binding("Tag", this.dependantsBindingSource, "IdAbonnement", true));
+            this.dgvDependants.DataSource = this.dependantsBindingSource;
+            this.dgvDependants.Location = new System.Drawing.Point(15, 28);
+            this.dgvDependants.Name = "dgvDependants";
+            this.dgvDependants.RowHeadersWidth = 51;
+            this.dgvDependants.RowTemplate.Height = 24;
+            this.dgvDependants.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvDependants.Size = new System.Drawing.Size(912, 181);
+            this.dgvDependants.TabIndex = 0;
+            // 
+            // dependantsBindingSource
+            // 
+            this.dependantsBindingSource.DataMember = "Dependants";
+            this.dependantsBindingSource.DataSource = this.abonnementsBindingSource;
+            // 
+            // abonnementsBindingSource
+            // 
+            this.abonnementsBindingSource.DataSource = typeof(GestionClubsGolf.Data.Abonnements);
             // 
             // groupBox5
             // 
@@ -393,6 +390,17 @@
             this.groupBox5.Size = new System.Drawing.Size(941, 50);
             this.groupBox5.TabIndex = 13;
             this.groupBox5.TabStop = false;
+            // 
+            // btnAnnuler
+            // 
+            this.btnAnnuler.Location = new System.Drawing.Point(396, 16);
+            this.btnAnnuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAnnuler.Name = "btnAnnuler";
+            this.btnAnnuler.Size = new System.Drawing.Size(128, 28);
+            this.btnAnnuler.TabIndex = 47;
+            this.btnAnnuler.Text = "Annuler";
+            this.btnAnnuler.UseVisualStyleBackColor = true;
+            this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
             // 
             // btnMenu
             // 
@@ -422,27 +430,13 @@
             this.btnEnregistrer.UseVisualStyleBackColor = false;
             this.btnEnregistrer.Click += new System.EventHandler(this.btnEnregistrer_Click);
             // 
-            // btnAnnuler
-            // 
-            this.btnAnnuler.Location = new System.Drawing.Point(396, 16);
-            this.btnAnnuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
-            this.btnAnnuler.Name = "btnAnnuler";
-            this.btnAnnuler.Size = new System.Drawing.Size(128, 28);
-            this.btnAnnuler.TabIndex = 47;
-            this.btnAnnuler.Text = "Annuler";
-            this.btnAnnuler.UseVisualStyleBackColor = true;
-            this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
-            // 
-            // errorProvider1
-            // 
-            this.errorProvider1.ContainerControl = this;
-            // 
             // colId
             // 
             this.colId.DataPropertyName = "Id";
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.LightBlue;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.LightBlue;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.SteelBlue;
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.SteelBlue;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.White;
             this.colId.DefaultCellStyle = dataGridViewCellStyle2;
             this.colId.HeaderText = "Id";
             this.colId.MinimumWidth = 6;
@@ -528,9 +522,10 @@
             // dataGridViewTextBoxColumn6
             // 
             this.dataGridViewTextBoxColumn6.DataPropertyName = "Id";
-            dataGridViewCellStyle8.BackColor = System.Drawing.Color.LightBlue;
-            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.Color.LightBlue;
-            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.Color.Black;
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.SteelBlue;
+            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.Color.SteelBlue;
+            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.Color.White;
             this.dataGridViewTextBoxColumn6.DefaultCellStyle = dataGridViewCellStyle8;
             this.dataGridViewTextBoxColumn6.HeaderText = "Id";
             this.dataGridViewTextBoxColumn6.MinimumWidth = 6;
@@ -549,7 +544,7 @@
             this.dataGridViewTextBoxColumn12.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn12.Name = "dataGridViewTextBoxColumn12";
             this.dataGridViewTextBoxColumn12.ReadOnly = true;
-            this.dataGridViewTextBoxColumn12.Width = 136;
+            this.dataGridViewTextBoxColumn12.Width = 148;
             // 
             // dataGridViewTextBoxColumn8
             // 
@@ -618,11 +613,10 @@
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.groupBox4.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvDependants)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dependantsBindingSource)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dependantsDataGridView)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.abonnementsBindingSource)).EndInit();
             this.groupBox5.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -660,13 +654,12 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn dataGridViewTextBoxColumn7;
         private System.Windows.Forms.BindingSource abonnementsBindingSource;
         private System.Windows.Forms.BindingSource typesAbonnementBindingSource;
-        private System.Windows.Forms.DataGridView dependantsDataGridView;
+        private System.Windows.Forms.DataGridView dgvDependants;
         private System.Windows.Forms.BindingSource dependantsBindingSource;
         private System.Windows.Forms.GroupBox groupBox5;
         private System.Windows.Forms.Button btnMenu;
         private System.Windows.Forms.Button btnEnregistrer;
         private System.Windows.Forms.Button btnAnnuler;
-        private System.Windows.Forms.ErrorProvider errorProvider1;
         private System.Windows.Forms.DataGridViewTextBoxColumn colId;
         private System.Windows.Forms.DataGridViewTextBoxColumn colNom;
         private System.Windows.Forms.DataGridViewTextBoxColumn colPrenom;

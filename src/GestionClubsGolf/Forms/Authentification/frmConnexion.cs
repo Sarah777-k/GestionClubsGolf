@@ -18,6 +18,14 @@ namespace GestionClubsGolf.Forms.Authentification
         {
             InitializeComponent();
         }
+        private bool _mdpVisible = false;
+
+        private void btnAfficherMdp_Click(object sender, EventArgs e)
+        {
+            _mdpVisible = !_mdpVisible;
+            tbMdp.PasswordChar = _mdpVisible ? '\0' : '*';
+            btnAfficherMdp.Text = _mdpVisible ? "🙈" : "👁";
+        }
 
         private void frmConnexion_Load(object sender, EventArgs e)
         {

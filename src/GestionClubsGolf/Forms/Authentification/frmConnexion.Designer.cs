@@ -28,8 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Drawing.Color couleurFond = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            System.Drawing.Color couleurFoncee = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            System.Drawing.Color couleurTexte = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            System.Drawing.Color couleurVertGolf = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(111)))), ((int)(((byte)(67)))));
+            System.Drawing.Color couleurBordure = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+
             this.nudNo = new System.Windows.Forms.NumericUpDown();
             this.tbMdp = new System.Windows.Forms.TextBox();
+            this.btnAfficherMdp = new System.Windows.Forms.Button();
             this.lblNoUtil = new System.Windows.Forms.Label();
             this.lblMdp = new System.Windows.Forms.Label();
             this.lblConnexion = new System.Windows.Forms.Label();
@@ -38,9 +45,32 @@
             ((System.ComponentModel.ISupportInitialize)(this.nudNo)).BeginInit();
             this.SuspendLayout();
             // 
+            // lblConnexion
+            // 
+            this.lblConnexion.AutoSize = true;
+            this.lblConnexion.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblConnexion.ForeColor = couleurFoncee;
+            this.lblConnexion.Location = new System.Drawing.Point(28, 22);
+            this.lblConnexion.Name = "lblConnexion";
+            this.lblConnexion.Size = new System.Drawing.Size(111, 25);
+            this.lblConnexion.TabIndex = 0;
+            this.lblConnexion.Text = "Connexion";
+            // 
+            // lblNoUtil
+            // 
+            this.lblNoUtil.AutoSize = true;
+            this.lblNoUtil.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNoUtil.ForeColor = couleurTexte;
+            this.lblNoUtil.Location = new System.Drawing.Point(28, 68);
+            this.lblNoUtil.Name = "lblNoUtil";
+            this.lblNoUtil.Size = new System.Drawing.Size(154, 17);
+            this.lblNoUtil.TabIndex = 1;
+            this.lblNoUtil.Text = "Numéro d'utilisateur :";
+            // 
             // nudNo
             // 
-            this.nudNo.Location = new System.Drawing.Point(196, 92);
+            this.nudNo.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.nudNo.Location = new System.Drawing.Point(198, 65);
             this.nudNo.Maximum = new decimal(new int[] {
             99999,
             0,
@@ -52,85 +82,103 @@
             0,
             0});
             this.nudNo.Name = "nudNo";
-            this.nudNo.Size = new System.Drawing.Size(137, 20);
-            this.nudNo.TabIndex = 0;
+            this.nudNo.Size = new System.Drawing.Size(214, 25);
+            this.nudNo.TabIndex = 2;
             this.nudNo.Value = new decimal(new int[] {
             1,
             0,
             0,
             0});
             // 
-            // tbMdp
-            // 
-            this.tbMdp.Location = new System.Drawing.Point(196, 138);
-            this.tbMdp.Name = "tbMdp";
-            this.tbMdp.PasswordChar = '*';
-            this.tbMdp.Size = new System.Drawing.Size(137, 20);
-            this.tbMdp.TabIndex = 1;
-            // 
-            // lblNoUtil
-            // 
-            this.lblNoUtil.AutoSize = true;
-            this.lblNoUtil.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
-            this.lblNoUtil.Location = new System.Drawing.Point(31, 90);
-            this.lblNoUtil.Name = "lblNoUtil";
-            this.lblNoUtil.Size = new System.Drawing.Size(159, 17);
-            this.lblNoUtil.TabIndex = 2;
-            this.lblNoUtil.Text = "Numéro d\'utilisateur:";
-            // 
             // lblMdp
             // 
             this.lblMdp.AutoSize = true;
-            this.lblMdp.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
-            this.lblMdp.Location = new System.Drawing.Point(31, 138);
+            this.lblMdp.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMdp.ForeColor = couleurTexte;
+            this.lblMdp.Location = new System.Drawing.Point(28, 112);
             this.lblMdp.Name = "lblMdp";
-            this.lblMdp.Size = new System.Drawing.Size(115, 17);
+            this.lblMdp.Size = new System.Drawing.Size(110, 17);
             this.lblMdp.TabIndex = 3;
-            this.lblMdp.Text = "Mot de passe: ";
+            this.lblMdp.Text = "Mot de passe :";
             // 
-            // lblConnexion
+            // tbMdp
             // 
-            this.lblConnexion.AutoSize = true;
-            this.lblConnexion.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblConnexion.Location = new System.Drawing.Point(137, 21);
-            this.lblConnexion.Name = "lblConnexion";
-            this.lblConnexion.Size = new System.Drawing.Size(112, 24);
-            this.lblConnexion.TabIndex = 4;
-            this.lblConnexion.Text = "Connexion";
+            this.tbMdp.BackColor = System.Drawing.Color.White;
+            this.tbMdp.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbMdp.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tbMdp.Location = new System.Drawing.Point(198, 109);
+            this.tbMdp.Name = "tbMdp";
+            this.tbMdp.PasswordChar = '*';
+            this.tbMdp.Size = new System.Drawing.Size(172, 25);
+            this.tbMdp.TabIndex = 4;
             // 
-            // btnConnexion
+            // btnAfficherMdp
             // 
-            this.btnConnexion.Location = new System.Drawing.Point(196, 189);
-            this.btnConnexion.Name = "btnConnexion";
-            this.btnConnexion.Size = new System.Drawing.Size(129, 23);
-            this.btnConnexion.TabIndex = 5;
-            this.btnConnexion.Text = "Se connecter";
-            this.btnConnexion.UseVisualStyleBackColor = true;
-            this.btnConnexion.Click += new System.EventHandler(this.btnConnexion_Click);
+            this.btnAfficherMdp.BackColor = System.Drawing.Color.White;
+            this.btnAfficherMdp.FlatAppearance.BorderColor = couleurBordure;
+            this.btnAfficherMdp.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAfficherMdp.Font = new System.Drawing.Font("Segoe UI", 8.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAfficherMdp.ForeColor = couleurTexte;
+            this.btnAfficherMdp.Location = new System.Drawing.Point(374, 109);
+            this.btnAfficherMdp.Name = "btnAfficherMdp";
+            this.btnAfficherMdp.Size = new System.Drawing.Size(38, 25);
+            this.btnAfficherMdp.TabIndex = 5;
+            this.btnAfficherMdp.TabStop = false;
+            this.btnAfficherMdp.Text = "👁";
+            this.btnAfficherMdp.UseVisualStyleBackColor = false;
+            this.btnAfficherMdp.Click += new System.EventHandler(this.btnAfficherMdp_Click);
             // 
             // btnQuitter
             // 
-            this.btnQuitter.Location = new System.Drawing.Point(34, 189);
+            this.btnQuitter.BackColor = System.Drawing.Color.White;
+            this.btnQuitter.FlatAppearance.BorderColor = couleurBordure;
+            this.btnQuitter.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnQuitter.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnQuitter.ForeColor = couleurTexte;
+            this.btnQuitter.Location = new System.Drawing.Point(28, 160);
             this.btnQuitter.Name = "btnQuitter";
-            this.btnQuitter.Size = new System.Drawing.Size(129, 23);
-            this.btnQuitter.TabIndex = 6;
+            this.btnQuitter.Size = new System.Drawing.Size(184, 34);
+            this.btnQuitter.TabIndex = 7;
             this.btnQuitter.Text = "Quitter";
-            this.btnQuitter.UseVisualStyleBackColor = true;
+            this.btnQuitter.UseVisualStyleBackColor = false;
             this.btnQuitter.Click += new System.EventHandler(this.btnQuitter_Click);
+            // 
+            // btnConnexion
+            // 
+            this.btnConnexion.BackColor = couleurVertGolf;
+            this.btnConnexion.FlatAppearance.BorderSize = 0;
+            this.btnConnexion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnConnexion.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnConnexion.ForeColor = System.Drawing.Color.White;
+            this.btnConnexion.Location = new System.Drawing.Point(228, 160);
+            this.btnConnexion.Name = "btnConnexion";
+            this.btnConnexion.Size = new System.Drawing.Size(184, 34);
+            this.btnConnexion.TabIndex = 6;
+            this.btnConnexion.Text = "Se connecter";
+            this.btnConnexion.UseVisualStyleBackColor = false;
+            this.btnConnexion.Click += new System.EventHandler(this.btnConnexion_Click);
             // 
             // frmConnexion
             // 
+            this.AcceptButton = this.btnConnexion;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(378, 224);
+            this.BackColor = couleurFond;
+            this.CancelButton = this.btnQuitter;
+            this.ClientSize = new System.Drawing.Size(440, 216);
+            this.Controls.Add(this.btnAfficherMdp);
             this.Controls.Add(this.btnQuitter);
             this.Controls.Add(this.btnConnexion);
-            this.Controls.Add(this.lblConnexion);
-            this.Controls.Add(this.lblMdp);
-            this.Controls.Add(this.lblNoUtil);
             this.Controls.Add(this.tbMdp);
+            this.Controls.Add(this.lblMdp);
             this.Controls.Add(this.nudNo);
+            this.Controls.Add(this.lblNoUtil);
+            this.Controls.Add(this.lblConnexion);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "frmConnexion";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Connexion";
             this.Load += new System.EventHandler(this.frmConnexion_Load);
             ((System.ComponentModel.ISupportInitialize)(this.nudNo)).EndInit();
@@ -143,6 +191,7 @@
 
         private System.Windows.Forms.NumericUpDown nudNo;
         private System.Windows.Forms.TextBox tbMdp;
+        private System.Windows.Forms.Button btnAfficherMdp;
         private System.Windows.Forms.Label lblNoUtil;
         private System.Windows.Forms.Label lblMdp;
         private System.Windows.Forms.Label lblConnexion;

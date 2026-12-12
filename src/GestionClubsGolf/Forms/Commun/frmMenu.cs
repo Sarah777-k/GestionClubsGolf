@@ -70,7 +70,7 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void btnRapportDepensesEmploye_Click(object sender, EventArgs e)
         {
-            frmDepensesEmployes leRapport = new frmDepensesEmployes();
+            frmChoixEmploye leRapport = new frmChoixEmploye();
             this.Hide();
             leRapport.ShowDialog();
             this.Show();
@@ -78,7 +78,7 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void btnRapportDepensesAnnee_Click(object sender, EventArgs e)
         {
-            frmDepensesAnnees leRapport = new frmDepensesAnnees();
+            frmChoixAnnee leRapport = new frmChoixAnnee();
             this.Hide();
             leRapport.ShowDialog();
             this.Show();
@@ -86,7 +86,7 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void btnRapportDepensesAbonnement_Click(object sender, EventArgs e)
         {
-            frmDepensesAbonnement leRapport = new frmDepensesAbonnement();
+            frmChoixAbonnement leRapport = new frmChoixAbonnement();
             this.Hide();
             leRapport.ShowDialog();
             this.Show();
@@ -114,6 +114,23 @@ namespace GestionClubsGolf.Forms.Commun
             frmGestionAbonnes leMajAbonnes = new frmGestionAbonnes();
             this.Hide();
             leMajAbonnes.ShowDialog();
+            this.Show();
+        }
+
+        private void btnReabonnement_Click_1(object sender, EventArgs e)
+        {
+            frmReabonnement leReabonnement = new frmReabonnement();
+            this.Hide();
+            leReabonnement.ShowDialog();
+            this.Show();
+
+        }
+
+        private void btnMajAbonnes_Click_1(object sender, EventArgs e)
+        {
+            frmGestionAbonnes leMajAbonnement = new frmGestionAbonnes();
+            this.Hide();
+            leMajAbonnement.ShowDialog();
             this.Show();
         }
     }
