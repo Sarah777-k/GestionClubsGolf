@@ -152,6 +152,7 @@
             this.btnInscriptionDepense.TabIndex = 1;
             this.btnInscriptionDepense.Text = "Inscription dépense";
             this.btnInscriptionDepense.UseVisualStyleBackColor = false;
+            this.btnInscriptionDepense.Click += new System.EventHandler(this.btnInscriptionDepense_Click);
             // 
             // btnPartiesJouees
             // 

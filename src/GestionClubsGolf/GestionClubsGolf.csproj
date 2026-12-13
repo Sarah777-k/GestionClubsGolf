@@ -151,6 +151,12 @@
     <Compile Include="Forms\Parties\frmChoixTerrain.Designer.cs">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Parties\FrmInscriptionPartieGolf.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\FrmInscriptionPartieGolf.Designer.cs">
+      <DependentUpon>FrmInscriptionPartieGolf.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Parties\frmPartiesJoueesAnnee.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -262,6 +268,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmChoixTerrain.resx">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Parties\FrmInscriptionPartieGolf.resx">
+      <DependentUpon>FrmInscriptionPartieGolf.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesAnnee.resx">
       <DependentUpon>frmPartiesJoueesAnnee.cs</DependentUpon>
