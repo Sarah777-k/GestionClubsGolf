@@ -93,7 +93,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 if (admissibles.Count == 0)
                 {
                     btnEnregistrer.Enabled = false;
-                    MessageBox.Show("Aucun abonnement ne peut etre renouvele aujourd'hui.");
+                    MessageBox.Show("Aucun abonnement ne peut être renouvelé aujourd'hui.");
                     this.Close();
                 }
                 else
@@ -112,7 +112,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 cboAbonnement.SelectedValue == null)
             {
                 errMessage.SetError(cboAbonnement,
-                    "Selectionnez un abonnement a renouveler.");
+                    "Sélectionnez un abonnement à renouveler.");
                 return;
             }
             EnregistrerReabonnement();

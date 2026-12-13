@@ -4,11 +4,14 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Data.Linq;
+using System.Data.SqlClient;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using System.Transactions;
 using System.Windows.Forms;
 
 namespace GestionClubsGolf.Forms.Abonnements
@@ -540,20 +543,21 @@ namespace GestionClubsGolf.Forms.Abonnements
         }
         private void EnregistrerAbonnement()
         {
-
-            monDataContext.Connection.Open();
             string idAbonnement;
             string idConjoint;
             List<string> idsEnfants;
 
-            
-            using (var transaction = monDataContext.Connection.BeginTransaction(
-                IsolationLevel.Serializable))
+            try
             {
-                monDataContext.Transaction = transaction;
-                // add transac portee commme labo9
-                try
+                // commencer une transaction avec isolation serializable
+                using (var porteeTransaction = new TransactionScope(
+                    TransactionScopeOption.Required,
+                    new TransactionOptions
+                    {
+                        IsolationLevel = System.Transactions.IsolationLevel.Serializable
+                    }))
                 {
+
                     // generer le prochain identifiant avec linq
                     GenererIds(out idAbonnement, out idConjoint, out idsEnfants);
                     // creer l'objet abonnements
@@ -618,29 +622,52 @@ namespace GestionClubsGolf.Forms.Abonnements
                                 monDataContext.Dependants.InsertOnSubmit(enfant);
                             }
                         }
-                        // envoyer tous les ajouts a sql server
-                        monDataContext.SubmitChanges();
+                    // envoyer tous les ajouts a sql server
+                    monDataContext.SubmitChanges(
+                        ConflictMode.ContinueOnConflict);
 
                     // confirmer la transaction
-                    transaction.Commit();
-
-                    MessageBox.Show(
-                        "L'abonnement a été enregistré avec succès."
-                    );
-                    this.Close();
-
+                    porteeTransaction.Complete();
                 }
-                catch (Exception ex)
+
+                // afficher la reussite apres la transaction
+                MessageBox.Show("L'abonnement a été enregistre avec succés.");
+                this.Close();
+
+            }
+            catch (ChangeConflictException)
+            {
+                // gerer les conflits linq to sql
+                monDataContext = new DataClasses1DataContext();
+
+                MessageBox.Show(
+                    "Conflit d'accès concurrentiel. " +
+                    "Les données ont ete modifiées par un autre utilisateur.");
+            }
+            catch (SqlException ex)
+            {
+                // abandonner les insertions en attente
+                monDataContext = new DataClasses1DataContext();
+
+                if (ex.Number == 2627 || ex.Number == 2601)
                 {
-                    // annuler les changements
-                    transaction.Rollback();
                     MessageBox.Show(
-                        "Erreur lors de l'enregistrement : " +
-                        ex.Message
-                    );
+                        "Cet identifiant existe déjà. " +
+                        "Veuillez recommencer l'enregistrement.");
+                }
+                else
+                {
+                    MessageBox.Show("Erreur SQL : " + ex.Message);
                 }
             }
+            catch (Exception ex)
+            {
+                // abandonner les insertions en attente
+                monDataContext = new DataClasses1DataContext();
 
+                MessageBox.Show(
+                    "Erreur lors de l'enregistrement : " + ex.Message);
+            }
         }
 
         private void btnMenu_Click(object sender, EventArgs e)

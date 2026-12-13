@@ -185,7 +185,7 @@ namespace GestionClubsGolf.Forms.Abonnements
             if (!mtbTelephone.MaskCompleted)
             {
                 errorProvider1.SetError(
-                    mtbTelephone, "Le telephone est incomplet.");
+                    mtbTelephone, "Le téléphone est incomplet.");
 
                 e.Cancel = true;
             }
@@ -247,7 +247,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 }
 
                 // afficher le succes apres la transaction
-                MessageBox.Show("Modifications enregistrees avec succes.");
+                MessageBox.Show("Modifications enregistrées avec succès.");
 
                 abonnementsBindingSource.ResetBindings(false);
                 dependantsBindingSource.ResetBindings(false);
@@ -255,7 +255,7 @@ namespace GestionClubsGolf.Forms.Abonnements
             catch (ChangeConflictException)
             {
                 MessageBox.Show(
-                    "Conflit : les donnees ont ete modifiees par un autre utilisateur.");
+                    "Conflit : les données ont ete modifiées par un autre utilisateur.");
             }
             catch (SqlException ex)
             {
@@ -273,10 +273,10 @@ namespace GestionClubsGolf.Forms.Abonnements
             string valeur = Convert.ToString(e.FormattedValue).Trim();
 
             // verifier que le prenom est obligatoire
-            if (champ == "Prenom" && string.IsNullOrWhiteSpace(valeur))
+            if (champ == "Prénom" && string.IsNullOrWhiteSpace(valeur))
             {
                 errorProvider1.SetError(dgvAbonnes,
-                    "Le prenom est obligatoire.");
+                    "Le prénom est obligatoire.");
 
                 e.Cancel = true;
             }
@@ -293,7 +293,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                      (!int.TryParse(valeur, out int numero) || numero <= 0))
             {
                 errorProvider1.SetError(dgvAbonnes,
-                    "Le numero civique doit etre un entier positif.");
+                    "Le numéro civique doit être un entier positif.");
 
                 e.Cancel = true;
             }
@@ -312,7 +312,7 @@ namespace GestionClubsGolf.Forms.Abonnements
             // verifier le nom et le prenom du dependant
             if ((champ == "Nom" || champ == "Prenom") && string.IsNullOrWhiteSpace(Convert.ToString(e.FormattedValue)))
             {
-                errorProvider1.SetError(dgvDependants, "Le nom et le prenom sont obligatoires.");
+                errorProvider1.SetError(dgvDependants, "Le nom et le prénom sont obligatoires.");
                 e.Cancel = true;
             }
             // verifier le sexe
@@ -365,7 +365,7 @@ namespace GestionClubsGolf.Forms.Abonnements
         {
             // confirmer l'annulation des modifications
             DialogResult reponse = MessageBox.Show(
-                "Annuler toutes les modifications non enregistrees ?",
+                "Annuler toutes les modifications non enregistrées ?",
                 "Confirmation",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
@@ -375,7 +375,7 @@ namespace GestionClubsGolf.Forms.Abonnements
                 // abandonner les modifications en memoire
                 RechargerDonnees();
 
-                MessageBox.Show("Modifications annulees.");
+                MessageBox.Show("Modifications annulées.");
             }
         }
 
