@@ -10,6 +10,7 @@ using System.Windows.Forms;
 using GestionClubsGolf.Forms.Abonnements;
 using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
+using GestionClubsGolf.Forms.Parties;
 
 namespace GestionClubsGolf.Forms.Commun
 {
@@ -139,6 +140,14 @@ namespace GestionClubsGolf.Forms.Commun
             frmModificationPrixAbonnements lePrixDepensesObligatoires = new frmModificationPrixAbonnements();
             this.Hide();
             lePrixDepensesObligatoires.ShowDialog();
+            this.Show();
+        }
+
+        private void btnInscriptionDepense_Click(object sender, EventArgs e)
+        {
+            FrmInscriptionPartieGolf leInscriptionPartieGolf = new FrmInscriptionPartieGolf();
+            this.Hide();
+            leInscriptionPartieGolf.ShowDialog();
             this.Show();
         }
     }
