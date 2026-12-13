@@ -908,9 +908,9 @@
             // 
             // btnEnregistrer
             // 
-            this.btnEnregistrer.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.btnEnregistrer.BackColor = System.Drawing.SystemColors.ControlText;
             this.btnEnregistrer.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEnregistrer.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnEnregistrer.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.btnEnregistrer.Location = new System.Drawing.Point(175, 16);
             this.btnEnregistrer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnEnregistrer.Name = "btnEnregistrer";
