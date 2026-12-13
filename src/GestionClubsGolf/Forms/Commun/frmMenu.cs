@@ -133,5 +133,13 @@ namespace GestionClubsGolf.Forms.Commun
             leMajAbonnement.ShowDialog();
             this.Show();
         }
+
+        private void btnPrixDepensesObligatoires_Click(object sender, EventArgs e)
+        {
+            frmModificationPrixAbonnements lePrixDepensesObligatoires = new frmModificationPrixAbonnements();
+            this.Hide();
+            lePrixDepensesObligatoires.ShowDialog();
+            this.Show();
+        }
     }
 }

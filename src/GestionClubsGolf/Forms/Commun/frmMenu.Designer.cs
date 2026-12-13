@@ -194,6 +194,7 @@
             this.btnPrixDepensesObligatoires.TabIndex = 1;
             this.btnPrixDepensesObligatoires.Text = "Prix et dépenses obligatoires";
             this.btnPrixDepensesObligatoires.UseVisualStyleBackColor = false;
+            this.btnPrixDepensesObligatoires.Click += new System.EventHandler(this.btnPrixDepensesObligatoires_Click);
             // 
             // btnGestionEmployes
             // 
