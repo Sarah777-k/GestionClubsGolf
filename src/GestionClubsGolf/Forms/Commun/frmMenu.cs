@@ -10,6 +10,7 @@ using System.Windows.Forms;
 using GestionClubsGolf.Forms.Abonnements;
 using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
+using GestionClubsGolf.Forms.Parties;
 
 namespace GestionClubsGolf.Forms.Commun
 {
@@ -107,6 +108,47 @@ namespace GestionClubsGolf.Forms.Commun
             leReabonnement.ShowDialog();
             this.Show();
 
+        }
+
+        private void btnMajAbonnes_Click(object sender, EventArgs e)
+        {
+            frmGestionAbonnes leMajAbonnes = new frmGestionAbonnes();
+            this.Hide();
+            leMajAbonnes.ShowDialog();
+            this.Show();
+        }
+
+        private void btnReabonnement_Click_1(object sender, EventArgs e)
+        {
+            frmReabonnement leReabonnement = new frmReabonnement();
+            this.Hide();
+            leReabonnement.ShowDialog();
+            this.Show();
+
+        }
+
+        private void btnMajAbonnes_Click_1(object sender, EventArgs e)
+        {
+            frmGestionAbonnes leMajAbonnement = new frmGestionAbonnes();
+            this.Hide();
+            leMajAbonnement.ShowDialog();
+            this.Show();
+        }
+
+        private void btnPrixDepensesObligatoires_Click(object sender, EventArgs e)
+        {
+            frmModificationPrixAbonnements lePrixDepensesObligatoires = new frmModificationPrixAbonnements();
+            this.Hide();
+            lePrixDepensesObligatoires.ShowDialog();
+            this.Show();
+        }
+
+        private void btnInscriptionDepense_Click(object sender, EventArgs e)
+        {
+            FrmInscriptionPartieGolf leInscriptionPartieGolf = new FrmInscriptionPartieGolf();
+            this.Hide();
+            leInscriptionPartieGolf.ShowDialog();
+            this.Show();
         }
     }
 }

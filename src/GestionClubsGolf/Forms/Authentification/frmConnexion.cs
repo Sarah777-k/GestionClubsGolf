@@ -70,7 +70,7 @@ namespace GestionClubsGolf.Forms.Authentification
             catch (Exception ex)
             {
 
-                MessageBox.Show(message,"Erreur");
+                MessageBox.Show(message,"Erreur" + ex.Message);
             }
         }
 

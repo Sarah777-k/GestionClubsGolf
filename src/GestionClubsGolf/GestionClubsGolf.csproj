@@ -54,6 +54,12 @@
     <Compile Include="Forms\Abonnements\frmAjouterAbonnement.Designer.cs">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Abonnements\frmGestionAbonnes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Abonnements\frmGestionAbonnes.Designer.cs">
+      <DependentUpon>frmGestionAbonnes.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Abonnements\frmReabonnement.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -90,6 +96,12 @@
     </Compile>
     <Compile Include="Forms\Depenses\frmChoixEmploye.Designer.cs">
       <DependentUpon>frmChoixEmploye.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmModificationPrixAbonnements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\frmModificationPrixAbonnements.Designer.cs">
+      <DependentUpon>frmModificationPrixAbonnements.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Employes\frmAjoutEmploye.cs">
       <SubType>Form</SubType>
@@ -145,11 +157,11 @@
     <Compile Include="Forms\Parties\frmChoixTerrain.Designer.cs">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Parties\frmPartiesJoueesAbonnement.cs">
+    <Compile Include="Forms\Parties\FrmInscriptionPartieGolf.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\Parties\frmPartiesJoueesAbonnement.Designer.cs">
-      <DependentUpon>frmPartiesJoueesAbonnement.cs</DependentUpon>
+    <Compile Include="Forms\Parties\FrmInscriptionPartieGolf.Designer.cs">
+      <DependentUpon>FrmInscriptionPartieGolf.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Parties\frmPartiesJoueesAnnee.cs">
       <SubType>Form</SubType>
@@ -165,6 +177,11 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\Settings.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
@@ -210,6 +227,9 @@
     <EmbeddedResource Include="Forms\Abonnements\frmAjouterAbonnement.resx">
       <DependentUpon>frmAjouterAbonnement.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Abonnements\frmGestionAbonnes.resx">
+      <DependentUpon>frmGestionAbonnes.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Abonnements\frmReabonnement.resx">
       <DependentUpon>frmReabonnement.cs</DependentUpon>
     </EmbeddedResource>
@@ -227,6 +247,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Depenses\frmChoixEmploye.resx">
       <DependentUpon>frmChoixEmploye.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\frmModificationPrixAbonnements.resx">
+      <DependentUpon>frmModificationPrixAbonnements.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Employes\frmAjoutEmploye.resx">
       <DependentUpon>frmAjoutEmploye.cs</DependentUpon>
@@ -252,11 +275,18 @@
     <EmbeddedResource Include="Forms\Parties\frmChoixTerrain.resx">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Parties\FrmInscriptionPartieGolf.resx">
+      <DependentUpon>FrmInscriptionPartieGolf.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesAnnee.resx">
       <DependentUpon>frmPartiesJoueesAnnee.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesTerrain.resx">
       <DependentUpon>frmPartiesJoueesTerrain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
