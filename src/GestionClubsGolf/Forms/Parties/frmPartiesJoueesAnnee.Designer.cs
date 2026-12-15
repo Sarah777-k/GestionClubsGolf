@@ -28,6 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Drawing.Color couleurFond = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            System.Drawing.Color couleurFoncee = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            System.Drawing.Color couleurTexte = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            System.Drawing.Color couleurSelection = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(235)))), ((int)(((byte)(222)))));
+            System.Drawing.Color couleurGrille = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(238)))));
+            System.Drawing.Color couleurLigneAlternee = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            System.Drawing.Color couleurBordure = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
+
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
@@ -36,8 +44,8 @@
             this.partiesBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.DatePartie = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.AbonnePrincipal = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.NomTerrain = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Abonne = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Pointage = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.btnRetour = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.partiesBindingSource)).BeginInit();
@@ -48,10 +56,10 @@
             // 
             this.lblTitre.AutoSize = true;
             this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 13.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            this.lblTitre.ForeColor = couleurFoncee;
             this.lblTitre.Location = new System.Drawing.Point(20, 18);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(264, 25);
+            this.lblTitre.Size = new System.Drawing.Size(268, 25);
             this.lblTitre.TabIndex = 0;
             this.lblTitre.Text = "Parties jouées par année";
             // 
@@ -72,35 +80,35 @@
             this.dataGridView1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.dataGridView1.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle1.BackColor = couleurFoncee;
             dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle1.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle1.SelectionBackColor = couleurFoncee;
             dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dataGridView1.ColumnHeadersHeight = 34;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             this.dataGridView1.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.DatePartie,
-            this.AbonnePrincipal,
             this.NomTerrain,
+            this.Abonne,
             this.Pointage});
             this.dataGridView1.DataSource = this.partiesBindingSource;
             dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
             dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(214)))), ((int)(((byte)(235)))), ((int)(((byte)(222)))));
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
+            dataGridViewCellStyle2.ForeColor = couleurTexte;
+            dataGridViewCellStyle2.SelectionBackColor = couleurSelection;
+            dataGridViewCellStyle2.SelectionForeColor = couleurFoncee;
             this.dataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
             this.dataGridView1.EnableHeadersVisualStyles = false;
-            this.dataGridView1.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(238)))));
+            this.dataGridView1.GridColor = couleurGrille;
             this.dataGridView1.Location = new System.Drawing.Point(20, 62);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.ReadOnly = true;
             this.dataGridView1.RowHeadersVisible = false;
             this.dataGridView1.RowTemplate.Height = 28;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle3.BackColor = couleurLigneAlternee;
             this.dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
             this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dataGridView1.Size = new System.Drawing.Size(780, 366);
@@ -109,20 +117,21 @@
             // DatePartie
             // 
             this.DatePartie.DataPropertyName = "DatePartie";
+            this.DatePartie.DefaultCellStyle.Format = "dd/MM/yyyy";
             this.DatePartie.HeaderText = "Date de la partie";
             this.DatePartie.Name = "DatePartie";
-            // 
-            // AbonnePrincipal
-            // 
-            this.AbonnePrincipal.DataPropertyName = "AbonnePrincipal";
-            this.AbonnePrincipal.HeaderText = "Abonné principal";
-            this.AbonnePrincipal.Name = "AbonnePrincipal";
             // 
             // NomTerrain
             // 
             this.NomTerrain.DataPropertyName = "NomTerrain";
             this.NomTerrain.HeaderText = "Nom du terrain";
             this.NomTerrain.Name = "NomTerrain";
+            // 
+            // Abonne
+            // 
+            this.Abonne.DataPropertyName = "Abonne";
+            this.Abonne.HeaderText = "Abonné";
+            this.Abonne.Name = "Abonne";
             // 
             // Pointage
             // 
@@ -134,10 +143,10 @@
             // 
             this.btnRetour.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnRetour.BackColor = System.Drawing.Color.White;
-            this.btnRetour.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(180)))), ((int)(((byte)(190)))), ((int)(((byte)(200)))));
+            this.btnRetour.FlatAppearance.BorderColor = couleurBordure;
             this.btnRetour.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRetour.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRetour.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRetour.ForeColor = couleurTexte;
             this.btnRetour.Location = new System.Drawing.Point(630, 444);
             this.btnRetour.Name = "btnRetour";
             this.btnRetour.Size = new System.Drawing.Size(170, 36);
@@ -150,7 +159,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.BackColor = couleurFond;
             this.CancelButton = this.btnRetour;
             this.ClientSize = new System.Drawing.Size(820, 496);
             this.Controls.Add(this.btnRetour);
@@ -174,8 +183,8 @@
         private System.Windows.Forms.BindingSource partiesBindingSource;
         private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.DataGridViewTextBoxColumn DatePartie;
-        private System.Windows.Forms.DataGridViewTextBoxColumn AbonnePrincipal;
         private System.Windows.Forms.DataGridViewTextBoxColumn NomTerrain;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Abonne;
         private System.Windows.Forms.DataGridViewTextBoxColumn Pointage;
         private System.Windows.Forms.Button btnRetour;
     }
