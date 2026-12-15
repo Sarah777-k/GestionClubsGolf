@@ -127,6 +127,12 @@
     <Compile Include="Forms\Depenses\frmDepensesEmployes.Designer.cs">
       <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Parties\frmChoixAbonnementParties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\frmChoixAbonnementParties.Designer.cs">
+      <DependentUpon>frmChoixAbonnementParties.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Parties\frmChoixAnneeParties.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -138,6 +144,12 @@
     </Compile>
     <Compile Include="Forms\Parties\frmChoixTerrain.Designer.cs">
       <DependentUpon>frmChoixTerrain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Parties\frmPartiesJoueesAbonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\frmPartiesJoueesAbonnement.Designer.cs">
+      <DependentUpon>frmPartiesJoueesAbonnement.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Parties\frmPartiesJoueesAnnee.cs">
       <SubType>Form</SubType>
@@ -187,7 +199,6 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Forms\Parties\" />
     <Folder Include="Forms\Rapports\" />
     <Folder Include="Forms\Statistiques\" />
     <Folder Include="Forms\Tarification\" />
