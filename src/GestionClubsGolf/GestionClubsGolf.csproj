@@ -139,6 +139,12 @@
     <Compile Include="Forms\Depenses\frmDepensesEmployes.Designer.cs">
       <DependentUpon>frmDepensesEmployes.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Parties\frmChoixAbonnementParties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Parties\frmChoixAbonnementParties.Designer.cs">
+      <DependentUpon>frmChoixAbonnementParties.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Parties\frmChoixAnneeParties.cs">
       <SubType>Form</SubType>
     </Compile>
