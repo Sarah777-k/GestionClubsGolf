@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             this.pnlEntete = new System.Windows.Forms.Panel();
-            this.pnlAccent = new System.Windows.Forms.Panel();
             this.lblConnecteEnTantQue = new System.Windows.Forms.Label();
+            this.pnlAccent = new System.Windows.Forms.Panel();
             this.gbAbonnes = new System.Windows.Forms.GroupBox();
             this.btnMajAbonnes = new System.Windows.Forms.Button();
             this.btnReabonnement = new System.Windows.Forms.Button();
@@ -52,7 +52,6 @@
             this.btnStats = new System.Windows.Forms.Button();
             this.btnDeconnexion = new System.Windows.Forms.Button();
             this.btnQuitter = new System.Windows.Forms.Button();
-
             this.pnlEntete.SuspendLayout();
             this.gbAbonnes.SuspendLayout();
             this.gbActivites.SuspendLayout();
@@ -67,8 +66,9 @@
             this.pnlEntete.Controls.Add(this.lblConnecteEnTantQue);
             this.pnlEntete.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlEntete.Location = new System.Drawing.Point(0, 0);
+            this.pnlEntete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlEntete.Name = "pnlEntete";
-            this.pnlEntete.Size = new System.Drawing.Size(620, 64);
+            this.pnlEntete.Size = new System.Drawing.Size(465, 52);
             this.pnlEntete.TabIndex = 0;
             // 
             // lblConnecteEnTantQue
@@ -76,9 +76,10 @@
             this.lblConnecteEnTantQue.AutoSize = true;
             this.lblConnecteEnTantQue.Font = new System.Drawing.Font("Segoe UI", 12.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblConnecteEnTantQue.ForeColor = System.Drawing.Color.White;
-            this.lblConnecteEnTantQue.Location = new System.Drawing.Point(28, 20);
+            this.lblConnecteEnTantQue.Location = new System.Drawing.Point(21, 16);
+            this.lblConnecteEnTantQue.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblConnecteEnTantQue.Name = "lblConnecteEnTantQue";
-            this.lblConnecteEnTantQue.Size = new System.Drawing.Size(222, 23);
+            this.lblConnecteEnTantQue.Size = new System.Drawing.Size(196, 23);
             this.lblConnecteEnTantQue.TabIndex = 0;
             this.lblConnecteEnTantQue.Text = "Connecté en tant que...";
             // 
@@ -86,9 +87,10 @@
             // 
             this.pnlAccent.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(111)))), ((int)(((byte)(67)))));
             this.pnlAccent.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlAccent.Location = new System.Drawing.Point(0, 64);
+            this.pnlAccent.Location = new System.Drawing.Point(0, 52);
+            this.pnlAccent.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlAccent.Name = "pnlAccent";
-            this.pnlAccent.Size = new System.Drawing.Size(620, 5);
+            this.pnlAccent.Size = new System.Drawing.Size(465, 4);
             this.pnlAccent.TabIndex = 1;
             // 
             // gbAbonnes
@@ -99,42 +101,14 @@
             this.gbAbonnes.Controls.Add(this.btnAbonnement);
             this.gbAbonnes.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbAbonnes.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
-            this.gbAbonnes.Location = new System.Drawing.Point(28, 88);
+            this.gbAbonnes.Location = new System.Drawing.Point(21, 72);
+            this.gbAbonnes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gbAbonnes.Name = "gbAbonnes";
-            this.gbAbonnes.Size = new System.Drawing.Size(564, 134);
+            this.gbAbonnes.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbAbonnes.Size = new System.Drawing.Size(423, 109);
             this.gbAbonnes.TabIndex = 2;
             this.gbAbonnes.TabStop = false;
             this.gbAbonnes.Text = "Abonnés";
-            // 
-            // btnAbonnement
-            // 
-            this.btnAbonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(111)))), ((int)(((byte)(67)))));
-            this.btnAbonnement.FlatAppearance.BorderSize = 0;
-            this.btnAbonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAbonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAbonnement.ForeColor = System.Drawing.Color.White;
-            this.btnAbonnement.Location = new System.Drawing.Point(22, 32);
-            this.btnAbonnement.Name = "btnAbonnement";
-            this.btnAbonnement.Size = new System.Drawing.Size(250, 38);
-            this.btnAbonnement.TabIndex = 0;
-            this.btnAbonnement.Text = "Abonnement";
-            this.btnAbonnement.UseVisualStyleBackColor = false;
-            this.btnAbonnement.Click += new System.EventHandler(this.btnAbonnement_Click);
-            // 
-            // btnReabonnement
-            // 
-            this.btnReabonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnReabonnement.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnReabonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnReabonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnReabonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnReabonnement.Location = new System.Drawing.Point(292, 32);
-            this.btnReabonnement.Name = "btnReabonnement";
-            this.btnReabonnement.Size = new System.Drawing.Size(250, 38);
-            this.btnReabonnement.TabIndex = 1;
-            this.btnReabonnement.Text = "Réabonnement";
-            this.btnReabonnement.UseVisualStyleBackColor = false;
-            this.btnReabonnement.Click += new System.EventHandler(this.btnReabonnement_Click_1);
             // 
             // btnMajAbonnes
             // 
@@ -143,13 +117,46 @@
             this.btnMajAbonnes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnMajAbonnes.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnMajAbonnes.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnMajAbonnes.Location = new System.Drawing.Point(22, 80);
+            this.btnMajAbonnes.Location = new System.Drawing.Point(16, 65);
+            this.btnMajAbonnes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnMajAbonnes.Name = "btnMajAbonnes";
-            this.btnMajAbonnes.Size = new System.Drawing.Size(520, 38);
+            this.btnMajAbonnes.Size = new System.Drawing.Size(390, 31);
             this.btnMajAbonnes.TabIndex = 2;
             this.btnMajAbonnes.Text = "Mise à jour des abonnés";
             this.btnMajAbonnes.UseVisualStyleBackColor = false;
             this.btnMajAbonnes.Click += new System.EventHandler(this.btnMajAbonnes_Click_1);
+            // 
+            // btnReabonnement
+            // 
+            this.btnReabonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnReabonnement.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnReabonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnReabonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnReabonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnReabonnement.Location = new System.Drawing.Point(219, 26);
+            this.btnReabonnement.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnReabonnement.Name = "btnReabonnement";
+            this.btnReabonnement.Size = new System.Drawing.Size(188, 31);
+            this.btnReabonnement.TabIndex = 1;
+            this.btnReabonnement.Text = "Réabonnement";
+            this.btnReabonnement.UseVisualStyleBackColor = false;
+            this.btnReabonnement.Click += new System.EventHandler(this.btnReabonnement_Click_1);
+            // 
+            // btnAbonnement
+            // 
+            this.btnAbonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(31)))), ((int)(((byte)(111)))), ((int)(((byte)(67)))));
+            this.btnAbonnement.FlatAppearance.BorderSize = 0;
+            this.btnAbonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAbonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAbonnement.ForeColor = System.Drawing.Color.White;
+            this.btnAbonnement.Location = new System.Drawing.Point(16, 26);
+            this.btnAbonnement.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnAbonnement.Name = "btnAbonnement";
+            this.btnAbonnement.Size = new System.Drawing.Size(188, 31);
+            this.btnAbonnement.TabIndex = 0;
+            this.btnAbonnement.Text = "Abonnement";
+            this.btnAbonnement.UseVisualStyleBackColor = false;
+            this.btnAbonnement.Click += new System.EventHandler(this.btnAbonnement_Click);
             // 
             // gbActivites
             // 
@@ -158,26 +165,14 @@
             this.gbActivites.Controls.Add(this.btnPartiesJouees);
             this.gbActivites.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbActivites.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
-            this.gbActivites.Location = new System.Drawing.Point(28, 236);
+            this.gbActivites.Location = new System.Drawing.Point(21, 192);
+            this.gbActivites.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gbActivites.Name = "gbActivites";
-            this.gbActivites.Size = new System.Drawing.Size(564, 92);
+            this.gbActivites.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbActivites.Size = new System.Drawing.Size(423, 75);
             this.gbActivites.TabIndex = 3;
             this.gbActivites.TabStop = false;
             this.gbActivites.Text = "Activités";
-            // 
-            // btnPartiesJouees
-            // 
-            this.btnPartiesJouees.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnPartiesJouees.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnPartiesJouees.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPartiesJouees.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPartiesJouees.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnPartiesJouees.Location = new System.Drawing.Point(22, 34);
-            this.btnPartiesJouees.Name = "btnPartiesJouees";
-            this.btnPartiesJouees.Size = new System.Drawing.Size(250, 38);
-            this.btnPartiesJouees.TabIndex = 0;
-            this.btnPartiesJouees.Text = "Parties jouées";
-            this.btnPartiesJouees.UseVisualStyleBackColor = false;
             // 
             // btnInscriptionDepense
             // 
@@ -186,13 +181,29 @@
             this.btnInscriptionDepense.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnInscriptionDepense.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnInscriptionDepense.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnInscriptionDepense.Location = new System.Drawing.Point(292, 34);
+            this.btnInscriptionDepense.Location = new System.Drawing.Point(219, 28);
+            this.btnInscriptionDepense.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnInscriptionDepense.Name = "btnInscriptionDepense";
-            this.btnInscriptionDepense.Size = new System.Drawing.Size(250, 38);
+            this.btnInscriptionDepense.Size = new System.Drawing.Size(188, 31);
             this.btnInscriptionDepense.TabIndex = 1;
             this.btnInscriptionDepense.Text = "Inscription dépense";
             this.btnInscriptionDepense.UseVisualStyleBackColor = false;
             this.btnInscriptionDepense.Click += new System.EventHandler(this.btnInscriptionDepense_Click);
+            // 
+            // btnPartiesJouees
+            // 
+            this.btnPartiesJouees.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnPartiesJouees.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnPartiesJouees.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnPartiesJouees.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPartiesJouees.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnPartiesJouees.Location = new System.Drawing.Point(16, 28);
+            this.btnPartiesJouees.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnPartiesJouees.Name = "btnPartiesJouees";
+            this.btnPartiesJouees.Size = new System.Drawing.Size(188, 31);
+            this.btnPartiesJouees.TabIndex = 0;
+            this.btnPartiesJouees.Text = "Parties jouées";
+            this.btnPartiesJouees.UseVisualStyleBackColor = false;
             // 
             // gbAdmin
             // 
@@ -201,27 +212,14 @@
             this.gbAdmin.Controls.Add(this.btnGestionEmployes);
             this.gbAdmin.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbAdmin.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
-            this.gbAdmin.Location = new System.Drawing.Point(28, 342);
+            this.gbAdmin.Location = new System.Drawing.Point(21, 278);
+            this.gbAdmin.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gbAdmin.Name = "gbAdmin";
-            this.gbAdmin.Size = new System.Drawing.Size(564, 92);
+            this.gbAdmin.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbAdmin.Size = new System.Drawing.Size(423, 75);
             this.gbAdmin.TabIndex = 4;
             this.gbAdmin.TabStop = false;
             this.gbAdmin.Text = "Administration";
-            // 
-            // btnGestionEmployes
-            // 
-            this.btnGestionEmployes.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnGestionEmployes.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnGestionEmployes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnGestionEmployes.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnGestionEmployes.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnGestionEmployes.Location = new System.Drawing.Point(22, 34);
-            this.btnGestionEmployes.Name = "btnGestionEmployes";
-            this.btnGestionEmployes.Size = new System.Drawing.Size(250, 38);
-            this.btnGestionEmployes.TabIndex = 0;
-            this.btnGestionEmployes.Text = "Gestion des employés";
-            this.btnGestionEmployes.UseVisualStyleBackColor = false;
-            this.btnGestionEmployes.Click += new System.EventHandler(this.btnGestionEmployes_Click);
             // 
             // btnPrixDepensesObligatoires
             // 
@@ -230,13 +228,30 @@
             this.btnPrixDepensesObligatoires.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnPrixDepensesObligatoires.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnPrixDepensesObligatoires.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnPrixDepensesObligatoires.Location = new System.Drawing.Point(292, 34);
+            this.btnPrixDepensesObligatoires.Location = new System.Drawing.Point(219, 28);
+            this.btnPrixDepensesObligatoires.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnPrixDepensesObligatoires.Name = "btnPrixDepensesObligatoires";
-            this.btnPrixDepensesObligatoires.Size = new System.Drawing.Size(250, 38);
+            this.btnPrixDepensesObligatoires.Size = new System.Drawing.Size(188, 31);
             this.btnPrixDepensesObligatoires.TabIndex = 1;
             this.btnPrixDepensesObligatoires.Text = "Prix et dépenses obligatoires";
             this.btnPrixDepensesObligatoires.UseVisualStyleBackColor = false;
             this.btnPrixDepensesObligatoires.Click += new System.EventHandler(this.btnPrixDepensesObligatoires_Click);
+            // 
+            // btnGestionEmployes
+            // 
+            this.btnGestionEmployes.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnGestionEmployes.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnGestionEmployes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnGestionEmployes.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnGestionEmployes.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnGestionEmployes.Location = new System.Drawing.Point(16, 28);
+            this.btnGestionEmployes.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnGestionEmployes.Name = "btnGestionEmployes";
+            this.btnGestionEmployes.Size = new System.Drawing.Size(188, 31);
+            this.btnGestionEmployes.TabIndex = 0;
+            this.btnGestionEmployes.Text = "Gestion des employés";
+            this.btnGestionEmployes.UseVisualStyleBackColor = false;
+            this.btnGestionEmployes.Click += new System.EventHandler(this.btnGestionEmployes_Click);
             // 
             // gbRapports
             // 
@@ -249,27 +264,62 @@
             this.gbRapports.Controls.Add(this.btnRapportDepensesEmploye);
             this.gbRapports.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbRapports.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
-            this.gbRapports.Location = new System.Drawing.Point(28, 448);
+            this.gbRapports.Location = new System.Drawing.Point(21, 364);
+            this.gbRapports.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gbRapports.Name = "gbRapports";
-            this.gbRapports.Size = new System.Drawing.Size(564, 182);
+            this.gbRapports.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbRapports.Size = new System.Drawing.Size(423, 148);
             this.gbRapports.TabIndex = 5;
             this.gbRapports.TabStop = false;
             this.gbRapports.Text = "Rapports";
             // 
-            // btnRapportDepensesEmploye
+            // btnRapportPartiesJoueesAnnee
             // 
-            this.btnRapportDepensesEmploye.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnRapportDepensesEmploye.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnRapportDepensesEmploye.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRapportDepensesEmploye.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRapportDepensesEmploye.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportDepensesEmploye.Location = new System.Drawing.Point(22, 32);
-            this.btnRapportDepensesEmploye.Name = "btnRapportDepensesEmploye";
-            this.btnRapportDepensesEmploye.Size = new System.Drawing.Size(250, 38);
-            this.btnRapportDepensesEmploye.TabIndex = 0;
-            this.btnRapportDepensesEmploye.Text = "Dépenses employés";
-            this.btnRapportDepensesEmploye.UseVisualStyleBackColor = false;
-            this.btnRapportDepensesEmploye.Click += new System.EventHandler(this.btnRapportDepensesEmploye_Click);
+            this.btnRapportPartiesJoueesAnnee.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnRapportPartiesJoueesAnnee.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnRapportPartiesJoueesAnnee.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRapportPartiesJoueesAnnee.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRapportPartiesJoueesAnnee.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRapportPartiesJoueesAnnee.Location = new System.Drawing.Point(219, 101);
+            this.btnRapportPartiesJoueesAnnee.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnRapportPartiesJoueesAnnee.Name = "btnRapportPartiesJoueesAnnee";
+            this.btnRapportPartiesJoueesAnnee.Size = new System.Drawing.Size(188, 31);
+            this.btnRapportPartiesJoueesAnnee.TabIndex = 5;
+            this.btnRapportPartiesJoueesAnnee.Text = "Parties jouées année";
+            this.btnRapportPartiesJoueesAnnee.UseVisualStyleBackColor = false;
+            this.btnRapportPartiesJoueesAnnee.Click += new System.EventHandler(this.btnRapportPartiesJoueesAnnee_Click);
+            // 
+            // btnRapportPartiesJoueesAbonnement
+            // 
+            this.btnRapportPartiesJoueesAbonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnRapportPartiesJoueesAbonnement.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnRapportPartiesJoueesAbonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRapportPartiesJoueesAbonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRapportPartiesJoueesAbonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRapportPartiesJoueesAbonnement.Location = new System.Drawing.Point(16, 101);
+            this.btnRapportPartiesJoueesAbonnement.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnRapportPartiesJoueesAbonnement.Name = "btnRapportPartiesJoueesAbonnement";
+            this.btnRapportPartiesJoueesAbonnement.Size = new System.Drawing.Size(188, 31);
+            this.btnRapportPartiesJoueesAbonnement.TabIndex = 4;
+            this.btnRapportPartiesJoueesAbonnement.Text = "Parties jouées abonnements";
+            this.btnRapportPartiesJoueesAbonnement.UseVisualStyleBackColor = false;
+            this.btnRapportPartiesJoueesAbonnement.Click += new System.EventHandler(this.btnRapportPartiesJoueesAbonnement_Click);
+            // 
+            // btnRapportPartiesJoueesTerrain
+            // 
+            this.btnRapportPartiesJoueesTerrain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnRapportPartiesJoueesTerrain.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnRapportPartiesJoueesTerrain.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRapportPartiesJoueesTerrain.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRapportPartiesJoueesTerrain.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRapportPartiesJoueesTerrain.Location = new System.Drawing.Point(219, 63);
+            this.btnRapportPartiesJoueesTerrain.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnRapportPartiesJoueesTerrain.Name = "btnRapportPartiesJoueesTerrain";
+            this.btnRapportPartiesJoueesTerrain.Size = new System.Drawing.Size(188, 31);
+            this.btnRapportPartiesJoueesTerrain.TabIndex = 3;
+            this.btnRapportPartiesJoueesTerrain.Text = "Parties jouées terrain";
+            this.btnRapportPartiesJoueesTerrain.UseVisualStyleBackColor = false;
+            this.btnRapportPartiesJoueesTerrain.Click += new System.EventHandler(this.btnRapportPartiesJoueesTerrain_Click);
             // 
             // btnRapportDepensesAnnee
             // 
@@ -278,9 +328,10 @@
             this.btnRapportDepensesAnnee.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRapportDepensesAnnee.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRapportDepensesAnnee.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportDepensesAnnee.Location = new System.Drawing.Point(292, 32);
+            this.btnRapportDepensesAnnee.Location = new System.Drawing.Point(219, 26);
+            this.btnRapportDepensesAnnee.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnRapportDepensesAnnee.Name = "btnRapportDepensesAnnee";
-            this.btnRapportDepensesAnnee.Size = new System.Drawing.Size(250, 38);
+            this.btnRapportDepensesAnnee.Size = new System.Drawing.Size(188, 31);
             this.btnRapportDepensesAnnee.TabIndex = 1;
             this.btnRapportDepensesAnnee.Text = "Dépenses année";
             this.btnRapportDepensesAnnee.UseVisualStyleBackColor = false;
@@ -293,58 +344,30 @@
             this.btnRapportDepensesAbonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRapportDepensesAbonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnRapportDepensesAbonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportDepensesAbonnement.Location = new System.Drawing.Point(22, 78);
+            this.btnRapportDepensesAbonnement.Location = new System.Drawing.Point(16, 63);
+            this.btnRapportDepensesAbonnement.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnRapportDepensesAbonnement.Name = "btnRapportDepensesAbonnement";
-            this.btnRapportDepensesAbonnement.Size = new System.Drawing.Size(250, 38);
+            this.btnRapportDepensesAbonnement.Size = new System.Drawing.Size(188, 31);
             this.btnRapportDepensesAbonnement.TabIndex = 2;
             this.btnRapportDepensesAbonnement.Text = "Dépenses abonnements";
             this.btnRapportDepensesAbonnement.UseVisualStyleBackColor = false;
             this.btnRapportDepensesAbonnement.Click += new System.EventHandler(this.btnRapportDepensesAbonnement_Click);
             // 
-            // btnRapportPartiesJoueesTerrain
+            // btnRapportDepensesEmploye
             // 
-            this.btnRapportPartiesJoueesTerrain.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnRapportPartiesJoueesTerrain.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnRapportPartiesJoueesTerrain.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRapportPartiesJoueesTerrain.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRapportPartiesJoueesTerrain.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportPartiesJoueesTerrain.Location = new System.Drawing.Point(292, 78);
-            this.btnRapportPartiesJoueesTerrain.Name = "btnRapportPartiesJoueesTerrain";
-            this.btnRapportPartiesJoueesTerrain.Size = new System.Drawing.Size(250, 38);
-            this.btnRapportPartiesJoueesTerrain.TabIndex = 3;
-            this.btnRapportPartiesJoueesTerrain.Text = "Parties jouées terrain";
-            this.btnRapportPartiesJoueesTerrain.UseVisualStyleBackColor = false;
-            this.btnRapportPartiesJoueesTerrain.Click += new System.EventHandler(this.btnRapportPartiesJoueesTerrain_Click);
-            // 
-            // btnRapportPartiesJoueesAbonnement
-            // 
-            this.btnRapportPartiesJoueesAbonnement.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnRapportPartiesJoueesAbonnement.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnRapportPartiesJoueesAbonnement.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRapportPartiesJoueesAbonnement.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRapportPartiesJoueesAbonnement.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportPartiesJoueesAbonnement.Location = new System.Drawing.Point(22, 124);
-            this.btnRapportPartiesJoueesAbonnement.Name = "btnRapportPartiesJoueesAbonnement";
-            this.btnRapportPartiesJoueesAbonnement.Size = new System.Drawing.Size(250, 38);
-            this.btnRapportPartiesJoueesAbonnement.TabIndex = 4;
-            this.btnRapportPartiesJoueesAbonnement.Text = "Parties jouées abonnements";
-            this.btnRapportPartiesJoueesAbonnement.UseVisualStyleBackColor = false;
-            this.btnRapportPartiesJoueesAbonnement.Click += new System.EventHandler(this.btnRapportPartiesJoueesAbonnement_Click);
-            // 
-            // btnRapportPartiesJoueesAnnee
-            // 
-            this.btnRapportPartiesJoueesAnnee.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
-            this.btnRapportPartiesJoueesAnnee.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
-            this.btnRapportPartiesJoueesAnnee.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnRapportPartiesJoueesAnnee.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRapportPartiesJoueesAnnee.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnRapportPartiesJoueesAnnee.Location = new System.Drawing.Point(292, 124);
-            this.btnRapportPartiesJoueesAnnee.Name = "btnRapportPartiesJoueesAnnee";
-            this.btnRapportPartiesJoueesAnnee.Size = new System.Drawing.Size(250, 38);
-            this.btnRapportPartiesJoueesAnnee.TabIndex = 5;
-            this.btnRapportPartiesJoueesAnnee.Text = "Parties jouées année";
-            this.btnRapportPartiesJoueesAnnee.UseVisualStyleBackColor = false;
-            this.btnRapportPartiesJoueesAnnee.Click += new System.EventHandler(this.btnRapportPartiesJoueesAnnee_Click);
+            this.btnRapportDepensesEmploye.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.btnRapportDepensesEmploye.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(190)))), ((int)(((byte)(200)))), ((int)(((byte)(210)))));
+            this.btnRapportDepensesEmploye.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRapportDepensesEmploye.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRapportDepensesEmploye.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
+            this.btnRapportDepensesEmploye.Location = new System.Drawing.Point(16, 26);
+            this.btnRapportDepensesEmploye.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnRapportDepensesEmploye.Name = "btnRapportDepensesEmploye";
+            this.btnRapportDepensesEmploye.Size = new System.Drawing.Size(188, 31);
+            this.btnRapportDepensesEmploye.TabIndex = 0;
+            this.btnRapportDepensesEmploye.Text = "Dépenses employés";
+            this.btnRapportDepensesEmploye.UseVisualStyleBackColor = false;
+            this.btnRapportDepensesEmploye.Click += new System.EventHandler(this.btnRapportDepensesEmploye_Click);
             // 
             // gpStats
             // 
@@ -352,9 +375,11 @@
             this.gpStats.Controls.Add(this.btnStats);
             this.gpStats.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gpStats.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(24)))), ((int)(((byte)(42)))), ((int)(((byte)(58)))));
-            this.gpStats.Location = new System.Drawing.Point(28, 644);
+            this.gpStats.Location = new System.Drawing.Point(21, 523);
+            this.gpStats.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gpStats.Name = "gpStats";
-            this.gpStats.Size = new System.Drawing.Size(564, 92);
+            this.gpStats.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gpStats.Size = new System.Drawing.Size(423, 75);
             this.gpStats.TabIndex = 6;
             this.gpStats.TabStop = false;
             this.gpStats.Text = "Statistiques";
@@ -366,12 +391,14 @@
             this.btnStats.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnStats.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnStats.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnStats.Location = new System.Drawing.Point(22, 34);
+            this.btnStats.Location = new System.Drawing.Point(16, 28);
+            this.btnStats.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnStats.Name = "btnStats";
-            this.btnStats.Size = new System.Drawing.Size(520, 38);
+            this.btnStats.Size = new System.Drawing.Size(390, 31);
             this.btnStats.TabIndex = 0;
             this.btnStats.Text = "Statistiques";
             this.btnStats.UseVisualStyleBackColor = false;
+            this.btnStats.Click += new System.EventHandler(this.btnStats_Click);
             // 
             // btnDeconnexion
             // 
@@ -380,9 +407,10 @@
             this.btnDeconnexion.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnDeconnexion.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDeconnexion.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(40)))), ((int)(((byte)(52)))), ((int)(((byte)(64)))));
-            this.btnDeconnexion.Location = new System.Drawing.Point(28, 752);
+            this.btnDeconnexion.Location = new System.Drawing.Point(21, 611);
+            this.btnDeconnexion.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnDeconnexion.Name = "btnDeconnexion";
-            this.btnDeconnexion.Size = new System.Drawing.Size(272, 40);
+            this.btnDeconnexion.Size = new System.Drawing.Size(204, 32);
             this.btnDeconnexion.TabIndex = 7;
             this.btnDeconnexion.Text = "Se déconnecter";
             this.btnDeconnexion.UseVisualStyleBackColor = false;
@@ -396,9 +424,10 @@
             this.btnQuitter.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnQuitter.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnQuitter.ForeColor = System.Drawing.Color.White;
-            this.btnQuitter.Location = new System.Drawing.Point(320, 752);
+            this.btnQuitter.Location = new System.Drawing.Point(240, 611);
+            this.btnQuitter.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnQuitter.Name = "btnQuitter";
-            this.btnQuitter.Size = new System.Drawing.Size(272, 40);
+            this.btnQuitter.Size = new System.Drawing.Size(204, 32);
             this.btnQuitter.TabIndex = 8;
             this.btnQuitter.Text = "Quitter";
             this.btnQuitter.UseVisualStyleBackColor = false;
@@ -406,11 +435,11 @@
             // 
             // frmMenu
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
             this.CancelButton = this.btnQuitter;
-            this.ClientSize = new System.Drawing.Size(620, 810);
+            this.ClientSize = new System.Drawing.Size(465, 658);
             this.Controls.Add(this.btnQuitter);
             this.Controls.Add(this.btnDeconnexion);
             this.Controls.Add(this.gpStats);
@@ -421,6 +450,7 @@
             this.Controls.Add(this.pnlAccent);
             this.Controls.Add(this.pnlEntete);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.MaximizeBox = false;
             this.Name = "frmMenu";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

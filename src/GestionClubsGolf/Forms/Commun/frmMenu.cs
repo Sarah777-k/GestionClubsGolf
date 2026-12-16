@@ -238,5 +238,15 @@ namespace GestionClubsGolf.Forms.Commun
                 this.Show();
             }
         }
+
+        private void btnStats_Click(object sender, EventArgs e)
+        {
+            using (frmMenuStatistiques leRapport = new frmMenuStatistiques())
+            {
+                this.Hide();
+                leRapport.ShowDialog();
+                this.Show();
+            }
+        }
     }
 }
