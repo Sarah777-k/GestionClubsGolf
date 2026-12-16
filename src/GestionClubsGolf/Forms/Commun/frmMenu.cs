@@ -1,21 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
-using GestionClubsGolf.Forms.Abonnements;
+﻿using GestionClubsGolf.Forms.Abonnements;
 using GestionClubsGolf.Forms.Depenses;
 using GestionClubsGolf.Forms.Employes;
 using GestionClubsGolf.Forms.Parties;
+using System;
+using System.Drawing;
+using System.Windows.Forms;
 
 namespace GestionClubsGolf.Forms.Commun
 {
     public partial class frmMenu : Form
     {
+        private static readonly Color VertGolf = Color.FromArgb(31, 111, 67);
+        private static readonly Color BoutonActifFond = Color.FromArgb(244, 247, 250);
+        private static readonly Color BoutonActifTexte = Color.FromArgb(40, 52, 64);
+        private static readonly Color BoutonActifBordure = Color.FromArgb(190, 200, 210);
+
+        private static readonly Color BoutonGriseFond = Color.FromArgb(228, 232, 238);
+        private static readonly Color BoutonGriseTexte = Color.FromArgb(135, 145, 158);
+        private static readonly Color BoutonGriseBordure = Color.FromArgb(205, 212, 220);
+
         public frmMenu()
         {
             InitializeComponent();
@@ -56,6 +59,45 @@ namespace GestionClubsGolf.Forms.Commun
             }
         }
 
+        private void ConfigurerAccesBouton(Button btn, bool aAcces)
+        {
+            if (btn == null)
+            {
+                return;
+            }
+
+            btn.Enabled = aAcces;
+            btn.FlatStyle = FlatStyle.Flat;
+
+            if (aAcces)
+            {
+                if (btn == btnAbonnement)
+                {
+                    btn.BackColor = VertGolf;
+                    btn.ForeColor = Color.White;
+                    btn.Font = new Font(btn.Font, FontStyle.Bold);
+                    btn.FlatAppearance.BorderSize = 0;
+                }
+                else
+                {
+                    btn.BackColor = BoutonActifFond;
+                    btn.ForeColor = BoutonActifTexte;
+                    btn.Font = new Font(btn.Font, FontStyle.Regular);
+                    btn.FlatAppearance.BorderSize = 1;
+                    btn.FlatAppearance.BorderColor = BoutonActifBordure;
+                }
+            }
+            else
+            {
+                // Grisage plus prononcé et lisible pour les boutons non autorisés
+                btn.BackColor = BoutonGriseFond;
+                btn.ForeColor = BoutonGriseTexte;
+                btn.Font = new Font(btn.Font, FontStyle.Regular);
+                btn.FlatAppearance.BorderSize = 1;
+                btn.FlatAppearance.BorderColor = BoutonGriseBordure;
+            }
+        }
+
         private void btnQuitter_Click(object sender, EventArgs e)
         {
             Application.Exit();
@@ -68,35 +110,36 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void frmMenu_Load(object sender, EventArgs e)
         {
-            // griser les boutons du menu selon le type d'utilisateur
+            // Griser et styliser les boutons du menu selon le type d'utilisateur
             lblConnecteEnTantQue.Text = "Connecté en tant que " + Session.employeConnecte.Prenom + " " + Session.employeConnecte.Nom;
 
             int type = Session.employeConnecte.NoTypeEmploye;
 
             // Administration
-            btnGestionEmployes.Enabled = (type == 1 || type == 2);
-            btnPrixDepensesObligatoires.Enabled = (type == 1 || type == 2 || type == 3);
+            ConfigurerAccesBouton(btnGestionEmployes, type == 1 || type == 2);
+            ConfigurerAccesBouton(btnPrixDepensesObligatoires, type == 1 || type == 2 || type == 3);
 
             // Abonnés
-            btnAbonnement.Enabled = (type == 1 || type == 3 || type == 4);
-            btnReabonnement.Enabled = (type == 1 || type == 3 || type == 4);
-            btnMajAbonnes.Enabled = (type == 1 || type == 3 || type == 4);
+            bool accesAbonnes = (type == 1 || type == 3 || type == 4);
+            ConfigurerAccesBouton(btnAbonnement, accesAbonnes);
+            ConfigurerAccesBouton(btnReabonnement, accesAbonnes);
+            ConfigurerAccesBouton(btnMajAbonnes, accesAbonnes);
 
             // Activités
-            btnPartiesJouees.Enabled = (type == 1 || type == 3 || type == 4);
-            btnInscriptionDepense.Enabled = (type != 4);
+            ConfigurerAccesBouton(btnPartiesJouees, type == 1 || type == 3 || type == 4);
+            ConfigurerAccesBouton(btnInscriptionDepense, type != 4);
 
             // Rapports
             bool peutVoirRapports = (type == 1 || type == 2 || type == 3);
-            btnRapportDepensesEmploye.Enabled = peutVoirRapports;
-            btnRapportDepensesAbonnement.Enabled = peutVoirRapports;
-            btnRapportDepensesAnnee.Enabled = peutVoirRapports;
-            btnRapportPartiesJoueesTerrain.Enabled = peutVoirRapports;
-            btnRapportPartiesJoueesAbonnement.Enabled = peutVoirRapports;
-            btnRapportPartiesJoueesAnnee.Enabled = peutVoirRapports;
+            ConfigurerAccesBouton(btnRapportDepensesEmploye, peutVoirRapports);
+            ConfigurerAccesBouton(btnRapportDepensesAbonnement, peutVoirRapports);
+            ConfigurerAccesBouton(btnRapportDepensesAnnee, peutVoirRapports);
+            ConfigurerAccesBouton(btnRapportPartiesJoueesTerrain, peutVoirRapports);
+            ConfigurerAccesBouton(btnRapportPartiesJoueesAbonnement, peutVoirRapports);
+            ConfigurerAccesBouton(btnRapportPartiesJoueesAnnee, peutVoirRapports);
 
             // Statistiques
-            btnStats.Enabled = (type == 1 || type == 2 || type == 3);
+            ConfigurerAccesBouton(btnStats, type == 1 || type == 2 || type == 3);
         }
 
         private void btnGestionEmployes_Click(object sender, EventArgs e)
@@ -169,26 +212,6 @@ namespace GestionClubsGolf.Forms.Commun
             }
         }
 
-        private void btnReabonnement_Click_1(object sender, EventArgs e)
-        {
-            using (frmReabonnement leReabonnement = new frmReabonnement())
-            {
-                this.Hide();
-                leReabonnement.ShowDialog();
-                this.Show();
-            }
-        }
-
-        private void btnMajAbonnes_Click_1(object sender, EventArgs e)
-        {
-            using (frmGestionAbonnes leMajAbonnement = new frmGestionAbonnes())
-            {
-                this.Hide();
-                leMajAbonnement.ShowDialog();
-                this.Show();
-            }
-        }
-
         private void btnPrixDepensesObligatoires_Click(object sender, EventArgs e)
         {
             using (frmModificationPrixAbonnements lePrixDepensesObligatoires = new frmModificationPrixAbonnements())
@@ -213,9 +236,9 @@ namespace GestionClubsGolf.Forms.Commun
         {
             using (frmChoixTerrain leRapport = new frmChoixTerrain())
             {
-                 this.Hide();
-                 leRapport.ShowDialog();
-                 this.Show();
+                this.Hide();
+                leRapport.ShowDialog();
+                this.Show();
             }
         }
 
