@@ -97,6 +97,18 @@
     <Compile Include="Forms\Depenses\frmChoixEmploye.Designer.cs">
       <DependentUpon>frmChoixEmploye.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Depenses\FrmInfoDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\FrmInfoDepense.Designer.cs">
+      <DependentUpon>FrmInfoDepense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Depenses\FrmInscriptionDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Depenses\FrmInscriptionDepense.Designer.cs">
+      <DependentUpon>FrmInscriptionDepense.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Depenses\frmModificationPrixAbonnements.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -295,6 +307,12 @@
     <EmbeddedResource Include="Forms\Depenses\frmChoixEmploye.resx">
       <DependentUpon>frmChoixEmploye.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\FrmInfoDepense.resx">
+      <DependentUpon>FrmInfoDepense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Depenses\FrmInscriptionDepense.resx">
+      <DependentUpon>FrmInscriptionDepense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Depenses\frmModificationPrixAbonnements.resx">
       <DependentUpon>frmModificationPrixAbonnements.cs</DependentUpon>
     </EmbeddedResource>
@@ -333,6 +351,24 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Statistiques\frmMenuStatistiques.resx">
       <DependentUpon>frmMenuStatistiques.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesAbonnements.resx">
+      <DependentUpon>frmStatistiquesAbonnements.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesAbonnementsMoisCourant.resx">
+      <DependentUpon>frmStatistiquesAbonnementsMoisCourant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesDepensesAnneeAbonnement.resx">
+      <DependentUpon>frmStatistiquesDepensesAnneeAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesDepensesMoisCourant.resx">
+      <DependentUpon>frmStatistiquesDepensesMoisCourant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesPartiesAnneeTerrain.resx">
+      <DependentUpon>frmStatistiquesPartiesAnneeTerrain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmStatistiquesPartiesMoisCourant.resx">
+      <DependentUpon>frmStatistiquesPartiesMoisCourant.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

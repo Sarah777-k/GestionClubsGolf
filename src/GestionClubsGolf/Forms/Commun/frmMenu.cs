@@ -224,30 +224,30 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void btnInscriptionDepense_Click(object sender, EventArgs e)
         {
-            using (FrmInscriptionPartieGolf leInscriptionPartieGolf = new FrmInscriptionPartieGolf())
+            using (FrmInscriptionDepense leInscriptionDepense = new FrmInscriptionDepense())
             {
                 this.Hide();
-                leInscriptionPartieGolf.ShowDialog();
+                leInscriptionDepense.ShowDialog();
                 this.Show();
             }
         }
 
         private void btnRapportPartiesJoueesTerrain_Click(object sender, EventArgs e)
         {
-            using (frmChoixTerrain leRapport = new frmChoixTerrain())
+            using (frmChoixTerrain leChoixTerrain = new frmChoixTerrain())
             {
                 this.Hide();
-                leRapport.ShowDialog();
+                leChoixTerrain.ShowDialog();
                 this.Show();
             }
         }
 
         private void btnRapportPartiesJoueesAbonnement_Click(object sender, EventArgs e)
         {
-            using (frmChoixAbonnementParties leRapport = new frmChoixAbonnementParties())
+            using (frmChoixAbonnementParties leChoixAbonnementParties = new frmChoixAbonnementParties())
             {
                 this.Hide();
-                leRapport.ShowDialog();
+                leChoixAbonnementParties.ShowDialog();
                 this.Show();
             }
         }
@@ -264,10 +264,20 @@ namespace GestionClubsGolf.Forms.Commun
 
         private void btnStats_Click(object sender, EventArgs e)
         {
-            using (frmMenuStatistiques leRapport = new frmMenuStatistiques())
+            using (frmMenuStatistiques leMenuStatistiques = new frmMenuStatistiques())
             {
                 this.Hide();
-                leRapport.ShowDialog();
+                leMenuStatistiques.ShowDialog();
+                this.Show();
+            }
+        }
+
+        private void btnPartiesJouees_Click(object sender, EventArgs e)
+        {
+            using (FrmInscriptionPartieGolf leInscriptionPartieGolf = new FrmInscriptionPartieGolf())
+            {
+                this.Hide();
+                leInscriptionPartieGolf.ShowDialog();
                 this.Show();
             }
         }

@@ -284,5 +284,6 @@ namespace GestionClubsGolf.Forms.Employes
         {
             this.Close();
         }
+
     }
 }
