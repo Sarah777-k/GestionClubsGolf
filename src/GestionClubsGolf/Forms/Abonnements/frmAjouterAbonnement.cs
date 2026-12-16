@@ -50,6 +50,7 @@ namespace GestionClubsGolf.Forms.Abonnements
         }
         private void frmAjouterAbonnement_Load(object sender, EventArgs e)
         {
+
             // charger les types d'abonnement
             cboTypeAbonnement.DataSource = monDataContext.TypesAbonnement.ToList();
             cboTypeAbonnement.DisplayMember = "Description";

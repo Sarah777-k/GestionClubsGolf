@@ -29,541 +29,551 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+
+            System.Drawing.Color couleurFond = System.Drawing.Color.FromArgb(244, 247, 250);
+            System.Drawing.Color couleurMarine = System.Drawing.Color.FromArgb(24, 42, 58);
+            System.Drawing.Color couleurVertGolf = System.Drawing.Color.FromArgb(31, 111, 67);
+            System.Drawing.Color couleurTexte = System.Drawing.Color.FromArgb(40, 52, 64);
+            System.Drawing.Color couleurBordure = System.Drawing.Color.FromArgb(190, 200, 210);
+            System.Drawing.Color couleurChamp = System.Drawing.Color.FromArgb(248, 250, 252);
+
+            // Instanciation de tous les contrôles en premier
+            this.pnlEntete = new System.Windows.Forms.Panel();
+            this.pnlAccent = new System.Windows.Forms.Panel();
+            this.lblTitre = new System.Windows.Forms.Label();
+            this.pnlBas = new System.Windows.Forms.Panel();
+            this.btnAnnuler = new System.Windows.Forms.Button();
+            this.btnEnregistrer = new System.Windows.Forms.Button();
+            this.pnlContenu = new System.Windows.Forms.Panel();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.lblNom = new System.Windows.Forms.Label();
+            this.tbNom = new System.Windows.Forms.TextBox();
+            this.lblPrenom = new System.Windows.Forms.Label();
+            this.tbPrenom = new System.Windows.Forms.TextBox();
             this.lblAge = new System.Windows.Forms.Label();
-            this.lblCellulaire = new System.Windows.Forms.Label();
-            this.lblCourriel = new System.Windows.Forms.Label();
-            this.tbCourriel = new System.Windows.Forms.TextBox();
-            this.lblProvince = new System.Windows.Forms.Label();
-            this.lblMotDePasse = new System.Windows.Forms.Label();
-            this.tbMotDePasse = new System.Windows.Forms.TextBox();
+            this.nudAge = new System.Windows.Forms.NumericUpDown();
+            this.lblSexe = new System.Windows.Forms.Label();
+            this.cmbSexe = new System.Windows.Forms.ComboBox();
             this.lblNoCivique = new System.Windows.Forms.Label();
             this.tbNoCivique = new System.Windows.Forms.TextBox();
-            this.lblNom = new System.Windows.Forms.Label();
-            this.tbPrenom = new System.Windows.Forms.TextBox();
-            this.lblPrenom = new System.Windows.Forms.Label();
-            this.tbNom = new System.Windows.Forms.TextBox();
-            this.lblCodePostal = new System.Windows.Forms.Label();
-            this.lblRemarque = new System.Windows.Forms.Label();
-            this.tbRemarque = new System.Windows.Forms.TextBox();
             this.lblRue = new System.Windows.Forms.Label();
             this.tbRue = new System.Windows.Forms.TextBox();
-            this.lblSalaireHoraire = new System.Windows.Forms.Label();
-            this.lblTelephone = new System.Windows.Forms.Label();
-            this.lblTypeEmploye = new System.Windows.Forms.Label();
             this.lblVille = new System.Windows.Forms.Label();
             this.tbVille = new System.Windows.Forms.TextBox();
+            this.lblProvince = new System.Windows.Forms.Label();
             this.cmbProvinces = new System.Windows.Forms.ComboBox();
-            this.cmbSexe = new System.Windows.Forms.ComboBox();
-            this.lblSexe = new System.Windows.Forms.Label();
-            this.cmbTypesEmploye = new System.Windows.Forms.ComboBox();
-            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
-            this.nudAge = new System.Windows.Forms.NumericUpDown();
-            this.nudSalaire = new System.Windows.Forms.NumericUpDown();
-            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.lblCodePostal = new System.Windows.Forms.Label();
             this.tbCodePostal = new System.Windows.Forms.MaskedTextBox();
-            this.tbCellulaire = new System.Windows.Forms.MaskedTextBox();
+            this.lblCourriel = new System.Windows.Forms.Label();
+            this.tbCourriel = new System.Windows.Forms.TextBox();
+            this.lblTelephone = new System.Windows.Forms.Label();
             this.tbTelephone = new System.Windows.Forms.MaskedTextBox();
+            this.lblCellulaire = new System.Windows.Forms.Label();
+            this.tbCellulaire = new System.Windows.Forms.MaskedTextBox();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.lblTitre = new System.Windows.Forms.Label();
-            this.btnEnregistrer = new System.Windows.Forms.Button();
-            this.btnAnnuler = new System.Windows.Forms.Button();
+            this.lblTypeEmploye = new System.Windows.Forms.Label();
+            this.cmbTypesEmploye = new System.Windows.Forms.ComboBox();
+            this.lblSalaireHoraire = new System.Windows.Forms.Label();
+            this.nudSalaire = new System.Windows.Forms.NumericUpDown();
+            this.lblMotDePasse = new System.Windows.Forms.Label();
+            this.tbMotDePasse = new System.Windows.Forms.TextBox();
+            this.lblRemarque = new System.Windows.Forms.Label();
+            this.tbRemarque = new System.Windows.Forms.TextBox();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudAge)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudSalaire)).BeginInit();
+            this.pnlEntete.SuspendLayout();
+            this.pnlBas.SuspendLayout();
+            this.pnlContenu.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // lblAge
-            // 
-            this.lblAge.AutoSize = true;
-            this.lblAge.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAge.Location = new System.Drawing.Point(382, 29);
-            this.lblAge.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblAge.Name = "lblAge";
-            this.lblAge.Size = new System.Drawing.Size(31, 15);
-            this.lblAge.TabIndex = 4;
-            this.lblAge.Text = "Âge:";
-            // 
-            // lblCellulaire
-            // 
-            this.lblCellulaire.AutoSize = true;
-            this.lblCellulaire.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCellulaire.Location = new System.Drawing.Point(521, 156);
-            this.lblCellulaire.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblCellulaire.Name = "lblCellulaire";
-            this.lblCellulaire.Size = new System.Drawing.Size(59, 15);
-            this.lblCellulaire.TabIndex = 22;
-            this.lblCellulaire.Text = "Cellulaire:";
-            // 
-            // lblCourriel
-            // 
-            this.lblCourriel.AutoSize = true;
-            this.lblCourriel.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCourriel.Location = new System.Drawing.Point(19, 156);
-            this.lblCourriel.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblCourriel.Name = "lblCourriel";
-            this.lblCourriel.Size = new System.Drawing.Size(52, 15);
-            this.lblCourriel.TabIndex = 18;
-            this.lblCourriel.Text = "Courriel:";
-            // 
-            // tbCourriel
-            // 
-            this.tbCourriel.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbCourriel.Location = new System.Drawing.Point(18, 174);
-            this.tbCourriel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbCourriel.Name = "tbCourriel";
-            this.tbCourriel.Size = new System.Drawing.Size(271, 23);
-            this.tbCourriel.TabIndex = 19;
-            this.tbCourriel.Validating += new System.ComponentModel.CancelEventHandler(this.tbCourriel_Validating);
-            // 
-            // lblProvince
-            // 
-            this.lblProvince.AutoSize = true;
-            this.lblProvince.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblProvince.Location = new System.Drawing.Point(521, 93);
-            this.lblProvince.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblProvince.Name = "lblProvince";
-            this.lblProvince.Size = new System.Drawing.Size(56, 15);
-            this.lblProvince.TabIndex = 14;
-            this.lblProvince.Text = "Province:";
-            // 
-            // lblMotDePasse
-            // 
-            this.lblMotDePasse.AutoSize = true;
-            this.lblMotDePasse.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMotDePasse.Location = new System.Drawing.Point(16, 80);
-            this.lblMotDePasse.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblMotDePasse.Name = "lblMotDePasse";
-            this.lblMotDePasse.Size = new System.Drawing.Size(80, 15);
-            this.lblMotDePasse.TabIndex = 4;
-            this.lblMotDePasse.Text = "Mot de passe:";
-            // 
-            // tbMotDePasse
-            // 
-            this.tbMotDePasse.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbMotDePasse.Location = new System.Drawing.Point(20, 98);
-            this.tbMotDePasse.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbMotDePasse.Name = "tbMotDePasse";
-            this.tbMotDePasse.Size = new System.Drawing.Size(162, 23);
-            this.tbMotDePasse.TabIndex = 5;
-            this.tbMotDePasse.Validating += new System.ComponentModel.CancelEventHandler(this.tbMotDePasse_Validating);
-            // 
-            // lblNoCivique
-            // 
-            this.lblNoCivique.AutoSize = true;
-            this.lblNoCivique.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNoCivique.Location = new System.Drawing.Point(19, 93);
-            this.lblNoCivique.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblNoCivique.Name = "lblNoCivique";
-            this.lblNoCivique.Size = new System.Drawing.Size(95, 15);
-            this.lblNoCivique.TabIndex = 8;
-            this.lblNoCivique.Text = "Numéro civique:";
-            // 
-            // tbNoCivique
-            // 
-            this.tbNoCivique.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbNoCivique.Location = new System.Drawing.Point(18, 111);
-            this.tbNoCivique.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbNoCivique.Name = "tbNoCivique";
-            this.tbNoCivique.Size = new System.Drawing.Size(116, 23);
-            this.tbNoCivique.TabIndex = 9;
-            this.tbNoCivique.Validating += new System.ComponentModel.CancelEventHandler(this.tbNoCivique_Validating);
-            // 
-            // lblNom
-            // 
-            this.lblNom.AutoSize = true;
-            this.lblNom.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNom.Location = new System.Drawing.Point(16, 29);
-            this.lblNom.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblNom.Name = "lblNom";
-            this.lblNom.Size = new System.Drawing.Size(37, 15);
-            this.lblNom.TabIndex = 0;
-            this.lblNom.Text = "Nom:";
-            // 
-            // tbPrenom
-            // 
-            this.tbPrenom.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbPrenom.Location = new System.Drawing.Point(155, 46);
-            this.tbPrenom.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbPrenom.Name = "tbPrenom";
-            this.tbPrenom.Size = new System.Drawing.Size(153, 23);
-            this.tbPrenom.TabIndex = 3;
-            this.tbPrenom.Validating += new System.ComponentModel.CancelEventHandler(this.tbPrenom_Validating);
-            // 
-            // lblPrenom
-            // 
-            this.lblPrenom.AutoSize = true;
-            this.lblPrenom.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPrenom.Location = new System.Drawing.Point(152, 29);
-            this.lblPrenom.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblPrenom.Name = "lblPrenom";
-            this.lblPrenom.Size = new System.Drawing.Size(52, 15);
-            this.lblPrenom.TabIndex = 2;
-            this.lblPrenom.Text = "Prénom:";
-            // 
-            // tbNom
-            // 
-            this.tbNom.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbNom.Location = new System.Drawing.Point(18, 47);
-            this.tbNom.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbNom.Name = "tbNom";
-            this.tbNom.Size = new System.Drawing.Size(116, 23);
-            this.tbNom.TabIndex = 1;
-            this.tbNom.Validating += new System.ComponentModel.CancelEventHandler(this.tbNom_Validating);
-            // 
-            // lblCodePostal
-            // 
-            this.lblCodePostal.AutoSize = true;
-            this.lblCodePostal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCodePostal.Location = new System.Drawing.Point(663, 94);
-            this.lblCodePostal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblCodePostal.Name = "lblCodePostal";
-            this.lblCodePostal.Size = new System.Drawing.Size(73, 15);
-            this.lblCodePostal.TabIndex = 16;
-            this.lblCodePostal.Text = "Code postal:";
-            // 
-            // lblRemarque
-            // 
-            this.lblRemarque.AutoSize = true;
-            this.lblRemarque.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRemarque.Location = new System.Drawing.Point(19, 135);
-            this.lblRemarque.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblRemarque.Name = "lblRemarque";
-            this.lblRemarque.Size = new System.Drawing.Size(64, 15);
-            this.lblRemarque.TabIndex = 6;
-            this.lblRemarque.Text = "Remarque:";
-            // 
-            // tbRemarque
-            // 
-            this.tbRemarque.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbRemarque.Location = new System.Drawing.Point(22, 153);
-            this.tbRemarque.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbRemarque.Name = "tbRemarque";
-            this.tbRemarque.Size = new System.Drawing.Size(431, 23);
-            this.tbRemarque.TabIndex = 7;
-            // 
-            // lblRue
-            // 
-            this.lblRue.AutoSize = true;
-            this.lblRue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRue.Location = new System.Drawing.Point(152, 93);
-            this.lblRue.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblRue.Name = "lblRue";
-            this.lblRue.Size = new System.Drawing.Size(30, 15);
-            this.lblRue.TabIndex = 10;
-            this.lblRue.Text = "Rue:";
-            // 
-            // tbRue
-            // 
-            this.tbRue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbRue.Location = new System.Drawing.Point(155, 112);
-            this.tbRue.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbRue.Name = "tbRue";
-            this.tbRue.Size = new System.Drawing.Size(200, 23);
-            this.tbRue.TabIndex = 11;
-            this.tbRue.Validating += new System.ComponentModel.CancelEventHandler(this.tbRue_Validating);
-            // 
-            // lblSalaireHoraire
-            // 
-            this.lblSalaireHoraire.AutoSize = true;
-            this.lblSalaireHoraire.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSalaireHoraire.Location = new System.Drawing.Point(189, 19);
-            this.lblSalaireHoraire.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblSalaireHoraire.Name = "lblSalaireHoraire";
-            this.lblSalaireHoraire.Size = new System.Drawing.Size(84, 15);
-            this.lblSalaireHoraire.TabIndex = 2;
-            this.lblSalaireHoraire.Text = "Salaire horaire:";
-            // 
-            // lblTelephone
-            // 
-            this.lblTelephone.AutoSize = true;
-            this.lblTelephone.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTelephone.Location = new System.Drawing.Point(382, 156);
-            this.lblTelephone.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblTelephone.Name = "lblTelephone";
-            this.lblTelephone.Size = new System.Drawing.Size(64, 15);
-            this.lblTelephone.TabIndex = 20;
-            this.lblTelephone.Text = "Téléphone:";
-            // 
-            // lblTypeEmploye
-            // 
-            this.lblTypeEmploye.AutoSize = true;
-            this.lblTypeEmploye.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTypeEmploye.Location = new System.Drawing.Point(19, 18);
-            this.lblTypeEmploye.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblTypeEmploye.Name = "lblTypeEmploye";
-            this.lblTypeEmploye.Size = new System.Drawing.Size(93, 15);
-            this.lblTypeEmploye.TabIndex = 0;
-            this.lblTypeEmploye.Text = "Type d\'employé:";
-            // 
-            // lblVille
-            // 
-            this.lblVille.AutoSize = true;
-            this.lblVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVille.Location = new System.Drawing.Point(382, 93);
-            this.lblVille.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblVille.Name = "lblVille";
-            this.lblVille.Size = new System.Drawing.Size(32, 15);
-            this.lblVille.TabIndex = 12;
-            this.lblVille.Text = "Ville:";
-            // 
-            // tbVille
-            // 
-            this.tbVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbVille.Location = new System.Drawing.Point(385, 112);
-            this.tbVille.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.tbVille.Name = "tbVille";
-            this.tbVille.Size = new System.Drawing.Size(124, 23);
-            this.tbVille.TabIndex = 13;
-            this.tbVille.Validating += new System.ComponentModel.CancelEventHandler(this.tbVille_Validating);
-            // 
-            // cmbProvinces
-            // 
-            this.cmbProvinces.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbProvinces.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbProvinces.FormattingEnabled = true;
-            this.cmbProvinces.Location = new System.Drawing.Point(522, 112);
-            this.cmbProvinces.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.cmbProvinces.Name = "cmbProvinces";
-            this.cmbProvinces.Size = new System.Drawing.Size(125, 23);
-            this.cmbProvinces.TabIndex = 15;
-            // 
-            // cmbSexe
-            // 
-            this.cmbSexe.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbSexe.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbSexe.FormattingEnabled = true;
-            this.cmbSexe.Items.AddRange(new object[] {
-            "H",
-            "F"});
-            this.cmbSexe.Location = new System.Drawing.Point(492, 47);
-            this.cmbSexe.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.cmbSexe.Name = "cmbSexe";
-            this.cmbSexe.Size = new System.Drawing.Size(75, 23);
-            this.cmbSexe.TabIndex = 7;
-            this.cmbSexe.Validating += new System.ComponentModel.CancelEventHandler(this.cmbSexe_Validating);
-            // 
-            // lblSexe
-            // 
-            this.lblSexe.AutoSize = true;
-            this.lblSexe.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSexe.Location = new System.Drawing.Point(496, 29);
-            this.lblSexe.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.lblSexe.Name = "lblSexe";
-            this.lblSexe.Size = new System.Drawing.Size(34, 15);
-            this.lblSexe.TabIndex = 6;
-            this.lblSexe.Text = "Sexe:";
-            // 
-            // cmbTypesEmploye
-            // 
-            this.cmbTypesEmploye.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbTypesEmploye.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cmbTypesEmploye.FormattingEnabled = true;
-            this.cmbTypesEmploye.Location = new System.Drawing.Point(20, 37);
-            this.cmbTypesEmploye.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.cmbTypesEmploye.Name = "cmbTypesEmploye";
-            this.cmbTypesEmploye.Size = new System.Drawing.Size(162, 23);
-            this.cmbTypesEmploye.TabIndex = 1;
-            // 
-            // errorProvider1
-            // 
-            this.errorProvider1.ContainerControl = this;
-            // 
-            // nudAge
-            // 
-            this.nudAge.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nudAge.Location = new System.Drawing.Point(384, 47);
-            this.nudAge.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.nudAge.Maximum = new decimal(new int[] {
-            65,
-            0,
-            0,
-            0});
-            this.nudAge.Minimum = new decimal(new int[] {
-            16,
-            0,
-            0,
-            0});
-            this.nudAge.Name = "nudAge";
-            this.nudAge.Size = new System.Drawing.Size(59, 23);
-            this.nudAge.TabIndex = 5;
-            this.nudAge.Value = new decimal(new int[] {
-            16,
-            0,
-            0,
-            0});
-            // 
-            // nudSalaire
-            // 
-            this.nudSalaire.DecimalPlaces = 2;
-            this.nudSalaire.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.nudSalaire.Location = new System.Drawing.Point(192, 37);
-            this.nudSalaire.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.nudSalaire.Maximum = new decimal(new int[] {
-            500,
-            0,
-            0,
-            0});
-            this.nudSalaire.Minimum = new decimal(new int[] {
-            17,
-            0,
-            0,
-            0});
-            this.nudSalaire.Name = "nudSalaire";
-            this.nudSalaire.Size = new System.Drawing.Size(140, 23);
-            this.nudSalaire.TabIndex = 3;
-            this.nudSalaire.Value = new decimal(new int[] {
-            17,
-            0,
-            0,
-            0});
-            // 
-            // groupBox1
-            // 
-            this.groupBox1.Controls.Add(this.tbCodePostal);
-            this.groupBox1.Controls.Add(this.tbCellulaire);
-            this.groupBox1.Controls.Add(this.tbTelephone);
-            this.groupBox1.Controls.Add(this.lblNom);
-            this.groupBox1.Controls.Add(this.tbPrenom);
-            this.groupBox1.Controls.Add(this.nudAge);
-            this.groupBox1.Controls.Add(this.lblNoCivique);
-            this.groupBox1.Controls.Add(this.cmbProvinces);
-            this.groupBox1.Controls.Add(this.cmbSexe);
-            this.groupBox1.Controls.Add(this.lblPrenom);
-            this.groupBox1.Controls.Add(this.tbNoCivique);
-            this.groupBox1.Controls.Add(this.lblSexe);
-            this.groupBox1.Controls.Add(this.tbNom);
-            this.groupBox1.Controls.Add(this.lblVille);
-            this.groupBox1.Controls.Add(this.tbVille);
-            this.groupBox1.Controls.Add(this.lblAge);
-            this.groupBox1.Controls.Add(this.lblCourriel);
-            this.groupBox1.Controls.Add(this.lblRue);
-            this.groupBox1.Controls.Add(this.tbRue);
-            this.groupBox1.Controls.Add(this.tbCourriel);
-            this.groupBox1.Controls.Add(this.lblProvince);
-            this.groupBox1.Controls.Add(this.lblCellulaire);
-            this.groupBox1.Controls.Add(this.lblTelephone);
-            this.groupBox1.Controls.Add(this.lblCodePostal);
-            this.groupBox1.Location = new System.Drawing.Point(13, 72);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.groupBox1.Size = new System.Drawing.Size(757, 235);
-            this.groupBox1.TabIndex = 1;
-            this.groupBox1.TabStop = false;
-            // 
-            // tbCodePostal
-            // 
-            this.tbCodePostal.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbCodePostal.Location = new System.Drawing.Point(666, 112);
-            this.tbCodePostal.Mask = ">L0L 0L0";
-            this.tbCodePostal.Name = "tbCodePostal";
-            this.tbCodePostal.Size = new System.Drawing.Size(77, 22);
-            this.tbCodePostal.TabIndex = 17;
-            this.tbCodePostal.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
-            this.tbCodePostal.Validating += new System.ComponentModel.CancelEventHandler(this.tbCodePostal_Validating);
-            // 
-            // tbCellulaire
-            // 
-            this.tbCellulaire.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbCellulaire.Location = new System.Drawing.Point(522, 174);
-            this.tbCellulaire.Mask = "(999) 000-0000";
-            this.tbCellulaire.Name = "tbCellulaire";
-            this.tbCellulaire.Size = new System.Drawing.Size(125, 22);
-            this.tbCellulaire.TabIndex = 23;
-            this.tbCellulaire.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
-            this.tbCellulaire.Validating += new System.ComponentModel.CancelEventHandler(this.tbCellulaire_Validating);
-            // 
-            // tbTelephone
-            // 
-            this.tbTelephone.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbTelephone.Location = new System.Drawing.Point(384, 175);
-            this.tbTelephone.Mask = "(000) 000-0000";
-            this.tbTelephone.Name = "tbTelephone";
-            this.tbTelephone.Size = new System.Drawing.Size(125, 22);
-            this.tbTelephone.TabIndex = 21;
-            this.tbTelephone.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
-            this.tbTelephone.Validating += new System.ComponentModel.CancelEventHandler(this.tbTelephone_Validating);
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.lblTypeEmploye);
-            this.groupBox2.Controls.Add(this.cmbTypesEmploye);
-            this.groupBox2.Controls.Add(this.nudSalaire);
-            this.groupBox2.Controls.Add(this.lblSalaireHoraire);
-            this.groupBox2.Controls.Add(this.lblRemarque);
-            this.groupBox2.Controls.Add(this.tbRemarque);
-            this.groupBox2.Controls.Add(this.lblMotDePasse);
-            this.groupBox2.Controls.Add(this.tbMotDePasse);
-            this.groupBox2.Location = new System.Drawing.Point(13, 328);
-            this.groupBox2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
-            this.groupBox2.Size = new System.Drawing.Size(757, 185);
-            this.groupBox2.TabIndex = 2;
-            this.groupBox2.TabStop = false;
+
+            // 
+            // pnlEntete
+            // 
+            this.pnlEntete.BackColor = couleurMarine;
+            this.pnlEntete.Controls.Add(this.lblTitre);
+            this.pnlEntete.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlEntete.Location = new System.Drawing.Point(0, 0);
+            this.pnlEntete.Name = "pnlEntete";
+            this.pnlEntete.Size = new System.Drawing.Size(780, 56);
+            this.pnlEntete.TabIndex = 0;
+
             // 
             // lblTitre
             // 
             this.lblTitre.AutoSize = true;
-            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(13, 19);
-            this.lblTitre.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
+            this.lblTitre.ForeColor = System.Drawing.Color.White;
+            this.lblTitre.Location = new System.Drawing.Point(24, 15);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(219, 21);
+            this.lblTitre.Size = new System.Drawing.Size(236, 23);
             this.lblTitre.TabIndex = 0;
-            this.lblTitre.Text = "Ajout d\'un nouvel employé";
+            this.lblTitre.Text = "Ajout d'un nouvel employé";
+
             // 
-            // btnEnregistrer
+            // pnlAccent
             // 
-            this.btnEnregistrer.Location = new System.Drawing.Point(525, 519);
-            this.btnEnregistrer.Name = "btnEnregistrer";
-            this.btnEnregistrer.Size = new System.Drawing.Size(95, 25);
-            this.btnEnregistrer.TabIndex = 3;
-            this.btnEnregistrer.Text = "Enregistrer";
-            this.btnEnregistrer.UseVisualStyleBackColor = true;
-            this.btnEnregistrer.Click += new System.EventHandler(this.btnEnregistrer_Click);
+            this.pnlAccent.BackColor = couleurVertGolf;
+            this.pnlAccent.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlAccent.Location = new System.Drawing.Point(0, 56);
+            this.pnlAccent.Name = "pnlAccent";
+            this.pnlAccent.Size = new System.Drawing.Size(780, 4);
+            this.pnlAccent.TabIndex = 1;
+
             // 
-            // btnAnnuler
+            // pnlBas
             // 
+            this.pnlBas.BackColor = System.Drawing.Color.White;
+            this.pnlBas.Controls.Add(this.btnAnnuler);
+            this.pnlBas.Controls.Add(this.btnEnregistrer);
+            this.pnlBas.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.pnlBas.Location = new System.Drawing.Point(0, 542);
+            this.pnlBas.Name = "pnlBas";
+            this.pnlBas.Size = new System.Drawing.Size(780, 58);
+            this.pnlBas.TabIndex = 2;
+
+            this.btnAnnuler.BackColor = couleurChamp;
             this.btnAnnuler.CausesValidation = false;
-            this.btnAnnuler.Location = new System.Drawing.Point(650, 519);
+            this.btnAnnuler.FlatAppearance.BorderColor = couleurBordure;
+            this.btnAnnuler.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAnnuler.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.btnAnnuler.ForeColor = couleurTexte;
+            this.btnAnnuler.Location = new System.Drawing.Point(510, 11);
             this.btnAnnuler.Name = "btnAnnuler";
-            this.btnAnnuler.Size = new System.Drawing.Size(95, 25);
-            this.btnAnnuler.TabIndex = 4;
+            this.btnAnnuler.Size = new System.Drawing.Size(116, 36);
+            this.btnAnnuler.TabIndex = 0;
             this.btnAnnuler.Text = "Annuler";
-            this.btnAnnuler.UseVisualStyleBackColor = true;
+            this.btnAnnuler.UseVisualStyleBackColor = false;
             this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
+
+            this.btnEnregistrer.BackColor = couleurVertGolf;
+            this.btnEnregistrer.FlatAppearance.BorderSize = 0;
+            this.btnEnregistrer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEnregistrer.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.btnEnregistrer.ForeColor = System.Drawing.Color.White;
+            this.btnEnregistrer.Location = new System.Drawing.Point(636, 11);
+            this.btnEnregistrer.Name = "btnEnregistrer";
+            this.btnEnregistrer.Size = new System.Drawing.Size(120, 36);
+            this.btnEnregistrer.TabIndex = 1;
+            this.btnEnregistrer.Text = "Enregistrer";
+            this.btnEnregistrer.UseVisualStyleBackColor = false;
+            this.btnEnregistrer.Click += new System.EventHandler(this.btnEnregistrer_Click);
+
+            // 
+            // pnlContenu
+            // 
+            this.pnlContenu.BackColor = couleurFond;
+            this.pnlContenu.Controls.Add(this.groupBox2);
+            this.pnlContenu.Controls.Add(this.groupBox1);
+            this.pnlContenu.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContenu.Location = new System.Drawing.Point(0, 60);
+            this.pnlContenu.Name = "pnlContenu";
+            this.pnlContenu.Size = new System.Drawing.Size(780, 482);
+            this.pnlContenu.TabIndex = 3;
+
+            // 
+            // groupBox1
+            // 
+            this.groupBox1.BackColor = System.Drawing.Color.White;
+            this.groupBox1.Controls.Add(this.lblNom);
+            this.groupBox1.Controls.Add(this.tbNom);
+            this.groupBox1.Controls.Add(this.lblPrenom);
+            this.groupBox1.Controls.Add(this.tbPrenom);
+            this.groupBox1.Controls.Add(this.lblAge);
+            this.groupBox1.Controls.Add(this.nudAge);
+            this.groupBox1.Controls.Add(this.lblSexe);
+            this.groupBox1.Controls.Add(this.cmbSexe);
+            this.groupBox1.Controls.Add(this.lblNoCivique);
+            this.groupBox1.Controls.Add(this.tbNoCivique);
+            this.groupBox1.Controls.Add(this.lblRue);
+            this.groupBox1.Controls.Add(this.tbRue);
+            this.groupBox1.Controls.Add(this.lblVille);
+            this.groupBox1.Controls.Add(this.tbVille);
+            this.groupBox1.Controls.Add(this.lblProvince);
+            this.groupBox1.Controls.Add(this.cmbProvinces);
+            this.groupBox1.Controls.Add(this.lblCodePostal);
+            this.groupBox1.Controls.Add(this.tbCodePostal);
+            this.groupBox1.Controls.Add(this.lblCourriel);
+            this.groupBox1.Controls.Add(this.tbCourriel);
+            this.groupBox1.Controls.Add(this.lblTelephone);
+            this.groupBox1.Controls.Add(this.tbTelephone);
+            this.groupBox1.Controls.Add(this.lblCellulaire);
+            this.groupBox1.Controls.Add(this.tbCellulaire);
+            this.groupBox1.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.groupBox1.ForeColor = couleurMarine;
+            this.groupBox1.Location = new System.Drawing.Point(24, 14);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(732, 244);
+            this.groupBox1.TabIndex = 0;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "Informations personnelles et coordonnées";
+
+            this.lblNom.AutoSize = true;
+            this.lblNom.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNom.ForeColor = couleurTexte;
+            this.lblNom.Location = new System.Drawing.Point(18, 28);
+            this.lblNom.Name = "lblNom";
+            this.lblNom.Size = new System.Drawing.Size(37, 13);
+            this.lblNom.TabIndex = 0;
+            this.lblNom.Text = "Nom:";
+
+            this.tbNom.BackColor = couleurChamp;
+            this.tbNom.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbNom.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbNom.Location = new System.Drawing.Point(18, 46);
+            this.tbNom.Name = "tbNom";
+            this.tbNom.Size = new System.Drawing.Size(170, 23);
+            this.tbNom.TabIndex = 1;
+            this.tbNom.Validating += new System.ComponentModel.CancelEventHandler(this.tbNom_Validating);
+
+            this.lblPrenom.AutoSize = true;
+            this.lblPrenom.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblPrenom.ForeColor = couleurTexte;
+            this.lblPrenom.Location = new System.Drawing.Point(204, 28);
+            this.lblPrenom.Name = "lblPrenom";
+            this.lblPrenom.Size = new System.Drawing.Size(51, 13);
+            this.lblPrenom.TabIndex = 2;
+            this.lblPrenom.Text = "Prénom:";
+
+            this.tbPrenom.BackColor = couleurChamp;
+            this.tbPrenom.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbPrenom.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbPrenom.Location = new System.Drawing.Point(204, 46);
+            this.tbPrenom.Name = "tbPrenom";
+            this.tbPrenom.Size = new System.Drawing.Size(190, 23);
+            this.tbPrenom.TabIndex = 3;
+            this.tbPrenom.Validating += new System.ComponentModel.CancelEventHandler(this.tbPrenom_Validating);
+
+            this.lblAge.AutoSize = true;
+            this.lblAge.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblAge.ForeColor = couleurTexte;
+            this.lblAge.Location = new System.Drawing.Point(410, 28);
+            this.lblAge.Name = "lblAge";
+            this.lblAge.Size = new System.Drawing.Size(31, 13);
+            this.lblAge.TabIndex = 4;
+            this.lblAge.Text = "Âge:";
+
+            this.nudAge.BackColor = couleurChamp;
+            this.nudAge.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.nudAge.Location = new System.Drawing.Point(410, 46);
+            this.nudAge.Maximum = new decimal(new int[] { 65, 0, 0, 0 });
+            this.nudAge.Minimum = new decimal(new int[] { 16, 0, 0, 0 });
+            this.nudAge.Name = "nudAge";
+            this.nudAge.Size = new System.Drawing.Size(110, 23);
+            this.nudAge.TabIndex = 5;
+            this.nudAge.Value = new decimal(new int[] { 16, 0, 0, 0 });
+
+            this.lblSexe.AutoSize = true;
+            this.lblSexe.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblSexe.ForeColor = couleurTexte;
+            this.lblSexe.Location = new System.Drawing.Point(536, 28);
+            this.lblSexe.Name = "lblSexe";
+            this.lblSexe.Size = new System.Drawing.Size(33, 13);
+            this.lblSexe.TabIndex = 6;
+            this.lblSexe.Text = "Sexe:";
+
+            this.cmbSexe.BackColor = couleurChamp;
+            this.cmbSexe.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbSexe.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.cmbSexe.FormattingEnabled = true;
+            this.cmbSexe.Items.AddRange(new object[] { "H", "F" });
+            this.cmbSexe.Location = new System.Drawing.Point(536, 46);
+            this.cmbSexe.Name = "cmbSexe";
+            this.cmbSexe.Size = new System.Drawing.Size(178, 23);
+            this.cmbSexe.TabIndex = 7;
+            this.cmbSexe.Validating += new System.ComponentModel.CancelEventHandler(this.cmbSexe_Validating);
+
+            this.lblNoCivique.AutoSize = true;
+            this.lblNoCivique.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblNoCivique.ForeColor = couleurTexte;
+            this.lblNoCivique.Location = new System.Drawing.Point(18, 82);
+            this.lblNoCivique.Name = "lblNoCivique";
+            this.lblNoCivique.Size = new System.Drawing.Size(92, 13);
+            this.lblNoCivique.TabIndex = 8;
+            this.lblNoCivique.Text = "Numéro civique:";
+
+            this.tbNoCivique.BackColor = couleurChamp;
+            this.tbNoCivique.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbNoCivique.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbNoCivique.Location = new System.Drawing.Point(18, 100);
+            this.tbNoCivique.Name = "tbNoCivique";
+            this.tbNoCivique.Size = new System.Drawing.Size(110, 23);
+            this.tbNoCivique.TabIndex = 9;
+            this.tbNoCivique.Validating += new System.ComponentModel.CancelEventHandler(this.tbNoCivique_Validating);
+
+            this.lblRue.AutoSize = true;
+            this.lblRue.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblRue.ForeColor = couleurTexte;
+            this.lblRue.Location = new System.Drawing.Point(140, 82);
+            this.lblRue.Name = "lblRue";
+            this.lblRue.Size = new System.Drawing.Size(29, 13);
+            this.lblRue.TabIndex = 10;
+            this.lblRue.Text = "Rue:";
+
+            this.tbRue.BackColor = couleurChamp;
+            this.tbRue.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbRue.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbRue.Location = new System.Drawing.Point(140, 100);
+            this.tbRue.Name = "tbRue";
+            this.tbRue.Size = new System.Drawing.Size(210, 23);
+            this.tbRue.TabIndex = 11;
+            this.tbRue.Validating += new System.ComponentModel.CancelEventHandler(this.tbRue_Validating);
+
+            this.lblVille.AutoSize = true;
+            this.lblVille.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblVille.ForeColor = couleurTexte;
+            this.lblVille.Location = new System.Drawing.Point(362, 82);
+            this.lblVille.Name = "lblVille";
+            this.lblVille.Size = new System.Drawing.Size(31, 13);
+            this.lblVille.TabIndex = 12;
+            this.lblVille.Text = "Ville:";
+
+            this.tbVille.BackColor = couleurChamp;
+            this.tbVille.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbVille.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbVille.Location = new System.Drawing.Point(362, 100);
+            this.tbVille.Name = "tbVille";
+            this.tbVille.Size = new System.Drawing.Size(122, 23);
+            this.tbVille.TabIndex = 13;
+            this.tbVille.Validating += new System.ComponentModel.CancelEventHandler(this.tbVille_Validating);
+
+            this.lblProvince.AutoSize = true;
+            this.lblProvince.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblProvince.ForeColor = couleurTexte;
+            this.lblProvince.Location = new System.Drawing.Point(496, 82);
+            this.lblProvince.Name = "lblProvince";
+            this.lblProvince.Size = new System.Drawing.Size(54, 13);
+            this.lblProvince.TabIndex = 14;
+            this.lblProvince.Text = "Province:";
+
+            this.cmbProvinces.BackColor = couleurChamp;
+            this.cmbProvinces.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbProvinces.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.cmbProvinces.FormattingEnabled = true;
+            this.cmbProvinces.Location = new System.Drawing.Point(496, 100);
+            this.cmbProvinces.Name = "cmbProvinces";
+            this.cmbProvinces.Size = new System.Drawing.Size(110, 23);
+            this.cmbProvinces.TabIndex = 15;
+
+            this.lblCodePostal.AutoSize = true;
+            this.lblCodePostal.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblCodePostal.ForeColor = couleurTexte;
+            this.lblCodePostal.Location = new System.Drawing.Point(618, 82);
+            this.lblCodePostal.Name = "lblCodePostal";
+            this.lblCodePostal.Size = new System.Drawing.Size(70, 13);
+            this.lblCodePostal.TabIndex = 16;
+            this.lblCodePostal.Text = "Code postal:";
+
+            this.tbCodePostal.BackColor = couleurChamp;
+            this.tbCodePostal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbCodePostal.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbCodePostal.Location = new System.Drawing.Point(618, 100);
+            this.tbCodePostal.Mask = ">L0L 0L0";
+            this.tbCodePostal.Name = "tbCodePostal";
+            this.tbCodePostal.Size = new System.Drawing.Size(96, 23);
+            this.tbCodePostal.TabIndex = 17;
+            this.tbCodePostal.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.tbCodePostal.Validating += new System.ComponentModel.CancelEventHandler(this.tbCodePostal_Validating);
+
+            this.lblCourriel.AutoSize = true;
+            this.lblCourriel.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblCourriel.ForeColor = couleurTexte;
+            this.lblCourriel.Location = new System.Drawing.Point(18, 136);
+            this.lblCourriel.Name = "lblCourriel";
+            this.lblCourriel.Size = new System.Drawing.Size(50, 13);
+            this.lblCourriel.TabIndex = 18;
+            this.lblCourriel.Text = "Courriel:";
+
+            this.tbCourriel.BackColor = couleurChamp;
+            this.tbCourriel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbCourriel.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbCourriel.Location = new System.Drawing.Point(18, 154);
+            this.tbCourriel.Name = "tbCourriel";
+            this.tbCourriel.Size = new System.Drawing.Size(332, 23);
+            this.tbCourriel.TabIndex = 19;
+            this.tbCourriel.Validating += new System.ComponentModel.CancelEventHandler(this.tbCourriel_Validating);
+
+            this.lblTelephone.AutoSize = true;
+            this.lblTelephone.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblTelephone.ForeColor = couleurTexte;
+            this.lblTelephone.Location = new System.Drawing.Point(362, 136);
+            this.lblTelephone.Name = "lblTelephone";
+            this.lblTelephone.Size = new System.Drawing.Size(62, 13);
+            this.lblTelephone.TabIndex = 20;
+            this.lblTelephone.Text = "Téléphone:";
+
+            this.tbTelephone.BackColor = couleurChamp;
+            this.tbTelephone.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbTelephone.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbTelephone.Location = new System.Drawing.Point(362, 154);
+            this.tbTelephone.Mask = "(000) 000-0000";
+            this.tbTelephone.Name = "tbTelephone";
+            this.tbTelephone.Size = new System.Drawing.Size(166, 23);
+            this.tbTelephone.TabIndex = 21;
+            this.tbTelephone.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.tbTelephone.Validating += new System.ComponentModel.CancelEventHandler(this.tbTelephone_Validating);
+
+            this.lblCellulaire.AutoSize = true;
+            this.lblCellulaire.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblCellulaire.ForeColor = couleurTexte;
+            this.lblCellulaire.Location = new System.Drawing.Point(540, 136);
+            this.lblCellulaire.Name = "lblCellulaire";
+            this.lblCellulaire.Size = new System.Drawing.Size(56, 13);
+            this.lblCellulaire.TabIndex = 22;
+            this.lblCellulaire.Text = "Cellulaire:";
+
+            this.tbCellulaire.BackColor = couleurChamp;
+            this.tbCellulaire.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbCellulaire.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbCellulaire.Location = new System.Drawing.Point(540, 154);
+            this.tbCellulaire.Mask = "(999) 000-0000";
+            this.tbCellulaire.Name = "tbCellulaire";
+            this.tbCellulaire.Size = new System.Drawing.Size(174, 23);
+            this.tbCellulaire.TabIndex = 23;
+            this.tbCellulaire.TextMaskFormat = System.Windows.Forms.MaskFormat.ExcludePromptAndLiterals;
+            this.tbCellulaire.Validating += new System.ComponentModel.CancelEventHandler(this.tbCellulaire_Validating);
+
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.BackColor = System.Drawing.Color.White;
+            this.groupBox2.Controls.Add(this.lblTypeEmploye);
+            this.groupBox2.Controls.Add(this.cmbTypesEmploye);
+            this.groupBox2.Controls.Add(this.lblSalaireHoraire);
+            this.groupBox2.Controls.Add(this.nudSalaire);
+            this.groupBox2.Controls.Add(this.lblMotDePasse);
+            this.groupBox2.Controls.Add(this.tbMotDePasse);
+            this.groupBox2.Controls.Add(this.lblRemarque);
+            this.groupBox2.Controls.Add(this.tbRemarque);
+            this.groupBox2.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.groupBox2.ForeColor = couleurMarine;
+            this.groupBox2.Location = new System.Drawing.Point(24, 270);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(732, 198);
+            this.groupBox2.TabIndex = 1;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Informations d'emploi et accès";
+
+            this.lblTypeEmploye.AutoSize = true;
+            this.lblTypeEmploye.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblTypeEmploye.ForeColor = couleurTexte;
+            this.lblTypeEmploye.Location = new System.Drawing.Point(18, 28);
+            this.lblTypeEmploye.Name = "lblTypeEmploye";
+            this.lblTypeEmploye.Size = new System.Drawing.Size(89, 13);
+            this.lblTypeEmploye.TabIndex = 0;
+            this.lblTypeEmploye.Text = "Type d'employé:";
+
+            this.cmbTypesEmploye.BackColor = couleurChamp;
+            this.cmbTypesEmploye.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbTypesEmploye.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.cmbTypesEmploye.FormattingEnabled = true;
+            this.cmbTypesEmploye.Location = new System.Drawing.Point(18, 46);
+            this.cmbTypesEmploye.Name = "cmbTypesEmploye";
+            this.cmbTypesEmploye.Size = new System.Drawing.Size(210, 23);
+            this.cmbTypesEmploye.TabIndex = 1;
+
+            this.lblSalaireHoraire.AutoSize = true;
+            this.lblSalaireHoraire.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblSalaireHoraire.ForeColor = couleurTexte;
+            this.lblSalaireHoraire.Location = new System.Drawing.Point(244, 28);
+            this.lblSalaireHoraire.Name = "lblSalaireHoraire";
+            this.lblSalaireHoraire.Size = new System.Drawing.Size(81, 13);
+            this.lblSalaireHoraire.TabIndex = 2;
+            this.lblSalaireHoraire.Text = "Salaire horaire:";
+
+            this.nudSalaire.BackColor = couleurChamp;
+            this.nudSalaire.DecimalPlaces = 2;
+            this.nudSalaire.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.nudSalaire.Location = new System.Drawing.Point(244, 46);
+            this.nudSalaire.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
+            this.nudSalaire.Minimum = new decimal(new int[] { 17, 0, 0, 0 });
+            this.nudSalaire.Name = "nudSalaire";
+            this.nudSalaire.Size = new System.Drawing.Size(160, 23);
+            this.nudSalaire.TabIndex = 3;
+            this.nudSalaire.Value = new decimal(new int[] { 17, 0, 0, 0 });
+
+            this.lblMotDePasse.AutoSize = true;
+            this.lblMotDePasse.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblMotDePasse.ForeColor = couleurTexte;
+            this.lblMotDePasse.Location = new System.Drawing.Point(420, 28);
+            this.lblMotDePasse.Name = "lblMotDePasse";
+            this.lblMotDePasse.Size = new System.Drawing.Size(77, 13);
+            this.lblMotDePasse.TabIndex = 4;
+            this.lblMotDePasse.Text = "Mot de passe:";
+
+            this.tbMotDePasse.BackColor = couleurChamp;
+            this.tbMotDePasse.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbMotDePasse.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbMotDePasse.Location = new System.Drawing.Point(420, 46);
+            this.tbMotDePasse.Name = "tbMotDePasse";
+            this.tbMotDePasse.Size = new System.Drawing.Size(294, 23);
+            this.tbMotDePasse.TabIndex = 5;
+            this.tbMotDePasse.Validating += new System.ComponentModel.CancelEventHandler(this.tbMotDePasse_Validating);
+
+            this.lblRemarque.AutoSize = true;
+            this.lblRemarque.Font = new System.Drawing.Font("Segoe UI", 8.5F);
+            this.lblRemarque.ForeColor = couleurTexte;
+            this.lblRemarque.Location = new System.Drawing.Point(18, 86);
+            this.lblRemarque.Name = "lblRemarque";
+            this.lblRemarque.Size = new System.Drawing.Size(61, 13);
+            this.lblRemarque.TabIndex = 6;
+            this.lblRemarque.Text = "Remarque:";
+
+            this.tbRemarque.BackColor = couleurChamp;
+            this.tbRemarque.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tbRemarque.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbRemarque.Location = new System.Drawing.Point(18, 104);
+            this.tbRemarque.Name = "tbRemarque";
+            this.tbRemarque.Size = new System.Drawing.Size(696, 23);
+            this.tbRemarque.TabIndex = 7;
+
+            // 
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
+
             // 
             // frmAjoutEmploye
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(778, 553);
-            this.Controls.Add(this.btnAnnuler);
-            this.Controls.Add(this.btnEnregistrer);
-            this.Controls.Add(this.lblTitre);
-            this.Controls.Add(this.groupBox2);
-            this.Controls.Add(this.groupBox1);
-            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.BackColor = couleurFond;
+            this.ClientSize = new System.Drawing.Size(780, 600);
+            this.Controls.Add(this.pnlContenu);
+            this.Controls.Add(this.pnlBas);
+            this.Controls.Add(this.pnlAccent);
+            this.Controls.Add(this.pnlEntete);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "frmAjoutEmploye";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Ajouter un employé";
             this.Load += new System.EventHandler(this.frmAjoutEmploye_Load);
+
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudAge)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudSalaire)).EndInit();
+            this.pnlEntete.ResumeLayout(false);
+            this.pnlEntete.PerformLayout();
+            this.pnlBas.ResumeLayout(false);
+            this.pnlContenu.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
-
         }
 
         #endregion
+
+        private System.Windows.Forms.Panel pnlEntete;
+        private System.Windows.Forms.Panel pnlAccent;
+        private System.Windows.Forms.Panel pnlBas;
+        private System.Windows.Forms.Panel pnlContenu;
         private System.Windows.Forms.Label lblAge;
         private System.Windows.Forms.Label lblCellulaire;
         private System.Windows.Forms.Label lblCourriel;
@@ -574,9 +584,9 @@
         private System.Windows.Forms.Label lblNoCivique;
         private System.Windows.Forms.TextBox tbNoCivique;
         private System.Windows.Forms.Label lblNom;
-        private System.Windows.Forms.TextBox tbNom;
-        private System.Windows.Forms.Label lblPrenom;
         private System.Windows.Forms.TextBox tbPrenom;
+        private System.Windows.Forms.Label lblPrenom;
+        private System.Windows.Forms.TextBox tbNom;
         private System.Windows.Forms.Label lblCodePostal;
         private System.Windows.Forms.Label lblRemarque;
         private System.Windows.Forms.TextBox tbRemarque;
@@ -595,12 +605,12 @@
         private System.Windows.Forms.NumericUpDown nudAge;
         private System.Windows.Forms.NumericUpDown nudSalaire;
         private System.Windows.Forms.GroupBox groupBox1;
-        private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.Label lblTitre;
-        private System.Windows.Forms.Button btnAnnuler;
-        private System.Windows.Forms.Button btnEnregistrer;
         private System.Windows.Forms.MaskedTextBox tbCodePostal;
         private System.Windows.Forms.MaskedTextBox tbCellulaire;
         private System.Windows.Forms.MaskedTextBox tbTelephone;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.Label lblTitre;
+        private System.Windows.Forms.Button btnEnregistrer;
+        private System.Windows.Forms.Button btnAnnuler;
     }
 }

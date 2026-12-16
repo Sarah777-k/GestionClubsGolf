@@ -181,6 +181,48 @@
     <Compile Include="Forms\Parties\frmPartiesJoueesTerrain.Designer.cs">
       <DependentUpon>frmPartiesJoueesTerrain.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Statistiques\frmMenuStatistiques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmMenuStatistiques.Designer.cs">
+      <DependentUpon>frmMenuStatistiques.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesAbonnements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesAbonnements.Designer.cs">
+      <DependentUpon>frmStatistiquesAbonnements.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesAbonnementsMoisCourant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesAbonnementsMoisCourant.Designer.cs">
+      <DependentUpon>frmStatistiquesAbonnementsMoisCourant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesDepensesAnneeAbonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesDepensesAnneeAbonnement.Designer.cs">
+      <DependentUpon>frmStatistiquesDepensesAnneeAbonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesDepensesMoisCourant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesDepensesMoisCourant.Designer.cs">
+      <DependentUpon>frmStatistiquesDepensesMoisCourant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesPartiesAnneeTerrain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesPartiesAnneeTerrain.Designer.cs">
+      <DependentUpon>frmStatistiquesPartiesAnneeTerrain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesPartiesMoisCourant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Statistiques\frmStatistiquesPartiesMoisCourant.Designer.cs">
+      <DependentUpon>frmStatistiquesPartiesMoisCourant.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Resources.Designer.cs">
@@ -223,7 +265,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Forms\Rapports\" />
-    <Folder Include="Forms\Statistiques\" />
     <Folder Include="Forms\Tarification\" />
   </ItemGroup>
   <ItemGroup>
@@ -289,6 +330,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Parties\frmPartiesJoueesTerrain.resx">
       <DependentUpon>frmPartiesJoueesTerrain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Statistiques\frmMenuStatistiques.resx">
+      <DependentUpon>frmMenuStatistiques.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
