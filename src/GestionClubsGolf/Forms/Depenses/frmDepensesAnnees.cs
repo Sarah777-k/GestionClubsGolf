@@ -49,7 +49,8 @@ namespace GestionClubsGolf.Forms.Depenses
                     Montant = d.Montant,
                     DateDepense = d.DateDepense,
                     Services = s.TypeService,
-                    No = emp.Prenom + " " + emp.Nom
+                    No = emp.Prenom + " " + emp.Nom,
+                    Abonne = ab.Prenom + " " + ab.Nom
                 };
 
             depensesBindingSource.DataSource = requete.Distinct().ToList();
