@@ -29,26 +29,19 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle19 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle20 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle21 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle25 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle26 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle27 = new System.Windows.Forms.DataGridViewCellStyle();
-
-            System.Drawing.Color fondApp = System.Drawing.Color.FromArgb(241, 245, 249);
-            System.Drawing.Color carteBlanche = System.Drawing.Color.White;
-            System.Drawing.Color champDoux = System.Drawing.Color.FromArgb(248, 250, 252);
-            System.Drawing.Color marineFonce = System.Drawing.Color.FromArgb(15, 23, 42);
-            System.Drawing.Color texteDoux = System.Drawing.Color.FromArgb(51, 65, 85);
-            System.Drawing.Color vertGolf = System.Drawing.Color.FromArgb(22, 101, 52);
-            System.Drawing.Color bleuAccent = System.Drawing.Color.FromArgb(30, 64, 175);
-            System.Drawing.Color bleuClairLigne = System.Drawing.Color.FromArgb(226, 238, 252);
-            System.Drawing.Color boutonSecondaire = System.Drawing.Color.FromArgb(226, 232, 240);
-
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle13 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle10 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.label1 = new System.Windows.Forms.Label();
             this.dgvAbonnes = new System.Windows.Forms.DataGridView();
             this.colId = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -112,10 +105,10 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 13.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = marineFonce;
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.label1.Location = new System.Drawing.Point(7, 9);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(207, 28);
+            this.label1.Size = new System.Drawing.Size(234, 31);
             this.label1.TabIndex = 0;
             this.label1.Text = "Gestion des abonnés";
             // 
@@ -123,17 +116,22 @@
             // 
             this.dgvAbonnes.AllowUserToAddRows = false;
             this.dgvAbonnes.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle19.BackColor = champDoux;
-            dataGridViewCellStyle19.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle19.ForeColor = texteDoux;
-            this.dgvAbonnes.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle19;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.dgvAbonnes.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvAbonnes.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
             this.dgvAbonnes.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
-            this.dgvAbonnes.BackgroundColor = champDoux;
+            this.dgvAbonnes.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.dgvAbonnes.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.dgvAbonnes.ColumnHeadersDefaultCellStyle.BackColor = marineFonce;
-            this.dgvAbonnes.ColumnHeadersDefaultCellStyle.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvAbonnes.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAbonnes.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.dgvAbonnes.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvAbonnes.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colId,
@@ -143,10 +141,14 @@
             this.colSexe,
             this.colCivique,
             this.colTypeAbonnement});
-            this.dgvAbonnes.DefaultCellStyle.BackColor = carteBlanche;
-            this.dgvAbonnes.DefaultCellStyle.ForeColor = texteDoux;
-            this.dgvAbonnes.DefaultCellStyle.SelectionBackColor = bleuClairLigne;
-            this.dgvAbonnes.DefaultCellStyle.SelectionForeColor = marineFonce;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle7.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle7.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvAbonnes.DefaultCellStyle = dataGridViewCellStyle7;
             this.dgvAbonnes.EnableHeadersVisualStyles = false;
             this.dgvAbonnes.Location = new System.Drawing.Point(15, 37);
             this.dgvAbonnes.MultiSelect = false;
@@ -161,11 +163,11 @@
             // colId
             // 
             this.colId.DataPropertyName = "Id";
-            dataGridViewCellStyle20.BackColor = bleuAccent;
-            dataGridViewCellStyle20.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle20.SelectionBackColor = bleuAccent;
-            dataGridViewCellStyle20.SelectionForeColor = System.Drawing.Color.White;
-            this.colId.DefaultCellStyle = dataGridViewCellStyle20;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.White;
+            this.colId.DefaultCellStyle = dataGridViewCellStyle3;
             this.colId.HeaderText = "Id";
             this.colId.MinimumWidth = 6;
             this.colId.Name = "colId";
@@ -175,11 +177,11 @@
             // colNom
             // 
             this.colNom.DataPropertyName = "Nom";
-            dataGridViewCellStyle21.BackColor = bleuClairLigne;
-            dataGridViewCellStyle21.ForeColor = marineFonce;
-            dataGridViewCellStyle21.SelectionBackColor = bleuClairLigne;
-            dataGridViewCellStyle21.SelectionForeColor = marineFonce;
-            this.colNom.DefaultCellStyle = dataGridViewCellStyle21;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle4.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle4.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.colNom.DefaultCellStyle = dataGridViewCellStyle4;
             this.colNom.HeaderText = "Nom";
             this.colNom.MinimumWidth = 6;
             this.colNom.Name = "colNom";
@@ -197,11 +199,11 @@
             // colNaissance
             // 
             this.colNaissance.DataPropertyName = "DateNaissance";
-            dataGridViewCellStyle22.BackColor = bleuClairLigne;
-            dataGridViewCellStyle22.ForeColor = marineFonce;
-            dataGridViewCellStyle22.SelectionBackColor = bleuClairLigne;
-            dataGridViewCellStyle22.SelectionForeColor = marineFonce;
-            this.colNaissance.DefaultCellStyle = dataGridViewCellStyle22;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.colNaissance.DefaultCellStyle = dataGridViewCellStyle5;
             this.colNaissance.HeaderText = "Date de naissance";
             this.colNaissance.MinimumWidth = 6;
             this.colNaissance.Name = "colNaissance";
@@ -229,14 +231,14 @@
             // 
             this.colTypeAbonnement.DataPropertyName = "NoTypeAbonnement";
             this.colTypeAbonnement.DataSource = this.typesAbonnementBindingSource;
-            dataGridViewCellStyle23.BackColor = bleuClairLigne;
-            dataGridViewCellStyle23.ForeColor = marineFonce;
-            dataGridViewCellStyle23.SelectionBackColor = bleuClairLigne;
-            dataGridViewCellStyle23.SelectionForeColor = marineFonce;
-            this.colTypeAbonnement.DefaultCellStyle = dataGridViewCellStyle23;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.colTypeAbonnement.DefaultCellStyle = dataGridViewCellStyle6;
             this.colTypeAbonnement.DisplayMember = "Description";
             this.colTypeAbonnement.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.ComboBox;
-            this.colTypeAbonnement.HeaderText = "Type d'abonnement";
+            this.colTypeAbonnement.HeaderText = "Type d\'abonnement";
             this.colTypeAbonnement.MinimumWidth = 6;
             this.colTypeAbonnement.Name = "colTypeAbonnement";
             this.colTypeAbonnement.ReadOnly = true;
@@ -251,12 +253,12 @@
             // 
             // groupBox1
             // 
-            this.groupBox1.BackColor = carteBlanche;
+            this.groupBox1.BackColor = System.Drawing.Color.White;
             this.groupBox1.Controls.Add(this.groupBox3);
             this.groupBox1.Controls.Add(this.groupBox2);
             this.groupBox1.Controls.Add(this.dgvAbonnes);
             this.groupBox1.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.ForeColor = vertGolf;
+            this.groupBox1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(101)))), ((int)(((byte)(52)))));
             this.groupBox1.Location = new System.Drawing.Point(12, 40);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(1006, 610);
@@ -266,7 +268,7 @@
             // 
             // groupBox3
             // 
-            this.groupBox3.BackColor = carteBlanche;
+            this.groupBox3.BackColor = System.Drawing.Color.White;
             this.groupBox3.Controls.Add(this.txtRemarque);
             this.groupBox3.Controls.Add(this.label8);
             this.groupBox3.Controls.Add(this.txtCourriel);
@@ -275,7 +277,7 @@
             this.groupBox3.Controls.Add(this.label6);
             this.groupBox3.Controls.Add(this.mtbTelephone);
             this.groupBox3.Controls.Add(this.label3);
-            this.groupBox3.ForeColor = marineFonce;
+            this.groupBox3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.groupBox3.Location = new System.Drawing.Point(529, 313);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Size = new System.Drawing.Size(447, 277);
@@ -285,10 +287,10 @@
             // 
             // txtRemarque
             // 
-            this.txtRemarque.BackColor = champDoux;
+            this.txtRemarque.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.txtRemarque.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtRemarque.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtRemarque.ForeColor = texteDoux;
+            this.txtRemarque.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.txtRemarque.Location = new System.Drawing.Point(25, 239);
             this.txtRemarque.Name = "txtRemarque";
             this.txtRemarque.Size = new System.Drawing.Size(278, 27);
@@ -298,7 +300,7 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = texteDoux;
+            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label8.Location = new System.Drawing.Point(21, 215);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(168, 20);
@@ -307,10 +309,10 @@
             // 
             // txtCourriel
             // 
-            this.txtCourriel.BackColor = champDoux;
+            this.txtCourriel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.txtCourriel.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtCourriel.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtCourriel.ForeColor = texteDoux;
+            this.txtCourriel.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.txtCourriel.Location = new System.Drawing.Point(25, 176);
             this.txtCourriel.Name = "txtCourriel";
             this.txtCourriel.Size = new System.Drawing.Size(278, 27);
@@ -320,7 +322,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = texteDoux;
+            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label7.Location = new System.Drawing.Point(21, 152);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(61, 20);
@@ -329,10 +331,10 @@
             // 
             // mtbCellulaire
             // 
-            this.mtbCellulaire.BackColor = champDoux;
+            this.mtbCellulaire.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.mtbCellulaire.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.mtbCellulaire.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mtbCellulaire.ForeColor = texteDoux;
+            this.mtbCellulaire.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.mtbCellulaire.Location = new System.Drawing.Point(25, 111);
             this.mtbCellulaire.Mask = "(000) 000-0000";
             this.mtbCellulaire.Name = "mtbCellulaire";
@@ -343,7 +345,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = texteDoux;
+            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label6.Location = new System.Drawing.Point(21, 88);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(71, 20);
@@ -352,10 +354,10 @@
             // 
             // mtbTelephone
             // 
-            this.mtbTelephone.BackColor = champDoux;
+            this.mtbTelephone.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.mtbTelephone.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.mtbTelephone.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mtbTelephone.ForeColor = texteDoux;
+            this.mtbTelephone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.mtbTelephone.Location = new System.Drawing.Point(25, 49);
             this.mtbTelephone.Mask = "(000) 000-0000";
             this.mtbTelephone.Name = "mtbTelephone";
@@ -366,7 +368,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = texteDoux;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label3.Location = new System.Drawing.Point(21, 26);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(78, 20);
@@ -375,7 +377,7 @@
             // 
             // groupBox2
             // 
-            this.groupBox2.BackColor = carteBlanche;
+            this.groupBox2.BackColor = System.Drawing.Color.White;
             this.groupBox2.Controls.Add(this.cboProvince);
             this.groupBox2.Controls.Add(this.mtbCodePostal);
             this.groupBox2.Controls.Add(this.label5);
@@ -384,7 +386,7 @@
             this.groupBox2.Controls.Add(this.lblVille);
             this.groupBox2.Controls.Add(this.txtRue);
             this.groupBox2.Controls.Add(this.label2);
-            this.groupBox2.ForeColor = marineFonce;
+            this.groupBox2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.groupBox2.Location = new System.Drawing.Point(15, 313);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(451, 277);
@@ -394,10 +396,10 @@
             // 
             // cboProvince
             // 
-            this.cboProvince.BackColor = champDoux;
+            this.cboProvince.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.cboProvince.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboProvince.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cboProvince.ForeColor = texteDoux;
+            this.cboProvince.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.cboProvince.FormattingEnabled = true;
             this.cboProvince.Location = new System.Drawing.Point(23, 175);
             this.cboProvince.Name = "cboProvince";
@@ -406,10 +408,10 @@
             // 
             // mtbCodePostal
             // 
-            this.mtbCodePostal.BackColor = champDoux;
+            this.mtbCodePostal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.mtbCodePostal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.mtbCodePostal.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mtbCodePostal.ForeColor = texteDoux;
+            this.mtbCodePostal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.mtbCodePostal.Location = new System.Drawing.Point(23, 239);
             this.mtbCodePostal.Mask = ">L0L 0L0";
             this.mtbCodePostal.Name = "mtbCodePostal";
@@ -420,7 +422,7 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = texteDoux;
+            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label5.Location = new System.Drawing.Point(19, 150);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(65, 20);
@@ -431,7 +433,7 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = texteDoux;
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label4.Location = new System.Drawing.Point(19, 216);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(87, 20);
@@ -440,10 +442,10 @@
             // 
             // txtVille
             // 
-            this.txtVille.BackColor = champDoux;
+            this.txtVille.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.txtVille.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtVille.ForeColor = texteDoux;
+            this.txtVille.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.txtVille.Location = new System.Drawing.Point(23, 111);
             this.txtVille.Name = "txtVille";
             this.txtVille.Size = new System.Drawing.Size(278, 27);
@@ -453,7 +455,7 @@
             // 
             this.lblVille.AutoSize = true;
             this.lblVille.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblVille.ForeColor = texteDoux;
+            this.lblVille.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.lblVille.Location = new System.Drawing.Point(19, 88);
             this.lblVille.Name = "lblVille";
             this.lblVille.Size = new System.Drawing.Size(38, 20);
@@ -462,10 +464,10 @@
             // 
             // txtRue
             // 
-            this.txtRue.BackColor = champDoux;
+            this.txtRue.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.txtRue.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtRue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtRue.ForeColor = texteDoux;
+            this.txtRue.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.txtRue.Location = new System.Drawing.Point(23, 49);
             this.txtRue.Name = "txtRue";
             this.txtRue.Size = new System.Drawing.Size(278, 27);
@@ -475,7 +477,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = texteDoux;
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
             this.label2.Location = new System.Drawing.Point(19, 25);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(34, 20);
@@ -484,10 +486,10 @@
             // 
             // groupBox4
             // 
-            this.groupBox4.BackColor = carteBlanche;
+            this.groupBox4.BackColor = System.Drawing.Color.White;
             this.groupBox4.Controls.Add(this.dgvDependants);
             this.groupBox4.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox4.ForeColor = vertGolf;
+            this.groupBox4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(101)))), ((int)(((byte)(52)))));
             this.groupBox4.Location = new System.Drawing.Point(12, 656);
             this.groupBox4.Name = "groupBox4";
             this.groupBox4.Size = new System.Drawing.Size(1006, 163);
@@ -499,18 +501,23 @@
             // 
             this.dgvDependants.AllowUserToAddRows = false;
             this.dgvDependants.AllowUserToDeleteRows = false;
-            dataGridViewCellStyle24.BackColor = champDoux;
-            dataGridViewCellStyle24.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle24.ForeColor = texteDoux;
-            this.dgvDependants.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle24;
+            dataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle8.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            this.dgvDependants.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle8;
             this.dgvDependants.AutoGenerateColumns = false;
             this.dgvDependants.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
             this.dgvDependants.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
-            this.dgvDependants.BackgroundColor = champDoux;
+            this.dgvDependants.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
             this.dgvDependants.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.dgvDependants.ColumnHeadersDefaultCellStyle.BackColor = marineFonce;
-            this.dgvDependants.ColumnHeadersDefaultCellStyle.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dgvDependants.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle9.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle9.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvDependants.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle9;
             this.dgvDependants.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvDependants.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.dataGridViewTextBoxColumn6,
@@ -522,10 +529,14 @@
             this.dataGridViewTextBoxColumn13});
             this.dgvDependants.DataBindings.Add(new System.Windows.Forms.Binding("Tag", this.dependantsBindingSource, "IdAbonnement", true));
             this.dgvDependants.DataSource = this.dependantsBindingSource;
-            this.dgvDependants.DefaultCellStyle.BackColor = carteBlanche;
-            this.dgvDependants.DefaultCellStyle.ForeColor = texteDoux;
-            this.dgvDependants.DefaultCellStyle.SelectionBackColor = bleuClairLigne;
-            this.dgvDependants.DefaultCellStyle.SelectionForeColor = marineFonce;
+            dataGridViewCellStyle13.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle13.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle13.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle13.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(51)))), ((int)(((byte)(65)))), ((int)(((byte)(85)))));
+            dataGridViewCellStyle13.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle13.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle13.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvDependants.DefaultCellStyle = dataGridViewCellStyle13;
             this.dgvDependants.EnableHeadersVisualStyles = false;
             this.dgvDependants.Location = new System.Drawing.Point(15, 28);
             this.dgvDependants.Name = "dgvDependants";
@@ -539,11 +550,11 @@
             // dataGridViewTextBoxColumn6
             // 
             this.dataGridViewTextBoxColumn6.DataPropertyName = "Id";
-            dataGridViewCellStyle25.BackColor = bleuAccent;
-            dataGridViewCellStyle25.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle25.SelectionBackColor = bleuAccent;
-            dataGridViewCellStyle25.SelectionForeColor = System.Drawing.Color.White;
-            this.dataGridViewTextBoxColumn6.DefaultCellStyle = dataGridViewCellStyle25;
+            dataGridViewCellStyle10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
+            dataGridViewCellStyle10.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle10.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
+            dataGridViewCellStyle10.SelectionForeColor = System.Drawing.Color.White;
+            this.dataGridViewTextBoxColumn6.DefaultCellStyle = dataGridViewCellStyle10;
             this.dataGridViewTextBoxColumn6.HeaderText = "Id";
             this.dataGridViewTextBoxColumn6.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn6.Name = "dataGridViewTextBoxColumn6";
@@ -553,11 +564,11 @@
             // dataGridViewTextBoxColumn12
             // 
             this.dataGridViewTextBoxColumn12.DataPropertyName = "IdAbonnement";
-            dataGridViewCellStyle26.BackColor = bleuClairLigne;
-            dataGridViewCellStyle26.ForeColor = marineFonce;
-            dataGridViewCellStyle26.SelectionBackColor = bleuClairLigne;
-            dataGridViewCellStyle26.SelectionForeColor = marineFonce;
-            this.dataGridViewTextBoxColumn12.DefaultCellStyle = dataGridViewCellStyle26;
+            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.dataGridViewTextBoxColumn12.DefaultCellStyle = dataGridViewCellStyle11;
             this.dataGridViewTextBoxColumn12.HeaderText = "Id Abonnement";
             this.dataGridViewTextBoxColumn12.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn12.Name = "dataGridViewTextBoxColumn12";
@@ -592,11 +603,11 @@
             // dataGridViewTextBoxColumn11
             // 
             this.dataGridViewTextBoxColumn11.DataPropertyName = "DateNaissance";
-            dataGridViewCellStyle27.BackColor = bleuClairLigne;
-            dataGridViewCellStyle27.ForeColor = marineFonce;
-            dataGridViewCellStyle27.SelectionBackColor = bleuClairLigne;
-            dataGridViewCellStyle27.SelectionForeColor = marineFonce;
-            this.dataGridViewTextBoxColumn11.DefaultCellStyle = dataGridViewCellStyle27;
+            dataGridViewCellStyle12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(238)))), ((int)(((byte)(252)))));
+            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
+            this.dataGridViewTextBoxColumn11.DefaultCellStyle = dataGridViewCellStyle12;
             this.dataGridViewTextBoxColumn11.HeaderText = "Date de naissance";
             this.dataGridViewTextBoxColumn11.MinimumWidth = 6;
             this.dataGridViewTextBoxColumn11.Name = "dataGridViewTextBoxColumn11";
@@ -622,7 +633,7 @@
             // 
             // groupBox5
             // 
-            this.groupBox5.BackColor = carteBlanche;
+            this.groupBox5.BackColor = System.Drawing.Color.White;
             this.groupBox5.Controls.Add(this.btnAjouter);
             this.groupBox5.Controls.Add(this.btnAnnuler);
             this.groupBox5.Controls.Add(this.btnMenu);
@@ -635,7 +646,7 @@
             // 
             // btnAjouter
             // 
-            this.btnAjouter.BackColor = bleuAccent;
+            this.btnAjouter.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(64)))), ((int)(((byte)(175)))));
             this.btnAjouter.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAjouter.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAjouter.ForeColor = System.Drawing.Color.White;
@@ -650,10 +661,10 @@
             // 
             // btnAnnuler
             // 
-            this.btnAnnuler.BackColor = boutonSecondaire;
+            this.btnAnnuler.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.btnAnnuler.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnAnnuler.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAnnuler.ForeColor = marineFonce;
+            this.btnAnnuler.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.btnAnnuler.Location = new System.Drawing.Point(191, 15);
             this.btnAnnuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnAnnuler.Name = "btnAnnuler";
@@ -665,10 +676,10 @@
             // 
             // btnMenu
             // 
-            this.btnMenu.BackColor = boutonSecondaire;
+            this.btnMenu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.btnMenu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnMenu.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnMenu.ForeColor = marineFonce;
+            this.btnMenu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(15)))), ((int)(((byte)(23)))), ((int)(((byte)(42)))));
             this.btnMenu.Location = new System.Drawing.Point(28, 15);
             this.btnMenu.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnMenu.Name = "btnMenu";
@@ -680,7 +691,7 @@
             // 
             // btnEnregistrer
             // 
-            this.btnEnregistrer.BackColor = vertGolf;
+            this.btnEnregistrer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(101)))), ((int)(((byte)(52)))));
             this.btnEnregistrer.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnEnregistrer.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEnregistrer.ForeColor = System.Drawing.Color.White;
@@ -702,13 +713,14 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
-            this.BackColor = fondApp;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(241)))), ((int)(((byte)(245)))), ((int)(((byte)(249)))));
             this.ClientSize = new System.Drawing.Size(1027, 912);
             this.Controls.Add(this.groupBox5);
             this.Controls.Add(this.groupBox4);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.label1);
             this.Name = "frmGestionAbonnes";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Gestion Abonnes";
             this.Load += new System.EventHandler(this.frmGestionAbonnes_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAbonnes)).EndInit();
